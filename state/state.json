@@ -13,7 +13,8 @@
     "minecraft/json/5bd4426ba7|1e76ad2016eeb61bb5055a6322dfa3dd689a0bb21febe1ccae3e5900d4581785",
     "ets2/steam/227300|711168036880516141",
     "vrchat/steam/438100|680768739393668743",
-    "roblox/feed/75e1b6ef65|devforum.roblox.com-topic-5016804"
+    "roblox/feed/75e1b6ef65|devforum.roblox.com-topic-5016804",
+    "satisfactory/steam/526870|679642204775386018"
    ]
   },
   "rpg": {
@@ -34,7 +35,16 @@
     "fallout-76/steam/1151340|708916237065782690",
     "wow/json/5a0f121a56|24315749:Hotfixes: December 4, 2026",
     "blue-protocol/steam/3681810|671761540138926145",
-    "poe2/scrape/5bd61696a0|4022317"
+    "poe2/scrape/5bd61696a0|4022317",
+    "poe/scrape/2c80988e49|4021247",
+    "crimson-desert/steam/3321460|694278903563291131",
+    "aion-classic/json/dae768d62a|6b0dca6a895bcb5556e0c597",
+    "lineage-2/json/c3821941d8|6b0f06e8a2da8e6d904b6192",
+    "diablo-4/feed/cd05faab4c|us.forums.blizzard.com-post-2295817",
+    "last-epoch/steam/899770|703286102818032608",
+    "zzz/json/f3348760cb|47628017",
+    "infinity-nikki/steam/3164330|686398238927880228",
+    "diablo-immortal/feed/35786e8ea1|us.forums.blizzard.com-topic-16229"
    ]
   },
   "shooter": {
@@ -55,7 +65,20 @@
     "gray-zone-warfare/steam/2479810|677391039676286154",
     "killing-floor-3/steam/1430190|684146439115245799",
     "world-of-warships/steam/552990|698783137904199034",
-    "fortnite/json/c3ee76570c|c3mr0g1h9m2z"
+    "fortnite/json/c3ee76570c|c3mr0g1h9m2z",
+    "deadlock/steam/1422450|680768104678034212",
+    "borderlands-4/steam/1285190|705537902631717618",
+    "arc-raiders/steam/1808500|719048701512780658",
+    "valorant/json/58bd46c07d|4800f921-60f6-4a06-92d8-5ace9d286634.en-us",
+    "helldivers-2/steam/553850|708915602349099861",
+    "r6-siege/steam/359550|678515671123887649",
+    "hunt-showdown/steam/594650|685271704309599180",
+    "warframe/json/03e9e5cc5a|https://www.warframe.com/en/news/tennobaum-2026-companion-calendar-community-contest",
+    "pubg/steam/578080|719048701512779980",
+    "overwatch/feed/456530e67e|us.forums.blizzard.com-topic-1048823",
+    "naraka/steam/1203220|715671636505788513",
+    "fragpunk/steam/2943650|693153638369984639",
+    "marvel-rivals/steam/2767030|703286737531568682"
    ]
   },
   "sports": {
@@ -67,7 +90,9 @@
     "forza-horizon-6/steam/2483190|702160837624726389",
     "guilty-gear-strive/steam/1384160|669509740326289885",
     "cfb-27/steam/4032350|678516939583129166",
-    "nba-2k27/steam/4356430|702160837624727056"
+    "nba-2k27/steam/4356430|702160837624727056",
+    "the-crew-motorfest/steam/2698940|706662533824512053",
+    "skate/steam/3354750|704412637438410758"
    ]
   },
   "strategy": {
@@ -81,7 +106,14 @@
     "dota-2/steam/570|689775303935921243",
     "stellaris/steam/281990|687524138834723325",
     "ck3/steam/1158310|699909037811040609",
-    "dawn-of-war-4/steam/2272360|696531338090514060"
+    "dawn-of-war-4/steam/2272360|696531338090514060",
+    "civ-7/steam/1295660|672886805331184405",
+    "slay-the-spire-2/steam/2868840|680768104678031993",
+    "hoi4/steam/394360|684145804398563476",
+    "smite-2/steam/2437170|693153003656447833",
+    "marvel-snap/steam/1997040|669509105613802485",
+    "aoe4/steam/1466860|713419201980661763",
+    "bloons-td-6/steam/960090|687524138834722833"
    ]
   },
   "survival": {
@@ -97,34 +129,39 @@
     "once-human/steam/2139460|713419836693152736",
     "project-zomboid/steam/108600|672887440046817408",
     "ark-sa/steam/2399830|712293936786310689",
-    "schedule-1/steam/3164500|714545101887506361"
+    "schedule-1/steam/3164500|714545101887506361",
+    "valheim/steam/892970|694278903563291153",
+    "risk-of-rain-2/steam/632360|680768104678034190",
+    "phasmophobia/steam/739630|719048701512780930",
+    "dead-by-daylight/steam/381210|692027103749606278",
+    "dst/steam/322330|710041502255942674"
    ]
   }
  },
  "board": {
   "channels": {
    "other": {
-    "hash": "4ceab3d79d259a86",
+    "hash": "2f2a135adc0fe99e",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "e7abec57312c54b8",
+    "hash": "6a918fce0097752f",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "0edb6bc5b5fb534c",
+    "hash": "407abb3b90e8548f",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "5686c2c2e57156ca",
+    "hash": "336043bd4f39e1ee",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "dd24f34959c4265f",
+    "hash": "c03e8f35fb25c961",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "a875a6a56eeac4c4",
+    "hash": "076d8a1174ffa3a7",
     "message": "1579143003765866628"
    }
   }
@@ -146,12 +183,36 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142722378530968"
    }
   },
+  "aion-classic": {
+   "latest": {
+    "kind": "maintenance",
+    "title": "(Completed) Weekly Maintenance – December 1, 2026",
+    "ts": 1796065898,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164582960697375"
+   }
+  },
+  "aoe4": {
+   "latest": {
+    "kind": "major",
+    "title": "Age of Empires IV – Patch 17.1.12388",
+    "ts": 1796159682,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164654536761486"
+   }
+  },
   "apex": {
    "latest": {
     "kind": "event",
     "title": "Apex Legends™ Winter Express Event Trailer",
     "ts": 1796314323,
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142615524311190"
+   }
+  },
+  "arc-raiders": {
+   "latest": {
+    "kind": "patch",
+    "title": "Store Update 2.8.0",
+    "ts": 1796119347,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164504275816573"
    }
   },
   "arena-breakout": {
@@ -198,6 +259,14 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142693647290369"
    }
   },
+  "bloons-td-6": {
+   "latest": {
+    "kind": "major",
+    "title": "Update 58.0!",
+    "ts": 1796175098,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164660643401733"
+   }
+  },
   "blue-protocol": {
    "latest": {
     "kind": "news",
@@ -211,6 +280,14 @@
      1796554820
     ]
    ]
+  },
+  "borderlands-4": {
+   "latest": {
+    "kind": "news",
+    "title": "THIS MONTH ON KAIROS",
+    "ts": 1796066300,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164498097479931"
+   }
   },
   "call-of-duty": {
    "latest": {
@@ -242,12 +319,28 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142945775423571"
    }
   },
+  "civ-7": {
+   "latest": {
+    "kind": "news",
+    "title": "This Month in Civ: November Update and News Recap",
+    "ts": 1796061860,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164622764769453"
+   }
+  },
   "ck3": {
    "latest": {
     "kind": "patch",
     "title": "Update 1.21.1",
     "ts": 1796299794,
     "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142819128279042"
+   }
+  },
+  "crimson-desert": {
+   "latest": {
+    "kind": "patch",
+    "title": "Patch Notes Version 2.06.01",
+    "ts": 1796043462,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164576673431723"
    }
   },
   "dawn-of-war-4": {
@@ -264,6 +357,22 @@
     ]
    ]
   },
+  "dead-by-daylight": {
+   "latest": {
+    "kind": "patch",
+    "title": "10.3.1 | Bugfix Patch",
+    "ts": 1796141010,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579164681619116203"
+   }
+  },
+  "deadlock": {
+   "latest": {
+    "kind": "patch",
+    "title": "Minor Update - 11-30-2026",
+    "ts": 1796052223,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164491982045216"
+   }
+  },
   "deep-rock": {
    "latest": {
     "kind": "major",
@@ -272,12 +381,36 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142845699325983"
    }
   },
+  "diablo-4": {
+   "latest": {
+    "kind": "news",
+    "title": "PSA: Ring of Misfortune, Ring of the Jinx, and Amulet of Dark Omens Blocklisted",
+    "ts": 1796152662,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164595485155412"
+   }
+  },
+  "diablo-immortal": {
+   "latest": {
+    "kind": "news",
+    "title": "[Bug][Social] Players cannot access clans and party Joining",
+    "ts": 1796252830,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164620608905301"
+   }
+  },
   "dota-2": {
    "latest": {
     "kind": "major",
     "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
     "ts": 1796257501,
     "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142806449160346"
+   }
+  },
+  "dst": {
+   "latest": {
+    "kind": "event",
+    "title": "Finder’s Feast - Holiday Skin Event!",
+    "ts": 1796150748,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579164688296714261"
    }
   },
   "dune-awakening": {
@@ -398,6 +531,14 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579142909595492433"
    }
   },
+  "fragpunk": {
+   "latest": {
+    "kind": "patch",
+    "title": "FragPunk December 3rd Update Announcement",
+    "ts": 1796225433,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164560991064147"
+   }
+  },
   "gray-zone-warfare": {
    "latest": {
     "kind": "hotfix",
@@ -436,12 +577,44 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142787469680832"
    }
   },
+  "helldivers-2": {
+   "latest": {
+    "kind": "news",
+    "title": "Helldivers 2 Releases Helldrivers: an all-new Essential Warbond",
+    "ts": 1796134692,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164516673921158"
+   }
+  },
   "hll-vietnam": {
    "latest": {
     "kind": "patch",
     "title": "Update 2.0 | Release Date & New Features Dev VLOG",
     "ts": 1796308175,
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142591167996036"
+   }
+  },
+  "hoi4": {
+   "latest": {
+    "kind": "news",
+    "title": "HOI IV: The Price of Peace | Dev Corner - The Burma Fantasy",
+    "ts": 1796133738,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164635695681674"
+   }
+  },
+  "hunt-showdown": {
+   "latest": {
+    "kind": "news",
+    "title": "Carrion's Call starts December 8th",
+    "ts": 1796144190,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164529378730145"
+   }
+  },
+  "infinity-nikki": {
+   "latest": {
+    "kind": "patch",
+    "title": "⭐ Behind the Seams | Version 3.0 Star Crown & Five-Star Outfits",
+    "ts": 1796206250,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164614657179741"
    }
   },
   "killing-floor-3": {
@@ -457,6 +630,22 @@
      1796554820
     ]
    ]
+  },
+  "last-epoch": {
+   "latest": {
+    "kind": "news",
+    "title": "Eterra Monthly: November Edition 2026",
+    "ts": 1796162707,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164602120413409"
+   }
+  },
+  "lineage-2": {
+   "latest": {
+    "kind": "maintenance",
+    "title": "Maintenance | Dec. 1 (Completed)",
+    "ts": 1796146920,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164589323714581"
+   }
   },
   "lol": {
    "latest": {
@@ -496,6 +685,22 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142603616686270"
    }
   },
+  "marvel-rivals": {
+   "latest": {
+    "kind": "patch",
+    "title": "Marvel Rivals Version 20261203 Patch Notes",
+    "ts": 1796286178,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164567659880650"
+   }
+  },
+  "marvel-snap": {
+   "latest": {
+    "kind": "event",
+    "title": "New Season: Doomsday: Unleashed",
+    "ts": 1796149894,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164648203096198"
+   }
+  },
   "mh-wilds": {
    "latest": {
     "kind": "patch",
@@ -518,6 +723,14 @@
     "title": "December 3rd, 2026 MSFS Weekly Briefing",
     "ts": 1796342001,
     "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142971037585564"
+   }
+  },
+  "naraka": {
+   "latest": {
+    "kind": "patch",
+    "title": "NARAKA： BLADEPOINT Update – December 3rd, 2026",
+    "ts": 1796225195,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164555005792520"
    }
   },
   "nba-2k27": {
@@ -550,12 +763,36 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142705966223573"
    }
   },
+  "overwatch": {
+   "latest": {
+    "kind": "news",
+    "title": "Replay codes will be wiped on Tuesday, December 8",
+    "ts": 1796204013,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164549268111381"
+   }
+  },
   "palworld": {
    "latest": {
     "kind": "news",
     "title": "Palworld: Side by Side Arrives December 15!",
     "ts": 1796346027,
     "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142864212984063"
+   }
+  },
+  "phasmophobia": {
+   "latest": {
+    "kind": "patch",
+    "title": "Announcing - Phasmophobia's December Update",
+    "ts": 1796137398,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579164675302490123"
+   }
+  },
+  "poe": {
+   "latest": {
+    "kind": "patch",
+    "title": "3.30.0e Patch Notes",
+    "ts": 1796002043,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164570482770043"
    }
   },
   "poe2": {
@@ -580,6 +817,22 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142876816736368"
    }
   },
+  "pubg": {
+   "latest": {
+    "kind": "news",
+    "title": "Special Drops - December 2026",
+    "ts": 1796187616,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164542225752330"
+   }
+  },
+  "r6-siege": {
+   "latest": {
+    "kind": "patch",
+    "title": "Operation Vital Signal Is Live",
+    "ts": 1796140833,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164523045191721"
+   }
+  },
   "ready-or-not": {
    "latest": {
     "kind": "major",
@@ -602,6 +855,14 @@
     "title": "Update 1.7 is out now",
     "ts": 1796332832,
     "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142964817428542"
+   }
+  },
+  "risk-of-rain-2": {
+   "latest": {
+    "kind": "patch",
+    "title": "1.5.1 UPDATE",
+    "ts": 1796058445,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579164668717441058"
    }
   },
   "rob-run": {
@@ -648,6 +909,14 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142857699098797"
    }
   },
+  "satisfactory": {
+   "latest": {
+    "kind": "patch",
+    "title": "FICS*MAS 2026 available now!",
+    "ts": 1796149298,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579164702108422207"
+   }
+  },
   "schedule-1": {
    "latest": {
     "kind": "patch",
@@ -661,6 +930,30 @@
      1796554820
     ]
    ]
+  },
+  "skate": {
+   "latest": {
+    "kind": "news",
+    "title": "The Weekly Grind - Dec 1, 2026",
+    "ts": 1796171133,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579164699163893901"
+   }
+  },
+  "slay-the-spire-2": {
+   "latest": {
+    "kind": "news",
+    "title": "The Neowsletter - November 2026",
+    "ts": 1796085873,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164629622587625"
+   }
+  },
+  "smite-2": {
+   "latest": {
+    "kind": "patch",
+    "title": "The Vigilant Update",
+    "ts": 1796143081,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164642192789525"
+   }
   },
   "stellaris": {
    "latest": {
@@ -694,6 +987,14 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142800115638585"
    }
   },
+  "the-crew-motorfest": {
+   "latest": {
+    "kind": "patch",
+    "title": "This Week in The Crew - December 1st",
+    "ts": 1796144435,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579164692457459805"
+   }
+  },
   "the-finals": {
    "latest": {
     "kind": "patch",
@@ -708,6 +1009,22 @@
     "title": "The Sims™ 4 Writer’s Room Kit & Walk-In Closet Kit Have Arrived",
     "ts": 1796328697,
     "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142958287036457"
+   }
+  },
+  "valheim": {
+   "latest": {
+    "kind": "hotfix",
+    "title": "Hotfix 1.0.32",
+    "ts": 1796050350,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579164662870573197"
+   }
+  },
+  "valorant": {
+   "latest": {
+    "kind": "patch",
+    "title": "VALORANT Patch Notes 13.11",
+    "ts": 1796133600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164510604894349"
    }
   },
   "vrchat": {
@@ -730,6 +1047,14 @@
     "title": "Update 2.61.0.63",
     "ts": 1796375060,
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142634704732221"
+   }
+  },
+  "warframe": {
+   "latest": {
+    "kind": "news",
+    "title": "Tennobaum 2026 Companion Calendar Community Contest",
+    "ts": 1796160300,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164535753806008"
    }
   },
   "world-of-tanks": {
@@ -773,6 +1098,14 @@
      1796554820
     ]
    ]
+  },
+  "zzz": {
+   "latest": {
+    "kind": "patch",
+    "title": "Known Issues & Game Optimizations in Version 3.4 (Updating)",
+    "ts": 1796170906,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164608382500907"
+   }
   }
  },
  "sources": {
@@ -832,7 +1165,10 @@
    "since": 1796554793
   },
   "aoe4/steam/1466860": {
-   "seen": [],
+   "seen": [
+    "713419201980661763",
+    "t1796159682"
+   ],
    "since": 1796554793
   },
   "apex/steam/1172470": {
@@ -843,7 +1179,10 @@
    "since": 1796554793
   },
   "arc-raiders/steam/1808500": {
-   "seen": [],
+   "seen": [
+    "719048701512780658",
+    "t1796119347"
+   ],
    "since": 1796554793
   },
   "arena-breakout/steam/2073620": {
@@ -904,7 +1243,10 @@
    "since": 1796554793
   },
   "bloons-td-6/steam/960090": {
-   "seen": [],
+   "seen": [
+    "687524138834722833",
+    "t1796175098"
+   ],
    "since": 1796554793
   },
   "blue-protocol/steam/3681810": {
@@ -919,7 +1261,9 @@
   "borderlands-4/steam/1285190": {
    "seen": [
     "705538537345253877",
-    "t1796317217"
+    "t1796317217",
+    "705537902631717618",
+    "t1796066300"
    ],
    "since": 1796554793
   },
@@ -953,7 +1297,10 @@
    "since": 1796554793
   },
   "civ-7/steam/1295660": {
-   "seen": [],
+   "seen": [
+    "672886805331184405",
+    "t1796061860"
+   ],
    "since": 1796554793
   },
   "ck3/steam/1158310": {
@@ -964,7 +1311,10 @@
    "since": 1796554793
   },
   "crimson-desert/steam/3321460": {
-   "seen": [],
+   "seen": [
+    "694278903563291131",
+    "t1796043462"
+   ],
    "since": 1796554793
   },
   "cs2/steam/730": {
@@ -1017,11 +1367,17 @@
    "since": 1796554793
   },
   "dead-by-daylight/steam/381210": {
-   "seen": [],
+   "seen": [
+    "692027103749606278",
+    "t1796141010"
+   ],
    "since": 1796554793
   },
   "deadlock/steam/1422450": {
-   "seen": [],
+   "seen": [
+    "680768104678034212",
+    "t1796052223"
+   ],
    "since": 1796554793
   },
   "deep-rock/steam/548430": {
@@ -1118,7 +1474,10 @@
    "since": 1796554793
   },
   "dst/steam/322330": {
-   "seen": [],
+   "seen": [
+    "710041502255942674",
+    "t1796150748"
+   ],
    "since": 1796554793
   },
   "dune-awakening/steam/1172710": {
@@ -1411,7 +1770,10 @@
    "since": 1796554793
   },
   "helldivers-2/steam/553850": {
-   "seen": [],
+   "seen": [
+    "708915602349099861",
+    "t1796134692"
+   ],
    "since": 1796554793
   },
   "hll-vietnam/steam/3079210": {
@@ -1422,7 +1784,10 @@
    "since": 1796554793
   },
   "hoi4/steam/394360": {
-   "seen": [],
+   "seen": [
+    "684145804398563476",
+    "t1796133738"
+   ],
    "since": 1796554793
   },
   "hsr/json/9c17f68d7a": {
@@ -1435,7 +1800,9 @@
   "hunt-showdown/steam/594650": {
    "seen": [
     "685272339021037644",
-    "t1796230852"
+    "t1796230852",
+    "685271704309599180",
+    "t1796144190"
    ],
    "since": 1796554793
   },
@@ -1457,7 +1824,10 @@
    "since": 1796554793
   },
   "infinity-nikki/steam/3164330": {
-   "seen": [],
+   "seen": [
+    "686398238927880228",
+    "t1796206250"
+   ],
    "since": 1796554793
   },
   "kcd2/steam/1771300": {
@@ -1474,7 +1844,10 @@
    "since": 1796554793
   },
   "last-epoch/steam/899770": {
-   "seen": [],
+   "seen": [
+    "703286102818032608",
+    "t1796162707"
+   ],
    "since": 1796554793
   },
   "lethal-company/steam/1966720": {
@@ -1549,7 +1922,10 @@
    "since": 1796554793
   },
   "marvel-snap/steam/1997040": {
-   "seen": [],
+   "seen": [
+    "669509105613802485",
+    "t1796149894"
+   ],
    "since": 1796554793
   },
   "mecha-break/steam/2452280": {
@@ -1691,7 +2067,10 @@
    "since": 1796554793
   },
   "phasmophobia/steam/739630": {
-   "seen": [],
+   "seen": [
+    "719048701512780930",
+    "t1796137398"
+   ],
    "since": 1796554793
   },
   "poe/feed/3f2f2d4f33": {
@@ -1782,14 +2161,18 @@
     "719048701512778471",
     "t1796148039",
     "719049336226318132",
-    "t1796551756"
+    "t1796551756",
+    "719048701512779980",
+    "t1796187616"
    ],
    "since": 1796554793
   },
   "r6-siege/steam/359550": {
    "seen": [
     "678516939583128103",
-    "t1796287978"
+    "t1796287978",
+    "678515671123887649",
+    "t1796140833"
    ],
    "since": 1796554793
   },
@@ -1833,7 +2216,10 @@
    "since": 1796554793
   },
   "risk-of-rain-2/steam/632360": {
-   "seen": [],
+   "seen": [
+    "680768104678034190",
+    "t1796058445"
+   ],
    "since": 1796554793
   },
   "rob-run/steam/4262460": {
@@ -1896,7 +2282,10 @@
    "since": 1796554793
   },
   "satisfactory/steam/526870": {
-   "seen": [],
+   "seen": [
+    "679642204775386018",
+    "t1796149298"
+   ],
    "since": 1796554793
   },
   "schedule-1/steam/3164500": {
@@ -1919,15 +2308,24 @@
    "since": 1796554793
   },
   "skate/steam/3354750": {
-   "seen": [],
+   "seen": [
+    "704412637438410758",
+    "t1796171133"
+   ],
    "since": 1796554793
   },
   "slay-the-spire-2/steam/2868840": {
-   "seen": [],
+   "seen": [
+    "680768104678031993",
+    "t1796085873"
+   ],
    "since": 1796554793
   },
   "smite-2/steam/2437170": {
-   "seen": [],
+   "seen": [
+    "693153003656447833",
+    "t1796143081"
+   ],
    "since": 1796554793
   },
   "space-marine-2/steam/2183900": {
@@ -2059,7 +2457,10 @@
    "since": 1796554793
   },
   "the-crew-motorfest/steam/2698940": {
-   "seen": [],
+   "seen": [
+    "706662533824512053",
+    "t1796144435"
+   ],
    "since": 1796554793
   },
   "the-finals/steam/2073850": {
@@ -2096,7 +2497,10 @@
    "since": 1796554793
   },
   "valheim/steam/892970": {
-   "seen": [],
+   "seen": [
+    "694278903563291153",
+    "t1796050350"
+   ],
    "since": 1796554793
   },
   "valorant/json/58bd46c07d": {
