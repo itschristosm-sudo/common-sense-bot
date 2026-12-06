@@ -186,7 +186,8 @@ def refresh(cfg: Config, state: State, hook, log=print) -> int:
             h.edit(mid, payload)
         except DiscordError as exc:
             if exc.status == 404:
-                log(f"  index message {mid} in {key} no longer exists: run `python -m gub board --init` again")
+                log(f"  index message {mid} in {key} no longer exists: run `python -m gub board --init --missing` "
+                    f"(or Run workflow > board-init) to post a new one, then pin it")
                 store.pop(key, None)
                 state.touch()
                 continue

@@ -123,19 +123,25 @@ class SelectTests(unittest.TestCase):
 
 
 class CapAndPostTests(unittest.TestCase):
-    def test_cap_keeps_oldest_regular_and_newest_first_run(self):
+    def test_cap_keeps_newest_first_run_then_oldest_regular(self):
         st = State()
         g = game("x")
         normal = [engine.Candidate(g, g.sources[0], item(f"n{i}", f"P{i}", 10 - i), "patch") for i in range(3)]
-        silent = [engine.Candidate(g, g.sources[0], item(f"s{i}", f"S{i}", 20 - i), "patch", silent=True) for i in range(4)]
+        silent = [engine.Candidate(g, g.sources[0], item(f"s{i}", f"S{i}", 20 - i), "patch", silent=True) for i in range(2)]
         res = engine.RunResult()
         kept = engine.apply_cap(st, normal + silent, 4, res)
-        uids = {c.item.uid for c in kept}
-        self.assertEqual(uids, {"n0", "n1", "n2", "s3"})
-        self.assertEqual(res.skipped.get("first-run overflow"), 3)
-        self.assertTrue(st.seen(g.sources[0].id, "s0"))
-        kept2 = engine.apply_cap(State(), normal, 2, res)
-        self.assertEqual([c.item.uid for c in kept2], ["n0", "n1"])
+        self.assertEqual({c.item.uid for c in kept}, {"s0", "s1", "n0", "n1"})
+        self.assertEqual(res.deferred, 1)                       # n2 waits for the next run
+        self.assertNotIn("first-run overflow", res.skipped)
+        more = [engine.Candidate(g, g.sources[0], item(f"t{i}", f"T{i}", 30 - i), "patch", silent=True) for i in range(6)]
+        res2 = engine.RunResult()
+        kept2 = engine.apply_cap(st, normal + more, 4, res2)
+        self.assertEqual({c.item.uid for c in kept2}, {"t2", "t3", "t4", "t5"})   # the newest first-run posts
+        self.assertEqual(res2.skipped.get("first-run overflow"), 2)
+        self.assertTrue(st.seen(g.sources[0].id, "t0"))
+        self.assertEqual(res2.deferred, 3)                      # regular posts only wait
+        kept3 = engine.apply_cap(State(), normal, 2, engine.RunResult())
+        self.assertEqual([c.item.uid for c in kept3], ["n0", "n1"])
 
     def test_post_all_pings_role_and_records_latest(self):
         g = game("cs2", role="cs2")

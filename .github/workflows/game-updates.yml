@@ -49,9 +49,12 @@ jobs:
             for i in 1 2 3; do
               git push -q && exit 0
               if ! git pull -q --rebase; then
-                git rebase --abort
-                echo "::error::this run's memory clashes with a newer one and was not saved; the next run may repeat its posts"
-                exit 1
+                if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                  git rebase --abort
+                  echo "::error::this run's memory clashes with a newer one and was not saved; the next run may repeat its posts"
+                  exit 1
+                fi
+                sleep 10                     # network trouble, not a clash: try again
               fi
             done
             echo "::error::could not save the bot's memory (state/state.json)"

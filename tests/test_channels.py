@@ -19,10 +19,15 @@ def cfg_for(games, **extra):
 
 
 class Hook(FakeHook):
-    def __init__(self, channel, fail_on=None):
+    def __init__(self, channel, fail_on=None, dry_run=False):
         super().__init__()
         self.channel = channel
         self.fail_on = fail_on or {}          # n-th send (1-based) -> status of the DiscordError it raises
+        self.dry_run = dry_run
+        self.deleted = []
+
+    def delete(self, mid):
+        self.deleted.append(mid)
 
     def info(self):
         return {"channel_id": self.channel, "guild_id": "1"}
@@ -306,8 +311,82 @@ class BackfillTests(unittest.TestCase):
         self.assertEqual(res.posted_items, 0)
         self.assertEqual(len(hs.hooks["shooter"].sent), 1)            # just the note
 
+    def test_post_already_here_is_recognised_whatever_its_time(self):
+        a = game("a", genre="shooter")
+        cfg = cfg_for([a])
+        st = self._known([a])
+        fetched = self._fetched(cfg, [a])
+        new = fetched[0][2][0]
+        new.published = new.published.replace(microsecond=532000)      # a site with fractions of a second
+        st.set_latest("a", {"title": new.title, "url": "https://discord.com/channels/1/s/77",
+                            "ts": int(new.published.timestamp()) - 3600, "kind": "patch"})   # even an older copy
+        hs = hooks_for(cfg)
+        res = engine.backfill(cfg, st, hs, fetched, now=NOW, board=False, log=lambda *_: None)
+        self.assertEqual(res.posted_items, 0)
+
+    def test_zero_per_channel_posts_no_updates(self):
+        a = game("a", genre="shooter")
+        cfg = cfg_for([a])
+        picks = engine.backfill_picks(cfg, self._fetched(cfg, [a]), 7, 0, hooks_for(cfg), NOW)
+        self.assertEqual(picks, {"shooter": []})
+
+    def test_dry_run_previews_what_a_real_run_would_send(self):
+        games = [game("a", genre="shooter"), game("o", genre="other")]
+        cfg = cfg_for(games)
+        st = self._known(games)
+        engine.backfill(cfg, st, hooks_for(cfg), self._fetched(cfg, games), now=NOW, log=lambda *_: None)
+        saved = repr(st.data["backfill"])
+        dry = HookSet({"shooter": Hook("s", dry_run=True), "other": Hook("o", dry_run=True)}, cfg)
+        res = engine.backfill(cfg, st, dry, self._fetched(cfg, games), now=NOW, log=lambda *_: None)
+        self.assertEqual(res.posted_messages, 0)                      # both channels are done already
+        self.assertEqual(repr(st.data["backfill"]), saved)            # and a dry run changes nothing
+
+    def test_note_without_an_answer_is_never_sent_twice(self):
+        a = game("a", genre="shooter")
+        cfg = cfg_for([a])
+        st = self._known([a])
+        hs = HookSet({"shooter": Hook("s", fail_on={1: None})}, cfg)
+        res = engine.backfill(cfg, st, hs, self._fetched(cfg, [a]), now=NOW, board=False, log=lambda *_: None)
+        self.assertIn("shooter", res.aborted)
+        again = HookSet({"shooter": Hook("s")}, cfg)
+        engine.backfill(cfg, st, again, self._fetched(cfg, [a]), now=NOW, board=False, log=lambda *_: None)
+        self.assertTrue(all("content" not in p for p in again.hooks["shooter"].sent))   # no second ping
+        self.assertEqual(len(again.hooks["shooter"].sent), 1)        # only the catch-up post
+
 
 class BrokenChannelTests(unittest.TestCase):
+    def test_first_run_post_is_not_pushed_out_by_waiting_updates(self):
+        a, n = game("a", genre="shooter"), game("n", genre="other")
+        cfg = cfg_for([a, n])
+        hs = hooks_for(cfg)
+        st = State()
+        res = engine.RunResult()
+        cands = [engine.Candidate(a, a.sources[0], item(f"a{i}", f"Patch {i}", 90 - i), "patch") for i in range(5)]
+        cands.append(engine.Candidate(n, n.sources[0], item("n1", "New game patch", 2), "patch", silent=True))
+        engine.post_all(cfg, st, hs, cands, res, max_posts=3, log=lambda *_: None)
+        self.assertTrue(st.seen(n.sources[0].id, "n1"))
+        self.assertEqual(len(hs.hooks["other"].sent), 1)              # the new game's quiet post went out
+        self.assertNotIn("first-run overflow", res.skipped)
+        self.assertEqual(res.deferred, 3)                             # 3 of a's 5 wait for the next run
+
+    def test_leftover_single_channel_key_does_not_hide_a_missing_genre(self):
+        cfg = cfg_for([game("a", genre="shooter"), game("o", genre="other")])
+        hs = HookSet({"updates": Hook("u"), "other": Hook("o")}, cfg)
+        self.assertIsNone(hs.key_for_genre("shooter"))
+        self.assertEqual(HookSet({"updates": Hook("u")}, cfg).key_for_genre("shooter"), "updates")
+
+    def test_replacing_indexes_cleans_up_even_when_a_later_channel_fails(self):
+        a, b = game("alpha", genre="shooter"), game("beta", genre="other")
+        cfg = cfg_for([a, b])
+        st = State()
+        st.board["channels"] = {"shooter": {"message": "11", "hash": "x"}, "other": {"message": "22", "hash": "y"}}
+        hs = HookSet({"shooter": Hook("s"), "other": Hook("o", fail_on={1: 500})}, cfg)
+        with self.assertRaises(DiscordError):
+            cli._replace_indexes(cfg, st, hs, missing=False)
+        self.assertEqual(hs.hooks["shooter"].deleted, ["11"])         # replaced, and the old one is gone
+        self.assertEqual(hs.hooks["other"].deleted, [])               # not replaced: its old index stays
+        self.assertEqual(st.board["channels"]["other"]["message"], "22")
+        self.assertNotEqual(st.board["channels"]["shooter"]["message"], "11")
     def test_waiting_genre_does_not_take_the_places_of_others(self):
         a, b = game("a", genre="shooter"), game("b", genre="other")
         cfg = cfg_for([a, b])

@@ -227,21 +227,33 @@ def cmd_preview(args) -> int:
     return 0
 
 
+def _replace_indexes(cfg, state, hooks: HookSet, missing: bool) -> dict:
+    """Post each channel's index and delete the one it replaces. The deletes also run when a
+    later channel fails, so no channel is left with two indexes and an untracked old one."""
+    store = board_mod.boards(state, hooks)
+    old = {k: (store.get(k) or {}).get("message") for k, _ in hooks.items()}
+    posted: dict = {}
+    try:
+        posted = board_mod.init(cfg, state, hooks, _log, only_missing=missing)
+    finally:
+        for key, was in old.items():
+            now = (store.get(key) or {}).get("message")
+            if was and now and now != was:
+                try:
+                    hooks.hooks[key].delete(was)
+                except DiscordError as exc:
+                    _log(f"  ! could not delete the old index {was} in {key} ({exc}): delete it by hand")
+    return posted
+
+
 def cmd_board(args) -> int:
     cfg = load_config(args.root, REGISTRY)
     state = State.load(args.state)
     hooks = _hooks(cfg, args)
     _check_hooks(hooks)
     if args.init:
-        store = board_mod.boards(state, hooks)
-        old = {k: (store.get(k) or {}).get("message") for k, _ in hooks.items()}
-        posted = board_mod.init(cfg, state, hooks, _log, only_missing=args.missing)
+        posted = _replace_indexes(cfg, state, hooks, args.missing)
         for key, mid in posted.items():
-            if old.get(key) and old[key] != mid:
-                try:
-                    hooks.hooks[key].delete(old[key])
-                except DiscordError:
-                    pass
             _log(f"pin this message in {key}: {mid}")
         return _report_broken(hooks, "Game updates index")
     edits = board_mod.refresh(cfg, state, hooks, _log)

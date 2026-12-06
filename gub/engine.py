@@ -325,17 +325,18 @@ def select(cfg: Config, state: State, fetched: list[tuple], result: RunResult, n
 
 
 def apply_cap(state: State, cands: list[Candidate], cap: int, result: RunResult) -> list[Candidate]:
-    """Keep at most `cap` posts. Regular posts go oldest first (the rest waits for the next
-    run); first-run posts keep only the newest and forget the others for good."""
+    """Keep at most `cap` posts. First-run posts get their places first, newest first: one that
+    does not fit is forgotten for good, so it must never lose its place to a regular post. Then
+    regular posts, oldest first; the regular ones that do not fit simply wait for the next run."""
     normal = sorted((c for c in cands if not c.silent), key=lambda c: c.ts)
     silent = sorted((c for c in cands if c.silent), key=lambda c: c.ts, reverse=True)
-    keep = normal[:cap]
-    result.deferred += max(0, len(normal) - cap)
-    room = max(0, cap - len(keep))
-    keep += silent[:room]
-    for c in silent[room:]:
+    keep = silent[:cap]
+    for c in silent[cap:]:
         state.mark_seen(c.spec.id, c.item.all_uids())
         result.skip("first-run overflow")
+    room = max(0, cap - len(keep))
+    keep += normal[:room]
+    result.deferred += max(0, len(normal) - room)
     return sorted(keep, key=lambda c: c.ts)
 
 
@@ -575,7 +576,7 @@ def backfill_picks(cfg: Config, fetched: list[tuple], days: float, per_channel: 
     if left and log:
         log(f"  left for the next normal run (new, it pings as usual): {', '.join(sorted(left))}")
     for key in out:
-        out[key] = sorted(out[key], key=lambda c: c.ts)[-per_channel:]
+        out[key] = sorted(out[key], key=lambda c: c.ts)[-per_channel:] if per_channel > 0 else []
     return out
 
 
@@ -632,7 +633,8 @@ def backfill(cfg: Config, state: State, hook, fetched: list[tuple], *, ctx: Cont
     if ctx is not None and registry:
         enrich_all([c for key, _ in todo for c in picks.get(key, [])], ctx, registry,
                    int(cfg.settings["limits"].get("enrich", 30)) * 3, cfg.settings["limits"].get("enrich_seconds"))
-    progress = state.data.setdefault("backfill", {}) if not hooks.dry_run else {}
+    # a dry run previews against a copy of the saved progress, so it shows what a real run would send
+    progress = state.data.setdefault("backfill", {}) if not hooks.dry_run else copy.deepcopy(state.data.get("backfill") or {})
     now_ts = int(utcnow().timestamp())
     finished, unfinished = [], []
 
@@ -641,27 +643,40 @@ def backfill(cfg: Config, state: State, hook, fetched: list[tuple], *, ctx: Cont
         state.save()
 
     for key, h in todo:
-        prog = progress.setdefault(key, {}) if not h.dry_run else {}
+        prog = progress.setdefault(key, {})
         if prog.get("done"):
             log(f"  {key}: backfilled already, nothing to do")
             finished.append(key)
             continue
         posted = prog.setdefault("posted", [])
-        info = None if h.dry_run else getattr(h, "info", None)
-        chan = str(((info() if info else None) or {}).get("channel_id") or "")
+        chan = ""
+        info = getattr(h, "info", None)
+        if info:
+            try:
+                chan = str((info() or {}).get("channel_id") or "")
+            except DiscordError:
+                chan = ""
         cands = []
         for c in picks.get(key, []):
             if _pick_id(c) in posted:
                 continue
             latest = state.latest(c.game.key) or {}
-            if chan and f"/{chan}/" in str(latest.get("url") or "") and float(latest.get("ts") or 0) >= c.ts:
-                continue                                   # a normal run already posted it in this channel
+            if chan and f"/{chan}/" in str(latest.get("url") or ""):
+                # this game's latest post is already in this channel (that very update, or a copy
+                # of it that the bot recognised as a duplicate, an edit or backlog): never repeat it
+                continue
             cands.append(c)
         sent = 0
         noted = "earlier" if prog.get("note") else "skipped"
         try:
             if note and not prog.get("note"):
-                resp = h.send(note_message(cfg, hooks.genres_for(key), len(cands) + len(posted), days))
+                try:
+                    resp = h.send(note_message(cfg, hooks.genres_for(key), len(cands) + len(posted), days))
+                except DiscordError as exc:
+                    if exc.status is None and not h.dry_run:
+                        prog["note"] = "unconfirmed"     # it may be in the channel: never ping twice
+                        save()
+                    raise
                 result.posted_messages += 1
                 noted = "posted"
                 if not h.dry_run:

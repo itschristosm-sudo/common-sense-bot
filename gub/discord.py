@@ -269,7 +269,9 @@ class HookSet:
     """The webhooks of a run, one per channel key, and which channel each game goes to.
 
     settings["channels"] maps a genre to a channel key; by default a genre goes to the
-    channel of the same name, else to the legacy single channel (settings["channel"]).
+    channel of the same name. The legacy single channel (settings["channel"]) takes a genre
+    only when it is the one and only webhook, so with several channels a missing or misspelled
+    key is reported instead of quietly landing in a leftover channel.
     A HookSet made from one webhook (key ANY) sends everything there."""
 
     def __init__(self, hooks: dict, cfg=None):
@@ -302,7 +304,7 @@ class HookSet:
         if wanted in self.hooks:
             return wanted
         legacy = settings.get("channel")
-        if legacy in self.hooks:
+        if legacy in self.hooks and len(self.hooks) == 1:
             return legacy
         return None
 

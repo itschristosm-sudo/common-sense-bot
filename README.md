@@ -43,15 +43,23 @@ On GitHub, Actions > Game updates > Run workflow runs `run` by default; choose `
 
 The backfill is meant to run right after switching to new channels. It posts, per channel, a
 note that pings the channel's role once, then the latest already-known update of each game from
-the past week (quietly), then the pinned list. Updates the bot has not handled yet are left to the
-next normal run (they ping as usual), and so are games a normal run already posted in that
-channel. Its progress is kept per channel in `state.json` (`backfill`), so running it again only
-finishes what an earlier attempt left undone; delete a channel's entry there to redo it.
+the past week (quietly, at most 15 per channel, newest games first), then the pinned list. New
+updates the bot has not handled yet are left to the next normal run (they ping as usual), and so
+are games whose latest post is already in that channel. Its progress is kept per channel in
+`state.json` (`backfill`), so running it again only finishes what an earlier attempt left undone.
+If a channel is ever recreated, delete its entries under `backfill` and `board` > `channels` in
+`state.json`, then run `python -m gub backfill --channels <key>`. `--dry-run` previews exactly
+what a real run would send.
 
 If the webhook of a channel is missing from the secret or was deleted, the other channels keep
 posting, that genre's sources wait (they are not read), and the job ends with exit code 2 so the
-run shows red on GitHub. A job always starts from the newest saved state, and it fails loudly if
-its state could not be saved.
+run shows red on GitHub. A leftover single-channel key (`updates`) never takes a genre's place
+while there are several channels. A job always starts from the newest saved state, and it fails
+loudly if its state could not be saved.
+
+If a channel's pinned list gets deleted, Run workflow > `board-init` posts a new one for that
+channel only; pin it. `board --init` without `--missing` replaces every list and deletes the old
+ones, also when it fails part-way.
 
 The webhook URLs come from the `DISCORD_WEBHOOKS` secret: a JSON object with one URL per channel
 key, e.g. `{"shooter": "<url>", "rpg": "<url>", ...}` (a bare URL still works for a single
