@@ -29,6 +29,13 @@ class ClassifyTests(unittest.TestCase):
         self.assertEqual(classify("Winter Sale: 50% off"), "promo")
         self.assertEqual(classify("Community Spotlight: fan art"), "promo")
 
+    def test_ban_and_penalty_notices_are_noise(self):
+        for t in ["PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+                  "G.T.I. Security | Notice of penalties for violations",
+                  "Ban Announcement - November", "Penalty list for cheating"]:
+            self.assertEqual(classify(t, hint="news"), "promo", t)
+        self.assertEqual(classify("Forza Horizon 6 Anti-Cheat Update"), "patch")   # a real update stays one
+
     def test_hints_and_tags(self):
         self.assertEqual(classify("Something vague", tags=["patchnotes"]), "patch")
         self.assertEqual(classify("Something vague", hint="patch"), "patch")

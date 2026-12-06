@@ -27,7 +27,8 @@ PATCH = re.compile(
     _F,
 )
 NOISE = re.compile(
-    r"\b(crackdown|ban\s*(?:wave|list|report)s?|banned\s+(?:accounts?|players?)|account\s+restrictions?|cheat(?:ers|ing)\s+(?:report|bans?)"
+    r"\b(crackdown|ban\s*(?:wave|list|report)s?|bans?\s+(?:notice|announcement)s?|banned\s+(?:accounts?|players?)"
+    r"|notice\s+of\s+penalt(?:y|ies)|penalt(?:y|ies)\s+(?:notice|list|report)s?|account\s+restrictions?|cheat(?:ers|ing)\s+(?:report|bans?)"
     r"|steam\s+awards?|nominat(?:e|ed|ion|ions)|labor\s+of\s+love|vote\s+for|game\s+of\s+the\s+year|screenshot\s+(?:contest|competition)"
     r"|twitch\s+drops?|survey|merch(?:andise)?|soundtrack|vinyl|plush|cosplay|fan\s*-?\s*art|esports?|grand\s+finals?|tournament"
     r"|championship|day\s+\d+\s+(?:is\s+)?live|watch\s+party|livestream|live\s+stream|dev\s*stream"
