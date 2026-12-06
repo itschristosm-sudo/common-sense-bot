@@ -1,0 +1,59 @@
+name: Game updates
+
+on:
+  schedule:
+    - cron: "8,38 * * * *"      # every 30 minutes (GitHub may start it a few minutes late)
+  workflow_dispatch:             # "Run workflow" button for a manual run
+    inputs:
+      command:
+        description: "What to run (normally: run)"
+        type: choice
+        options: [run, backfill, board-init]
+        default: run
+
+permissions:
+  contents: write                # lets the job save state/state.json (what was already posted)
+
+concurrency:
+  group: game-updates
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5               # a normal run takes well under a minute (billed per started minute)
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}  # the newest saved state, also for a run that waited behind another one
+
+      - name: Post new game updates to Discord
+        env:
+          DISCORD_WEBHOOKS: ${{ secrets.DISCORD_WEBHOOKS }}
+          COMMAND: ${{ inputs.command }}
+        run: |
+          case "$COMMAND" in
+            backfill) python3 -m gub backfill ;;
+            board-init) python3 -m gub board --init --missing ;;
+            *) python3 -m gub run ;;
+          esac
+
+      - name: Remember what was posted
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain -- state)" ]; then
+            git config user.name "game-updates-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state
+            git commit -q -m "Update bot state"
+            for i in 1 2 3; do
+              git push -q && exit 0
+              if ! git pull -q --rebase; then
+                git rebase --abort
+                echo "::error::this run's memory clashes with a newer one and was not saved; the next run may repeat its posts"
+                exit 1
+              fi
+            done
+            echo "::error::could not save the bot's memory (state/state.json)"
+            exit 1
+          fi

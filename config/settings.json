@@ -1,0 +1,98 @@
+{
+ "channel": "updates",
+ "channels": {
+  "shooter": "shooter",
+  "rpg": "rpg",
+  "strategy": "strategy",
+  "survival": "survival",
+  "sports": "sports",
+  "other": "other"
+ },
+ "roles": {},
+ "genre_roles": {
+  "shooter": "1579125009723555990",
+  "rpg": "1579125116024135873",
+  "strategy": "1579125247838527669",
+  "survival": "1579125329325195326",
+  "sports": "1579125407372939324",
+  "other": "1579125487341404263"
+ },
+ "ping_kinds": [
+  "patch",
+  "hotfix",
+  "major"
+ ],
+ "post_style": "card",
+ "welcome_channel": "1575482982360424548",
+ "genres": {
+  "shooter": {
+   "label": "Shooter",
+   "plural": "Shooters",
+   "emoji": "🔫",
+   "color": 15158332
+  },
+  "rpg": {
+   "label": "MMO & RPG",
+   "plural": "MMOs & RPGs",
+   "emoji": "🐉",
+   "color": 10181046
+  },
+  "strategy": {
+   "label": "MOBA & Strategy",
+   "plural": "MOBA, Strategy & Cards",
+   "emoji": "🏰",
+   "color": 3447003
+  },
+  "survival": {
+   "label": "Survival & Co-op",
+   "plural": "Survival & Co-op",
+   "emoji": "⛺",
+   "color": 3066993
+  },
+  "sports": {
+   "label": "Sports & Racing",
+   "plural": "Sports, Racing & Fighting",
+   "emoji": "🏎️",
+   "color": 15844367
+  },
+  "other": {
+   "label": "Sandbox & More",
+   "plural": "Sandbox, Sim & More",
+   "emoji": "🎲",
+   "color": 9807270
+  }
+ },
+ "skip_kinds": [
+  "promo"
+ ],
+ "max_age_days": 10,
+ "bootstrap": {
+  "days": 2,
+  "max_per_game": 1
+ },
+ "duplicate_window_days": 3,
+ "backlog_margin_hours": 24,
+ "limits": {
+  "max_posts_per_run": 30,
+  "max_items_per_source": 4,
+  "fetch_items": 12,
+  "workers": 20,
+  "enrich": 30,
+  "fetch_seconds": 25,
+  "enrich_seconds": 10,
+  "excerpt": {
+   "patch": 450,
+   "hotfix": 380,
+   "major": 450,
+   "maintenance": 260,
+   "event": 300,
+   "news": 300,
+   "promo": 200
+  }
+ },
+ "board": {
+  "enabled": true,
+  "recent_days": 7
+ },
+ "post_gap_seconds": 1.1
+}

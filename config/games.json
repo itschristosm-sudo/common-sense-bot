@@ -1,0 +1,2459 @@
+{
+ "games": [
+  {
+   "key": "apex",
+   "name": "Apex Legends",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1172470
+    }
+   ]
+  },
+  {
+   "key": "arc-raiders",
+   "name": "ARC Raiders",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1808500
+    }
+   ]
+  },
+  {
+   "key": "arena-breakout",
+   "name": "Arena Breakout: Infinite",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2073620
+    }
+   ],
+   "short": "Arena Breakout"
+  },
+  {
+   "key": "battlefield-6",
+   "name": "Battlefield 6",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2807960
+    }
+   ]
+  },
+  {
+   "key": "borderlands-4",
+   "name": "Borderlands 4",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1285190,
+     "exclude": "weekly activities"
+    }
+   ]
+  },
+  {
+   "key": "call-of-duty",
+   "name": "Call of Duty",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1938090
+    }
+   ],
+   "short": "CoD / Warzone"
+  },
+  {
+   "key": "cs2",
+   "name": "Counter-Strike 2",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 730
+    }
+   ],
+   "short": "CS2"
+  },
+  {
+   "key": "deadlock",
+   "name": "Deadlock",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1422450
+    }
+   ]
+  },
+  {
+   "key": "delta-force",
+   "name": "Delta Force",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2507950,
+     "exclude": "\\bdraw\\b|happy hour|bundle"
+    }
+   ]
+  },
+  {
+   "key": "destiny-2",
+   "name": "Destiny 2",
+   "genre": "shooter",
+   "icon_appid": 1085660,
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://www.bungie.net/en/rss/News",
+     "include": "destiny",
+     "link_prefix": "https://www.bungie.net",
+     "label": "bungie.net"
+    }
+   ]
+  },
+  {
+   "key": "enlisted",
+   "name": "Enlisted",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2051620
+    }
+   ]
+  },
+  {
+   "key": "the-first-descendant",
+   "name": "The First Descendant",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2074920
+    }
+   ],
+   "short": "First Descendant"
+  },
+  {
+   "key": "fortnite",
+   "name": "Fortnite",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://status.epicgames.com/api/v2/scheduled-maintenances.json",
+     "items": "scheduled_maintenances",
+     "where": {
+      "path": "name",
+      "matches": "^Fortnite"
+     },
+     "id": "id",
+     "title": "name",
+     "link": "shortlink",
+     "date": "created_at",
+     "body": "incident_updates.0.body",
+     "body_format": "text",
+     "kind": "maintenance",
+     "label": "Epic Games status"
+    }
+   ]
+  },
+  {
+   "key": "fragpunk",
+   "name": "FragPunk",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2943650
+    }
+   ]
+  },
+  {
+   "key": "gray-zone-warfare",
+   "name": "Gray Zone Warfare",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2479810
+    }
+   ]
+  },
+  {
+   "key": "halo-infinite",
+   "name": "Halo Infinite",
+   "genre": "shooter",
+   "icon_appid": 1240440,
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://support.halowaypoint.com/api/v2/help_center/en-us/sections/4410503655444/articles.json?sort_by=created_at&sort_order=desc&per_page=3",
+     "items": "articles",
+     "id": "id",
+     "title": "title",
+     "link": "html_url",
+     "date": "created_at",
+     "body": "body",
+     "kind": "patch",
+     "label": "Halo Waypoint"
+    }
+   ]
+  },
+  {
+   "key": "helldivers-2",
+   "name": "HELLDIVERS 2",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 553850
+    }
+   ],
+   "short": "Helldivers 2"
+  },
+  {
+   "key": "hell-let-loose",
+   "name": "Hell Let Loose",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 686810
+    }
+   ],
+   "short": "HLL"
+  },
+  {
+   "key": "hll-vietnam",
+   "name": "Hell Let Loose: Vietnam",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3079210
+    }
+   ],
+   "short": "HLL: Vietnam"
+  },
+  {
+   "key": "hunt-showdown",
+   "name": "Hunt: Showdown 1896",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 594650
+    }
+   ],
+   "short": "Hunt: Showdown"
+  },
+  {
+   "key": "killing-floor-3",
+   "name": "Killing Floor 3",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1430190
+    }
+   ]
+  },
+  {
+   "key": "marathon",
+   "name": "Marathon",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3065800
+    }
+   ]
+  },
+  {
+   "key": "marvel-rivals",
+   "name": "Marvel Rivals",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2767030
+    }
+   ]
+  },
+  {
+   "key": "mecha-break",
+   "name": "Mecha BREAK",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2452280
+    }
+   ]
+  },
+  {
+   "key": "naraka",
+   "name": "NARAKA: BLADEPOINT",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1203220
+    }
+   ],
+   "short": "Naraka"
+  },
+  {
+   "key": "overwatch",
+   "name": "Overwatch",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2357570
+    },
+    {
+     "type": "feed",
+     "url": "https://us.forums.blizzard.com/en/overwatch/c/announcements/5.rss",
+     "label": "Blizzard forums"
+    }
+   ]
+  },
+  {
+   "key": "pubg",
+   "name": "PUBG: BATTLEGROUNDS",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 578080
+    }
+   ],
+   "short": "PUBG"
+  },
+  {
+   "key": "r6-siege",
+   "name": "Rainbow Six Siege",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 359550
+    }
+   ],
+   "short": "R6 Siege"
+  },
+  {
+   "key": "ready-or-not",
+   "name": "Ready or Not",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1144200
+    }
+   ]
+  },
+  {
+   "key": "squad",
+   "name": "Squad",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 393380
+    }
+   ]
+  },
+  {
+   "key": "stalker-2",
+   "name": "S.T.A.L.K.E.R. 2",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1643320
+    }
+   ],
+   "short": "STALKER 2"
+  },
+  {
+   "key": "tarkov",
+   "name": "Escape from Tarkov",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3932890
+    }
+   ],
+   "short": "Tarkov"
+  },
+  {
+   "key": "tf2",
+   "name": "Team Fortress 2",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 440
+    }
+   ],
+   "short": "TF2"
+  },
+  {
+   "key": "the-finals",
+   "name": "THE FINALS",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2073850
+    }
+   ],
+   "short": "The Finals"
+  },
+  {
+   "key": "valorant",
+   "name": "VALORANT",
+   "short": "Valorant",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://playvalorant.com/en-us/news/game-updates/",
+     "extract": "next",
+     "items": "props.pageProps.page.blades[type=articleCardGrid].items",
+     "id": "analytics.contentId",
+     "title": "title",
+     "link": "action.payload.url",
+     "link_prefix": "https://playvalorant.com",
+     "date": "publishedAt",
+     "body": "description.body",
+     "image": "media.url",
+     "tags": "tags",
+     "where": {
+      "path": "action.type",
+      "not_matches": "youtube"
+     },
+     "label": "playvalorant.com",
+     "full": {
+      "mode": "next",
+      "min_chars": 400
+     }
+    }
+   ]
+  },
+  {
+   "key": "war-thunder",
+   "name": "War Thunder",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 236390
+    }
+   ],
+   "skip_kinds": [
+    "promo",
+    "news",
+    "event"
+   ]
+  },
+  {
+   "key": "warframe",
+   "name": "Warframe",
+   "genre": "shooter",
+   "icon_appid": 230410,
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://www.warframe.com/en/news/get_posts?page=1",
+     "items": "posts",
+     "id": "url",
+     "title": "title",
+     "link": "url",
+     "date": "date",
+     "date_offset_hours": -5,
+     "body": "description",
+     "body_format": "text",
+     "image": "image",
+     "label": "warframe.com"
+    },
+    {
+     "type": "scrape",
+     "url": "https://www.warframe.com/en/patch-notes/pc",
+     "kind": "patch",
+     "id_with_title": true,
+     "label": "warframe.com",
+     "date_format": "%b %d, %Y",
+     "split": "<div class=\"record\">",
+     "patterns": [
+      "<div class=\"record\">.*?<a href=\"(?P<link>[^\"]*?/patch-notes/pc/(?P<id>\\d+(?:-\\d+)+))\"[^>]*>.*?<h3 class=\"title\">\\s*(?:<div class=\"tag[^\"]*\">.*?</div>)?\\s*(?P<title>.*?)</h3>(?:.*?<date>(?P<date>[^<]+)</date>)?",
+      "<li>\\s*<a href=\"(?P<link>[^\"]*?/patch-notes/pc/(?P<id>\\d+(?:-\\d+)+))\"[^>]*>(?P<title>[^<]*?Hotfix[^<]*)</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world-of-tanks",
+   "name": "World of Tanks",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1407200
+    }
+   ],
+   "short": "WoT"
+  },
+  {
+   "key": "world-of-warships",
+   "name": "World of Warships",
+   "genre": "shooter",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 552990
+    }
+   ],
+   "short": "WoWS"
+  },
+  {
+   "key": "aion-2",
+   "name": "AION 2",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3393110,
+     "exclude": "account restrictions|restricted accounts|\\bbann?(?:ed|s)?\\b"
+    }
+   ]
+  },
+  {
+   "key": "aion-classic",
+   "name": "AION Classic (NA)",
+   "short": "AION Classic",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://api-global-community.plaync.com/aionncw/board/classicnotice_en/article/search/moreArticle?isVote=true&moreSize=20&moreDirection=BEFORE&previousArticleId=0",
+     "items": "contentList",
+     "id": "id",
+     "title": "title",
+     "link_template": "https://aiononline.plaync.com/en-us/board/classicnotice/view?articleId={id}",
+     "date": "timestamps.postedAt",
+     "body": "summary",
+     "body_format": "text",
+     "image": "thumbnailUrl",
+     "tags": "categoryBoard.boardName",
+     "where": {
+      "path": "categoryBoard.boardName",
+      "matches": "patch notes|announcements"
+     },
+     "label": "plaync.com",
+     "full": {
+      "mode": "json",
+      "url": "https://api-global-community.plaync.com/aionncw/board/classicnotice_en/article/{id}",
+      "path": "article.content.content",
+      "min_chars": 300
+     }
+    }
+   ]
+  },
+  {
+   "key": "albion",
+   "name": "Albion Online",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 761890
+    }
+   ]
+  },
+  {
+   "key": "black-desert",
+   "name": "Black Desert",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 582660
+    }
+   ],
+   "short": "BDO"
+  },
+  {
+   "key": "bg3",
+   "name": "Baldur's Gate 3",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1086940
+    }
+   ],
+   "short": "BG3"
+  },
+  {
+   "key": "blue-protocol",
+   "name": "Blue Protocol: Star Resonance",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3681810
+    }
+   ],
+   "short": "Blue Protocol"
+  },
+  {
+   "key": "crimson-desert",
+   "name": "Crimson Desert",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3321460
+    }
+   ]
+  },
+  {
+   "key": "cyberpunk-2077",
+   "name": "Cyberpunk 2077",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1091500
+    }
+   ],
+   "short": "Cyberpunk"
+  },
+  {
+   "key": "diablo-4",
+   "name": "Diablo IV",
+   "short": "Diablo 4",
+   "genre": "rpg",
+   "icon_appid": 2344520,
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://news.blizzard.com/en-us/api/feed/blizzard?offset=0&feedCxpProductIds[]=blt795c314400d7ded9",
+     "items": "contentItems",
+     "id_template": "{properties.newsId}:{properties.title}",
+     "title": "properties.title",
+     "link": "properties.newsUrl",
+     "date": "properties.lastUpdated",
+     "body": "properties.summary",
+     "image": "properties.staticAsset.imageUrl",
+     "tags": "properties.category",
+     "label": "news.blizzard.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<section class=\"blog\"[^>]*>(.*?)</section>",
+      "min_chars": 400
+     }
+    },
+    {
+     "type": "feed",
+     "url": "https://us.forums.blizzard.com/en/d4/groups/blizzard-tracker/posts.rss",
+     "link_match": "/1$",
+     "label": "Blizzard forums"
+    }
+   ]
+  },
+  {
+   "key": "d2r",
+   "name": "Diablo II: Resurrected",
+   "short": "Diablo II R",
+   "genre": "rpg",
+   "icon_appid": 2536520,
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://news.blizzard.com/en-us/api/feed/blizzard?offset=0&feedCxpProductIds[]=blt54fbd3787a705054",
+     "items": "contentItems",
+     "id_template": "{properties.newsId}:{properties.title}",
+     "title": "properties.title",
+     "link": "properties.newsUrl",
+     "date": "properties.lastUpdated",
+     "body": "properties.summary",
+     "image": "properties.staticAsset.imageUrl",
+     "tags": "properties.category",
+     "label": "news.blizzard.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<section class=\"blog\"[^>]*>(.*?)</section>",
+      "min_chars": 400
+     }
+    }
+   ]
+  },
+  {
+   "key": "diablo-immortal",
+   "name": "Diablo Immortal",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://us.forums.blizzard.com/en/diablo-immortal/c/announcements/19.rss",
+     "label": "Blizzard forums"
+    },
+    {
+     "type": "json",
+     "url": "https://news.blizzard.com/en-us/api/feed/blizzard?offset=0&feedCxpProductIds[]=blt525c436e4a1b0a97",
+     "items": "contentItems",
+     "id_template": "{properties.newsId}:{properties.title}",
+     "title": "properties.title",
+     "link": "properties.newsUrl",
+     "date": "properties.lastUpdated",
+     "body": "properties.summary",
+     "image": "properties.staticAsset.imageUrl",
+     "tags": "properties.category",
+     "label": "news.blizzard.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<section class=\"blog\"[^>]*>(.*?)</section>",
+      "min_chars": 400
+     },
+     "exclude": "patch notes"
+    }
+   ]
+  },
+  {
+   "key": "dune-awakening",
+   "name": "Dune: Awakening",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1172710
+    }
+   ]
+  },
+  {
+   "key": "elden-ring",
+   "name": "ELDEN RING",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1245620
+    }
+   ],
+   "short": "Elden Ring"
+  },
+  {
+   "key": "arknights-endfield",
+   "name": "Arknights: Endfield",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 4732690
+    }
+   ],
+   "short": "Endfield"
+  },
+  {
+   "key": "eso",
+   "name": "The Elder Scrolls Online",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 306130
+    }
+   ],
+   "short": "ESO"
+  },
+  {
+   "key": "eve",
+   "name": "EVE Online",
+   "short": "EVE",
+   "genre": "rpg",
+   "icon_appid": 8500,
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://www.eveonline.com/rss",
+     "label": "eveonline.com"
+    }
+   ]
+  },
+  {
+   "key": "expedition-33",
+   "name": "Clair Obscur: Expedition 33",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1903340
+    }
+   ],
+   "short": "Expedition 33"
+  },
+  {
+   "key": "fallout-76",
+   "name": "Fallout 76",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1151340
+    }
+   ]
+  },
+  {
+   "key": "ffxiv",
+   "name": "FINAL FANTASY XIV",
+   "short": "FFXIV",
+   "genre": "rpg",
+   "icon_appid": 39210,
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://na.finalfantasyxiv.com/lodestone/news/topics.xml",
+     "label": "Lodestone"
+    },
+    {
+     "type": "feed",
+     "url": "https://na.finalfantasyxiv.com/lodestone/news/news.xml",
+     "label": "Lodestone",
+     "include": "maintenance|patch|update|hotfix|known issue|notes"
+    }
+   ]
+  },
+  {
+   "key": "genshin",
+   "name": "Genshin Impact",
+   "short": "Genshin",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=2&page_size=10&type=1",
+     "headers": {
+      "x-rpc-language": "en-us"
+     },
+     "items": "data.list",
+     "id": "post.post_id",
+     "title": "post.subject",
+     "link_template": "https://www.hoyolab.com/article/{post.post_id}",
+     "date": "post.created_at",
+     "body": [
+      "post.desc",
+      "post.content"
+     ],
+     "body_format": "text",
+     "image": [
+      "cover_list.0.url",
+      "image_list.0.url"
+     ],
+     "include": "update details|maintenance|known issues|compensation|patch|version [\\d.]+ update",
+     "label": "HoYoLAB"
+    }
+   ]
+  },
+  {
+   "key": "gw2",
+   "name": "Guild Wars 2",
+   "short": "GW2",
+   "genre": "rpg",
+   "icon_appid": 1284210,
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://www.guildwars2.com/en/feed/",
+     "label": "guildwars2.com"
+    }
+   ]
+  },
+  {
+   "key": "hades-2",
+   "name": "Hades II",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1145350
+    }
+   ]
+  },
+  {
+   "key": "infinity-nikki",
+   "name": "Infinity Nikki",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3164330
+    }
+   ]
+  },
+  {
+   "key": "kcd2",
+   "name": "Kingdom Come: Deliverance II",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1771300
+    }
+   ],
+   "short": "KCD II"
+  },
+  {
+   "key": "last-epoch",
+   "name": "Last Epoch",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 899770
+    }
+   ]
+  },
+  {
+   "key": "lineage-2",
+   "name": "Lineage II (NA)",
+   "short": "Lineage II",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://api-global-community.plaync.com/lin2ncw/board/l2live_en/article/search/moreArticle?isVote=true&moreSize=20&moreDirection=BEFORE&previousArticleId=0",
+     "items": "contentList",
+     "id": "id",
+     "title": "title",
+     "link_template": "https://na-lineage2.plaync.com/en-us/board/l2live/view?articleId={id}",
+     "date": "timestamps.postedAt",
+     "body": "summary",
+     "body_format": "text",
+     "image": "thumbnailUrl",
+     "tags": "categoryBoard.boardName",
+     "where": {
+      "path": "categoryBoard.boardName",
+      "matches": "patch notes|announcements"
+     },
+     "label": "plaync.com",
+     "full": {
+      "mode": "json",
+      "url": "https://api-global-community.plaync.com/lin2ncw/board/l2live_en/article/{id}",
+      "path": "article.content.content",
+      "min_chars": 300
+     }
+    }
+   ]
+  },
+  {
+   "key": "lost-ark",
+   "name": "Lost Ark",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1599340
+    }
+   ]
+  },
+  {
+   "key": "mh-wilds",
+   "name": "Monster Hunter Wilds",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2246340
+    }
+   ],
+   "short": "MH Wilds"
+  },
+  {
+   "key": "nightreign",
+   "name": "ELDEN RING NIGHTREIGN",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2622380
+    }
+   ],
+   "short": "Nightreign"
+  },
+  {
+   "key": "osrs",
+   "name": "Old School RuneScape",
+   "short": "OSRS",
+   "genre": "rpg",
+   "icon_appid": 1343370,
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://secure.runescape.com/m=news/latest_news.rss?oldschool=true",
+     "label": "oldschool.runescape.com"
+    }
+   ]
+  },
+  {
+   "key": "phantom-blade-zero",
+   "name": "Phantom Blade Zero",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 4115450
+    }
+   ]
+  },
+  {
+   "key": "poe",
+   "name": "Path of Exile",
+   "short": "PoE",
+   "genre": "rpg",
+   "icon_appid": 238960,
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://www.pathofexile.com/news/rss",
+     "label": "pathofexile.com"
+    },
+    {
+     "type": "scrape",
+     "url": "https://www.pathofexile.com/forum/view-forum/patch-notes",
+     "patterns": "<td class=\"thread\">.*?<a href=\"(?P<link>/forum/view-thread/(?P<id>\\d+))\"[^>]*>\\s*(?P<title>[^<]+?)\\s*</a>.*?<span class=\"post_date\">,?\\s*(?P<date>[^<]+)</span>",
+     "split": "<td class=\"thread\">",
+     "link_prefix": "https://www.pathofexile.com",
+     "date_format": "%b %d, %Y, %I:%M:%S %p",
+     "label": "pathofexile.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<div class=\"content\">(.*?)</div>\\s*</td>",
+      "min_chars": 400
+     },
+     "kind": "patch"
+    }
+   ]
+  },
+  {
+   "key": "poe2",
+   "name": "Path of Exile 2",
+   "short": "PoE 2",
+   "genre": "rpg",
+   "icon_appid": 2694490,
+   "sources": [
+    {
+     "type": "scrape",
+     "url": "https://www.pathofexile.com/forum/view-forum/2212",
+     "patterns": "<td class=\"thread\">.*?<a href=\"(?P<link>/forum/view-thread/(?P<id>\\d+))\"[^>]*>\\s*(?P<title>[^<]+?)\\s*</a>.*?<span class=\"post_date\">,?\\s*(?P<date>[^<]+)</span>",
+     "split": "<td class=\"thread\">",
+     "link_prefix": "https://www.pathofexile.com",
+     "date_format": "%b %d, %Y, %I:%M:%S %p",
+     "label": "pathofexile.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<div class=\"content\">(.*?)</div>\\s*</td>",
+      "min_chars": 400
+     },
+     "kind": "patch"
+    },
+    {
+     "type": "scrape",
+     "url": "https://www.pathofexile.com/forum/view-forum/2211",
+     "patterns": "<td class=\"thread\">.*?<a href=\"(?P<link>/forum/view-thread/(?P<id>\\d+))\"[^>]*>\\s*(?P<title>[^<]+?)\\s*</a>.*?<span class=\"post_date\">,?\\s*(?P<date>[^<]+)</span>",
+     "split": "<td class=\"thread\">",
+     "link_prefix": "https://www.pathofexile.com",
+     "date_format": "%b %d, %Y, %I:%M:%S %p",
+     "label": "pathofexile.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<div class=\"content\">(.*?)</div>\\s*</td>",
+      "min_chars": 400
+     }
+    }
+   ]
+  },
+  {
+   "key": "rob-run",
+   "name": "ROB RUN",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 4262460
+    }
+   ]
+  },
+  {
+   "key": "rs3",
+   "name": "RuneScape",
+   "genre": "rpg",
+   "icon_appid": 1343400,
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://secure.runescape.com/m=news/latest_news.rss",
+     "label": "runescape.com"
+    }
+   ]
+  },
+  {
+   "key": "silksong",
+   "name": "Hollow Knight: Silksong",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1030300
+    }
+   ],
+   "short": "Silksong"
+  },
+  {
+   "key": "star-citizen",
+   "name": "Star Citizen",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://status.robertsspaceindustries.com/index.xml",
+     "include": "deployment|maintenance",
+     "kind": "patch",
+     "label": "RSI status"
+    },
+    {
+     "type": "scrape",
+     "url": "https://robertsspaceindustries.com/patch-notes",
+     "kind": "patch",
+     "label": "robertsspaceindustries.com",
+     "link_prefix": "https://robertsspaceindustries.com",
+     "split": "<a class=\"content-block2",
+     "patterns": "<a class=\"content-block2 hub-block[^\"]*\"\\s+href=\"(?P<link>/comm-link/[^\"]*?/(?P<id>\\d+)-[^\"]*)\".*?<div class=\"title[^\"]*\">\\s*(?P<title>[^<]+?)\\s*</div>"
+    }
+   ]
+  },
+  {
+   "key": "hsr",
+   "name": "Honkai: Star Rail",
+   "short": "Star Rail",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=6&page_size=10&type=1",
+     "headers": {
+      "x-rpc-language": "en-us"
+     },
+     "items": "data.list",
+     "id": "post.post_id",
+     "title": "post.subject",
+     "link_template": "https://www.hoyolab.com/article/{post.post_id}",
+     "date": "post.created_at",
+     "body": [
+      "post.desc",
+      "post.content"
+     ],
+     "body_format": "text",
+     "image": [
+      "cover_list.0.url",
+      "image_list.0.url"
+     ],
+     "include": "update details|maintenance|known issues|compensation|patch|version [\\d.]+ update",
+     "label": "HoYoLAB"
+    }
+   ]
+  },
+  {
+   "key": "starfield",
+   "name": "Starfield",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1716740
+    }
+   ]
+  },
+  {
+   "key": "swtor",
+   "name": "Star Wars: The Old Republic",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1286830
+    }
+   ],
+   "short": "SWTOR"
+  },
+  {
+   "key": "witcher-3",
+   "name": "The Witcher 3",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 292030
+    }
+   ]
+  },
+  {
+   "key": "throne-and-liberty",
+   "name": "THRONE AND LIBERTY",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2429640
+    }
+   ],
+   "short": "Throne and Liberty"
+  },
+  {
+   "key": "where-winds-meet",
+   "name": "Where Winds Meet",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3564740
+    }
+   ]
+  },
+  {
+   "key": "wow",
+   "name": "World of Warcraft",
+   "short": "WoW",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://worldofwarcraft.blizzard.com/en-us/content-update-notes",
+     "extract": {
+      "after": "<script id=\"model\">model"
+     },
+     "items": "blogs",
+     "id_template": "{id}:{title}",
+     "title": "title",
+     "link": [
+      "shortUrl",
+      "url"
+     ],
+     "link_prefix": "https://worldofwarcraft.blizzard.com/en-us",
+     "date": "published",
+     "body": "content",
+     "image": [
+      "image.url",
+      "thumbnail.url"
+     ],
+     "kind": "patch",
+     "label": "worldofwarcraft.com"
+    },
+    {
+     "type": "json",
+     "url": "https://news.blizzard.com/en-us/api/feed/blizzard?offset=0&feedCxpProductIds[]=blt2caca37e42f19839",
+     "items": "contentItems",
+     "id_template": "{properties.newsId}:{properties.title}",
+     "title": "properties.title",
+     "link": "properties.newsUrl",
+     "date": "properties.lastUpdated",
+     "body": "properties.summary",
+     "image": "properties.staticAsset.imageUrl",
+     "tags": "properties.category",
+     "label": "news.blizzard.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<section class=\"blog\"[^>]*>(.*?)</section>",
+      "min_chars": 400
+     },
+     "exclude": "hotfix|update notes|patch notes"
+    }
+   ]
+  },
+  {
+   "key": "wuthering-waves",
+   "name": "Wuthering Waves",
+   "genre": "rpg",
+   "icon_appid": 3513350,
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en/ArticleMenu.json",
+     "items": "",
+     "id": "articleId",
+     "title": "articleTitle",
+     "link_template": "https://wutheringwaves.kurogames.com/en/main/news/detail/{articleId}",
+     "date": "startTime",
+     "date_offset_hours": 8,
+     "image": "suggestCover",
+     "include": "patch notes|maintenance|update|known issues",
+     "label": "kurogames.com",
+     "full": {
+      "mode": "json",
+      "url": "https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en/article/{articleId}.json",
+      "path": "articleContent",
+      "min_chars": 300
+     }
+    }
+   ]
+  },
+  {
+   "key": "zzz",
+   "name": "Zenless Zone Zero",
+   "short": "ZZZ",
+   "genre": "rpg",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=8&page_size=10&type=1",
+     "headers": {
+      "x-rpc-language": "en-us"
+     },
+     "items": "data.list",
+     "id": "post.post_id",
+     "title": "post.subject",
+     "link_template": "https://www.hoyolab.com/article/{post.post_id}",
+     "date": "post.created_at",
+     "body": [
+      "post.desc",
+      "post.content"
+     ],
+     "body_format": "text",
+     "image": [
+      "cover_list.0.url",
+      "image_list.0.url"
+     ],
+     "include": "update details|maintenance|known issues|compensation|patch|version [\\d.]+ update",
+     "label": "HoYoLAB"
+    }
+   ]
+  },
+  {
+   "key": "aoe2",
+   "name": "Age of Empires II: Definitive Edition",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 813780
+    }
+   ],
+   "short": "AoE II"
+  },
+  {
+   "key": "aoe4",
+   "name": "Age of Empires IV",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1466860
+    }
+   ],
+   "short": "AoE IV"
+  },
+  {
+   "key": "bloons-td-6",
+   "name": "Bloons TD 6",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 960090
+    }
+   ],
+   "short": "BTD6"
+  },
+  {
+   "key": "civ-7",
+   "name": "Sid Meier's Civilization VII",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1295660
+    }
+   ],
+   "short": "Civ VII"
+  },
+  {
+   "key": "ck3",
+   "name": "Crusader Kings III",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1158310
+    }
+   ],
+   "short": "CK3"
+  },
+  {
+   "key": "dawn-of-war-4",
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2272360
+    }
+   ],
+   "short": "Dawn of War IV"
+  },
+  {
+   "key": "dota-2",
+   "name": "Dota 2",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 570
+    }
+   ]
+  },
+  {
+   "key": "eu5",
+   "name": "Europa Universalis V",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3450310
+    }
+   ],
+   "short": "EU5"
+  },
+  {
+   "key": "hearthstone",
+   "name": "Hearthstone",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://hearthstone.blizzard.com/en-us/api/blog/articleList/?page=1&pageSize=6&tagsList[]=patch",
+     "items": "",
+     "id": "blogId",
+     "title": "title",
+     "link": "defaultUrl",
+     "date": "publish",
+     "body": "content",
+     "image": [
+      "thumbnail.url",
+      "header.url"
+     ],
+     "kind": "patch",
+     "label": "playhearthstone.com"
+    },
+    {
+     "type": "json",
+     "url": "https://hearthstone.blizzard.com/en-us/api/blog/articleList/?page=1&pageSize=6",
+     "items": "",
+     "id": "blogId",
+     "title": "title",
+     "link": "defaultUrl",
+     "date": "publish",
+     "body": "content",
+     "image": [
+      "thumbnail.url",
+      "header.url"
+     ],
+     "exclude": "patch notes",
+     "label": "playhearthstone.com"
+    }
+   ]
+  },
+  {
+   "key": "hoi4",
+   "name": "Hearts of Iron IV",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 394360
+    }
+   ],
+   "short": "HOI4"
+  },
+  {
+   "key": "lol",
+   "name": "League of Legends",
+   "short": "LoL",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://www.leagueoflegends.com/en-us/news/game-updates/",
+     "extract": "next",
+     "items": "props.pageProps.page.blades[type=articleCardGrid].items",
+     "id": "analytics.contentId",
+     "title": "title",
+     "link": "action.payload.url",
+     "link_prefix": "https://www.leagueoflegends.com",
+     "date": "publishedAt",
+     "body": "description.body",
+     "image": "media.url",
+     "tags": "tags",
+     "where": {
+      "path": "action.type",
+      "not_matches": "youtube"
+     },
+     "label": "leagueoflegends.com",
+     "full": {
+      "mode": "next",
+      "min_chars": 400
+     }
+    }
+   ]
+  },
+  {
+   "key": "manor-lords",
+   "name": "Manor Lords",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1363080
+    }
+   ]
+  },
+  {
+   "key": "marvel-snap",
+   "name": "MARVEL SNAP",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1997040
+    }
+   ],
+   "short": "Marvel Snap"
+  },
+  {
+   "key": "slay-the-spire-2",
+   "name": "Slay the Spire 2",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2868840
+    }
+   ]
+  },
+  {
+   "key": "smite-2",
+   "name": "SMITE 2",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2437170
+    }
+   ]
+  },
+  {
+   "key": "starcraft-2",
+   "name": "StarCraft II",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://news.blizzard.com/en-us/api/feed/blizzard?offset=0&feedCxpProductIds[]=bltede2389c0a8885aa",
+     "items": "contentItems",
+     "id_template": "{properties.newsId}:{properties.title}",
+     "title": "properties.title",
+     "link": "properties.newsUrl",
+     "date": "properties.lastUpdated",
+     "body": "properties.summary",
+     "image": "properties.staticAsset.imageUrl",
+     "tags": "properties.category",
+     "label": "news.blizzard.com",
+     "full": {
+      "mode": "section",
+      "pattern": "<section class=\"blog\"[^>]*>(.*?)</section>",
+      "min_chars": 400
+     },
+     "where": {
+      "path": "properties.cxpProduct.segment",
+      "equals": "starcraft-2"
+     }
+    }
+   ]
+  },
+  {
+   "key": "stellaris",
+   "name": "Stellaris",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 281990
+    }
+   ]
+  },
+  {
+   "key": "tft",
+   "name": "Teamfight Tactics",
+   "short": "TFT",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/",
+     "extract": "next",
+     "items": "props.pageProps.page.blades[type=articleCardGrid].items",
+     "id": "analytics.contentId",
+     "title": "title",
+     "link": "action.payload.url",
+     "link_prefix": "https://teamfighttactics.leagueoflegends.com",
+     "date": "publishedAt",
+     "body": "description.body",
+     "image": "media.url",
+     "tags": "tags",
+     "where": {
+      "path": "action.type",
+      "not_matches": "youtube"
+     },
+     "label": "teamfighttactics.leagueoflegends.com",
+     "full": {
+      "mode": "next",
+      "min_chars": 400
+     }
+    }
+   ]
+  },
+  {
+   "key": "tw-warhammer-3",
+   "name": "Total War: WARHAMMER III",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1142710
+    }
+   ],
+   "short": "TW: Warhammer III"
+  },
+  {
+   "key": "wild-rift",
+   "name": "League of Legends: Wild Rift",
+   "short": "Wild Rift",
+   "genre": "strategy",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/",
+     "extract": "next",
+     "items": "props.pageProps.page.blades[type=articleCardGrid].items",
+     "id": "analytics.contentId",
+     "title": "title",
+     "link": "action.payload.url",
+     "link_prefix": "https://wildrift.leagueoflegends.com",
+     "date": "publishedAt",
+     "body": "description.body",
+     "image": "media.url",
+     "tags": "tags",
+     "where": {
+      "path": "action.type",
+      "not_matches": "youtube"
+     },
+     "label": "wildrift.leagueoflegends.com",
+     "full": {
+      "mode": "next",
+      "min_chars": 400
+     }
+    }
+   ]
+  },
+  {
+   "key": "7-days-to-die",
+   "name": "7 Days to Die",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 251570
+    }
+   ],
+   "short": "7DTD"
+  },
+  {
+   "key": "abiotic-factor",
+   "name": "Abiotic Factor",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 427410
+    }
+   ]
+  },
+  {
+   "key": "among-us",
+   "name": "Among Us",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 945360
+    }
+   ]
+  },
+  {
+   "key": "ark-sa",
+   "name": "ARK: Survival Ascended",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2399830
+    }
+   ],
+   "short": "ARK: SA"
+  },
+  {
+   "key": "darktide",
+   "name": "Warhammer 40,000: Darktide",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1361210
+    }
+   ],
+   "short": "Darktide"
+  },
+  {
+   "key": "dayz",
+   "name": "DayZ",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 221100
+    }
+   ]
+  },
+  {
+   "key": "dead-by-daylight",
+   "name": "Dead by Daylight",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 381210
+    }
+   ],
+   "short": "DBD"
+  },
+  {
+   "key": "deep-rock",
+   "name": "Deep Rock Galactic",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 548430
+    }
+   ],
+   "short": "DRG"
+  },
+  {
+   "key": "dst",
+   "name": "Don't Starve Together",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 322330
+    }
+   ],
+   "short": "DST"
+  },
+  {
+   "key": "enshrouded",
+   "name": "Enshrouded",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1203620
+    }
+   ]
+  },
+  {
+   "key": "grounded-2",
+   "name": "Grounded 2",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2661300
+    }
+   ]
+  },
+  {
+   "key": "lethal-company",
+   "name": "Lethal Company",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1966720
+    }
+   ]
+  },
+  {
+   "key": "no-mans-sky",
+   "name": "No Man's Sky",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 275850
+    }
+   ]
+  },
+  {
+   "key": "once-human",
+   "name": "Once Human",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2139460
+    }
+   ]
+  },
+  {
+   "key": "palworld",
+   "name": "Palworld",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1623730
+    }
+   ]
+  },
+  {
+   "key": "peak",
+   "name": "PEAK",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3527290
+    }
+   ]
+  },
+  {
+   "key": "phasmophobia",
+   "name": "Phasmophobia",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 739630
+    }
+   ]
+  },
+  {
+   "key": "project-zomboid",
+   "name": "Project Zomboid",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 108600
+    }
+   ]
+  },
+  {
+   "key": "repo",
+   "name": "R.E.P.O.",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3241660
+    }
+   ]
+  },
+  {
+   "key": "risk-of-rain-2",
+   "name": "Risk of Rain 2",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 632360
+    }
+   ]
+  },
+  {
+   "key": "rust",
+   "name": "Rust",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 252490
+    }
+   ]
+  },
+  {
+   "key": "schedule-1",
+   "name": "Schedule I",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3164500
+    }
+   ]
+  },
+  {
+   "key": "sea-of-thieves",
+   "name": "Sea of Thieves",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1172620
+    }
+   ]
+  },
+  {
+   "key": "space-marine-2",
+   "name": "Warhammer 40,000: Space Marine 2",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2183900
+    }
+   ],
+   "short": "Space Marine 2"
+  },
+  {
+   "key": "subnautica-2",
+   "name": "Subnautica 2",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1962700
+    }
+   ]
+  },
+  {
+   "key": "v-rising",
+   "name": "V Rising",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1604030
+    }
+   ]
+  },
+  {
+   "key": "valheim",
+   "name": "Valheim",
+   "genre": "survival",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 892970
+    }
+   ]
+  },
+  {
+   "key": "brawlhalla",
+   "name": "Brawlhalla",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 291550
+    }
+   ]
+  },
+  {
+   "key": "cfb-27",
+   "name": "EA SPORTS College Football 27",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 4032350
+    }
+   ],
+   "short": "CFB 27"
+  },
+  {
+   "key": "f1-25",
+   "name": "F1 25",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3059520
+    }
+   ]
+  },
+  {
+   "key": "fc-27",
+   "name": "EA SPORTS FC 27",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 4080220
+    }
+   ],
+   "short": "FC 27"
+  },
+  {
+   "key": "forza-horizon-6",
+   "name": "Forza Horizon 6",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2483190
+    }
+   ],
+   "short": "FH6"
+  },
+  {
+   "key": "football-manager",
+   "name": "Football Manager 27",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 4530370
+    }
+   ],
+   "short": "FM27"
+  },
+  {
+   "key": "guilty-gear-strive",
+   "name": "GUILTY GEAR -STRIVE-",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1384160
+    }
+   ],
+   "short": "GG Strive"
+  },
+  {
+   "key": "madden-27",
+   "name": "Madden NFL 27",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3940610
+    }
+   ],
+   "short": "Madden 27"
+  },
+  {
+   "key": "mk1",
+   "name": "Mortal Kombat 1",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1971870
+    }
+   ],
+   "short": "MK1"
+  },
+  {
+   "key": "nba-2k27",
+   "name": "NBA 2K27",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 4356430
+    }
+   ]
+  },
+  {
+   "key": "rematch",
+   "name": "REMATCH",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2138720
+    }
+   ]
+  },
+  {
+   "key": "rocket-league",
+   "name": "Rocket League",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 252950
+    },
+    {
+     "type": "json",
+     "url": "https://status.epicgames.com/api/v2/scheduled-maintenances.json",
+     "items": "scheduled_maintenances",
+     "where": {
+      "path": "name",
+      "matches": "^Rocket League"
+     },
+     "id": "id",
+     "title": "name",
+     "link": "shortlink",
+     "date": "created_at",
+     "body": "incident_updates.0.body",
+     "body_format": "text",
+     "kind": "maintenance",
+     "label": "Epic Games status"
+    }
+   ]
+  },
+  {
+   "key": "sf6",
+   "name": "Street Fighter 6",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1364780
+    }
+   ],
+   "short": "SF6"
+  },
+  {
+   "key": "skate",
+   "name": "skate.",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 3354750
+    }
+   ]
+  },
+  {
+   "key": "tekken-8",
+   "name": "TEKKEN 8",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1778820
+    }
+   ],
+   "short": "Tekken 8"
+  },
+  {
+   "key": "the-crew-motorfest",
+   "name": "The Crew Motorfest",
+   "genre": "sports",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2698940
+    }
+   ]
+  },
+  {
+   "key": "cities-skylines-2",
+   "name": "Cities: Skylines II",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 949230
+    }
+   ]
+  },
+  {
+   "key": "ets2",
+   "name": "Euro Truck Simulator 2",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 227300
+    }
+   ],
+   "short": "ETS2"
+  },
+  {
+   "key": "factorio",
+   "name": "Factorio",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 427520
+    }
+   ]
+  },
+  {
+   "key": "fall-guys",
+   "name": "Fall Guys",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://status.epicgames.com/api/v2/scheduled-maintenances.json",
+     "items": "scheduled_maintenances",
+     "where": {
+      "path": "name",
+      "matches": "^Fall Guys"
+     },
+     "id": "id",
+     "title": "name",
+     "link": "shortlink",
+     "date": "created_at",
+     "body": "incident_updates.0.body",
+     "body_format": "text",
+     "kind": "maintenance",
+     "label": "Epic Games status"
+    }
+   ]
+  },
+  {
+   "key": "farming-sim-25",
+   "name": "Farming Simulator 25",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2300320
+    }
+   ],
+   "short": "Farming Sim 25"
+  },
+  {
+   "key": "gta-online",
+   "name": "GTA Online",
+   "genre": "other",
+   "icon_appid": 3240220,
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://graph.rockstargames.com/?operationName=NewswireList&variables=%7B%22page%22%3A1%2C%22tagId%22%3A702%2C%22locale%22%3A%22en_us%22%7D&query=query+NewswireList%28%24page%3AInt%2C%24tagId%3AInt%2C%24locale%3AString%21%29%7Bposts%28page%3A%24page%2CtagId%3A%24tagId%2Clocale%3A%24locale%29%7Bpaging%7BnextPage%7Dresults%7Bid+title+created+created_formatted+url+primary_tags%7Bid+name%7Dsecondary_tags%7Bid+name%7Dpreview_images_parsed%7Bnewswire_block%7Bd16x9%7D%7D%7D%7D%7D",
+     "items": "data.posts.results",
+     "id": "id",
+     "title": "title",
+     "link": "url",
+     "link_prefix": "https://www.rockstargames.com",
+     "date": "created_formatted",
+     "image": "preview_images_parsed.newswire_block.d16x9",
+     "label": "Rockstar Newswire"
+    }
+   ]
+  },
+  {
+   "key": "gta-6",
+   "name": "Grand Theft Auto VI",
+   "short": "GTA VI",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://graph.rockstargames.com/?operationName=NewswireList&variables=%7B%22page%22%3A1%2C%22tagId%22%3A666%2C%22locale%22%3A%22en_us%22%7D&query=query+NewswireList%28%24page%3AInt%2C%24tagId%3AInt%2C%24locale%3AString%21%29%7Bposts%28page%3A%24page%2CtagId%3A%24tagId%2Clocale%3A%24locale%29%7Bpaging%7BnextPage%7Dresults%7Bid+title+created+created_formatted+url+primary_tags%7Bid+name%7Dsecondary_tags%7Bid+name%7Dpreview_images_parsed%7Bnewswire_block%7Bd16x9%7D%7D%7D%7D%7D",
+     "items": "data.posts.results",
+     "id": "id",
+     "title": "title",
+     "link": "url",
+     "link_prefix": "https://www.rockstargames.com",
+     "date": "created_formatted",
+     "image": "preview_images_parsed.newswire_block.d16x9",
+     "label": "Rockstar Newswire"
+    }
+   ]
+  },
+  {
+   "key": "hytale",
+   "name": "Hytale",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://hytale.com/rss.xml",
+     "label": "hytale.com"
+    }
+   ]
+  },
+  {
+   "key": "minecraft",
+   "name": "Minecraft",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://feedback.minecraft.net/api/v2/help_center/en-us/sections/360001186971/articles.json?sort_by=created_at&sort_order=desc&per_page=6",
+     "items": "articles",
+     "id": "id",
+     "title": "title",
+     "link": "html_url",
+     "date": "created_at",
+     "body": "body",
+     "kind": "patch",
+     "label": "feedback.minecraft.net"
+    },
+    {
+     "type": "json",
+     "url": "https://launchercontent.mojang.com/v2/news.json",
+     "items": "entries",
+     "id": "id",
+     "title": "title",
+     "link": "readMoreLink",
+     "date": "date",
+     "body": "text",
+     "body_format": "text",
+     "image": [
+      "newsPageImage.url",
+      "playPageImage.url"
+     ],
+     "image_prefix": "https://launchercontent.mojang.com",
+     "where": {
+      "path": "category",
+      "matches": "^(Minecraft for Windows|Minecraft: Java Edition)$"
+     },
+     "label": "minecraft.net"
+    }
+   ]
+  },
+  {
+   "key": "msfs-2024",
+   "name": "Microsoft Flight Simulator 2024",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 2537590
+    }
+   ],
+   "short": "MSFS 2024"
+  },
+  {
+   "key": "red-dead-online",
+   "name": "Red Dead Online",
+   "genre": "other",
+   "icon_appid": 1174180,
+   "sources": [
+    {
+     "type": "json",
+     "url": "https://graph.rockstargames.com/?operationName=NewswireList&variables=%7B%22page%22%3A1%2C%22tagId%22%3A736%2C%22locale%22%3A%22en_us%22%7D&query=query+NewswireList%28%24page%3AInt%2C%24tagId%3AInt%2C%24locale%3AString%21%29%7Bposts%28page%3A%24page%2CtagId%3A%24tagId%2Clocale%3A%24locale%29%7Bpaging%7BnextPage%7Dresults%7Bid+title+created+created_formatted+url+primary_tags%7Bid+name%7Dsecondary_tags%7Bid+name%7Dpreview_images_parsed%7Bnewswire_block%7Bd16x9%7D%7D%7D%7D%7D",
+     "items": "data.posts.results",
+     "id": "id",
+     "title": "title",
+     "link": "url",
+     "link_prefix": "https://www.rockstargames.com",
+     "date": "created_formatted",
+     "image": "preview_images_parsed.newswire_block.d16x9",
+     "label": "Rockstar Newswire"
+    }
+   ]
+  },
+  {
+   "key": "rimworld",
+   "name": "RimWorld",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 294100
+    }
+   ]
+  },
+  {
+   "key": "roblox",
+   "name": "Roblox",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "feed",
+     "url": "https://devforum.roblox.com/c/updates/announcements/36.rss",
+     "label": "Roblox DevForum"
+    }
+   ]
+  },
+  {
+   "key": "satisfactory",
+   "name": "Satisfactory",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 526870
+    }
+   ]
+  },
+  {
+   "key": "stardew",
+   "name": "Stardew Valley",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 413150
+    }
+   ]
+  },
+  {
+   "key": "terraria",
+   "name": "Terraria",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 105600
+    }
+   ]
+  },
+  {
+   "key": "the-sims-4",
+   "name": "The Sims 4",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 1222670
+    }
+   ]
+  },
+  {
+   "key": "vrchat",
+   "name": "VRChat",
+   "genre": "other",
+   "sources": [
+    {
+     "type": "steam",
+     "appid": 438100
+    }
+   ]
+  }
+ ]
+}
