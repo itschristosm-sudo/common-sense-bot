@@ -153,7 +153,7 @@
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "336043bd4f39e1ee",
+    "hash": "8034193a8961178b",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -470,6 +470,20 @@
     [
      "community beat for 4 december",
      1796554820
+    ]
+   ]
+  },
+  "f1-25": {
+   "latest": {
+    "kind": "news",
+    "title": "Beat the holiday rush on the fast track",
+    "ts": 1796580042,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579267437164241009"
+   },
+   "titles": [
+    [
+     "beat the holiday rush on the fast track",
+     1796597098
     ]
    ]
   },
@@ -1543,7 +1557,10 @@
    "since": 1796554793
   },
   "f1-25/steam/3059520": {
-   "seen": [],
+   "seen": [
+    "714545736599995946",
+    "t1796580042"
+   ],
    "since": 1796554793
   },
   "factorio/steam/427520": {
