@@ -145,23 +145,23 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "d23e9b8942a36ec0",
+    "hash": "34efe0b2a7208018",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "091e179c5d07e7fe",
+    "hash": "a6661c0fdee3f856",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "8034193a8961178b",
+    "hash": "a59d87567743c2e4",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "c03e8f35fb25c961",
+    "hash": "16739509ef6b2d20",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "076d8a1174ffa3a7",
+    "hash": "b30bbcf4015a4545",
     "message": "1579143003765866628"
    }
   }
@@ -245,11 +245,17 @@
   },
   "battlefield-6": {
    "latest": {
-    "kind": "news",
-    "title": "Battlefield 6 - Community Update - Snow Hits the Strip",
-    "ts": 1796313636,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142609866326180"
-   }
+    "kind": "patch",
+    "title": "BATTLEFIELD 6 GAME UPDATE 2.1.3.0",
+    "ts": 1796659379,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579530320716234784"
+   },
+   "titles": [
+    [
+     "battlefield 6 game update 2 1 3 0",
+     1796659768
+    ]
+   ]
   },
   "black-desert": {
    "latest": {
@@ -343,17 +349,39 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164576673431723"
    }
   },
+  "darktide": {
+   "latest": {
+    "kind": "event",
+    "title": "Fire, Faith and Fury: The Sisters Novitiate Are Out Now",
+    "ts": 1796655610,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579530302479401134"
+   },
+   "titles": [
+    [
+     "free update patch 1 14 0 out now sisters novitiate later today",
+     1796659768
+    ],
+    [
+     "fire faith and fury the sisters novitiate are out now",
+     1796659768
+    ]
+   ]
+  },
   "dawn-of-war-4": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Warhammer 40,000: Dawn of War IV – Hotfix Update 1.0.5",
-    "ts": 1796402015,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142825218547774"
+    "kind": "event",
+    "title": "Warhammer 40,000: Dawn of War IV - Accolades Trailer",
+    "ts": 1796659221,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579530315926343812"
    },
    "titles": [
     [
      "warhammer 40 000 dawn of war iv hotfix update 1 0 5",
      1796554820
+    ],
+    [
+     "warhammer 40 000 dawn of war iv accolades trailer",
+     1796659768
     ]
    ]
   },
@@ -511,15 +539,33 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "maintenance",
-    "title": "The Lodestone Maintenance (Dec. 7)",
-    "ts": 1796388300,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142734508195901"
+    "kind": "news",
+    "title": "Evercold Benchmark Available Now!",
+    "ts": 1796630400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579530295282110525"
    },
    "titles": [
     [
      "the lodestone maintenance dec 7",
      1796554820
+    ],
+    [
+     "evercold benchmark available now",
+     1796659768
+    ]
+   ]
+  },
+  "football-manager": {
+   "latest": {
+    "kind": "patch",
+    "title": "FM27 Update 27.2.0 Changelist",
+    "ts": 1796644971,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579530303561662645"
+   },
+   "titles": [
+    [
+     "fm27 update 27 2 0 changelist",
+     1796659768
     ]
    ]
   },
@@ -601,11 +647,17 @@
   },
   "hll-vietnam": {
    "latest": {
-    "kind": "patch",
-    "title": "Update 2.0 | Release Date & New Features Dev VLOG",
-    "ts": 1796308175,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142591167996036"
-   }
+    "kind": "major",
+    "title": "Update 2.0 | Full Changelog | Live Now",
+    "ts": 1796641895,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579530297823985716"
+   },
+   "titles": [
+    [
+     "update 2 0 full changelog live now",
+     1796659768
+    ]
+   ]
   },
   "hoi4": {
    "latest": {
@@ -617,11 +669,17 @@
   },
   "hunt-showdown": {
    "latest": {
-    "kind": "news",
-    "title": "Carrion's Call starts December 8th",
-    "ts": 1796144190,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164529378730145"
-   }
+    "kind": "maintenance",
+    "title": "Server Downtime Announcement",
+    "ts": 1796655645,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579530315284611134"
+   },
+   "titles": [
+    [
+     "server downtime announcement",
+     1796659768
+    ]
+   ]
   },
   "infinity-nikki": {
    "latest": {
@@ -693,11 +751,17 @@
   },
   "marathon": {
    "latest": {
-    "kind": "news",
-    "title": "Marathon Symbiosis Update Preview",
-    "ts": 1796313605,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142603616686270"
-   }
+    "kind": "event",
+    "title": "Symbiosis Cinematic Trailer | Marathon",
+    "ts": 1796652942,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579530309966372957"
+   },
+   "titles": [
+    [
+     "symbiosis cinematic trailer marathon",
+     1796659768
+    ]
+   ]
   },
   "marvel-rivals": {
    "latest": {
@@ -778,10 +842,16 @@
   "once-human": {
    "latest": {
     "kind": "patch",
-    "title": "3.2.2 Bug Fixes (December 4)",
-    "ts": 1796379371,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142870156185654"
-   }
+    "title": "3.2.2 Bug Fixes (December 5)",
+    "ts": 1796634139,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579530296636866643"
+   },
+   "titles": [
+    [
+     "3 2 2 bug fixes december 5",
+     1796659768
+    ]
+   ]
   },
   "osrs": {
    "latest": {
@@ -876,6 +946,20 @@
     "ts": 1796126400,
     "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142939911913654"
    }
+  },
+  "rematch": {
+   "latest": {
+    "kind": "patch",
+    "title": "S6.1 Patch Notes - Netcode 2.0 Update",
+    "ts": 1796650968,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579530309039292547"
+   },
+   "titles": [
+    [
+     "s6 1 patch notes netcode 2 0 update",
+     1796659768
+    ]
+   ]
   },
   "rimworld": {
    "latest": {
@@ -1257,7 +1341,9 @@
   "battlefield-6/steam/2807960": {
    "seen": [
     "680768104678034667",
-    "t1796313636"
+    "t1796313636",
+    "680768739393669377",
+    "t1796659379"
    ],
    "since": 1796554793
   },
@@ -1373,7 +1459,12 @@
    "since": 1796554793
   },
   "darktide/steam/1361210": {
-   "seen": [],
+   "seen": [
+    "679642839486825046",
+    "t1796643215",
+    "688648135317128925",
+    "t1796655610"
+   ],
    "since": 1796554793
   },
   "dawn-of-war-4/steam/2272360": {
@@ -1385,7 +1476,9 @@
     "696531338090513052",
     "t1796304437",
     "696531338090514060",
-    "t1796402015"
+    "t1796402015",
+    "696531338090514875",
+    "t1796659221"
    ],
    "since": 1796554793
   },
@@ -1418,7 +1511,10 @@
    "since": 1796554793
   },
   "delta-force/steam/2507950": {
-   "seen": [],
+   "seen": [
+    "676265139769444884",
+    "t1796635541"
+   ],
    "since": 1796554793
   },
   "destiny-2/feed/ee5e43c60e": {
@@ -1624,7 +1720,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/a44c1d2c72a2becef7218e903df27d62267fa891",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/0db56e0630897e1437974c973172544dc0e33c33",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/deb0dc2e1c67db1b3dd754bc41bfc8f3d156ce80",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/70b42752811828303f3b19ffdf3cef9bd2bdc958"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/70b42752811828303f3b19ffdf3cef9bd2bdc958",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/4699f88f06bd1de7f7303a59653aa6d385a9065a"
    ],
    "since": 1796554793
   },
@@ -1644,7 +1741,10 @@
    "since": 1796554793
   },
   "football-manager/steam/4530370": {
-   "seen": [],
+   "seen": [
+    "681894639300511878",
+    "t1796644971"
+   ],
    "since": 1796554793
   },
   "fortnite/json/c3ee76570c": {
@@ -1812,7 +1912,9 @@
   "hll-vietnam/steam/3079210": {
    "seen": [
     "695405438183670328",
-    "t1796308175"
+    "t1796308175",
+    "695405438183671805",
+    "t1796641895"
    ],
    "since": 1796554793
   },
@@ -1835,7 +1937,9 @@
     "685272339021037644",
     "t1796230852",
     "685271704309599180",
-    "t1796144190"
+    "t1796144190",
+    "685272339021039572",
+    "t1796655645"
    ],
    "since": 1796554793
   },
@@ -1943,7 +2047,9 @@
     "710041502255942318",
     "t1796313605",
     "710041502255942678",
-    "t1796227252"
+    "t1796227252",
+    "710042136972624415",
+    "t1796652942"
    ],
    "since": 1796554793
   },
@@ -2045,7 +2151,9 @@
     "713419836693152310",
     "t1796297447",
     "713419836693151800",
-    "t1796263218"
+    "t1796263218",
+    "713419836693153785",
+    "t1796634139"
    ],
    "since": 1796554793
   },
@@ -2199,7 +2307,9 @@
     "719049336226318132",
     "t1796551756",
     "719048701512779980",
-    "t1796187616"
+    "t1796187616",
+    "719049336226318775",
+    "t1796659362"
    ],
    "since": 1796554793
   },
@@ -2237,7 +2347,10 @@
    "since": 1796554793
   },
   "rematch/steam/2138720": {
-   "seen": [],
+   "seen": [
+    "668383840418400643",
+    "t1796650968"
+   ],
    "since": 1796554793
   },
   "repo/steam/3241660": {
@@ -2590,7 +2703,11 @@
     "711168036880515123",
     "t1796218574",
     "711167402164881311",
-    "t1796040316"
+    "t1796040316",
+    "711168036880517124",
+    "t1796652416",
+    "711168036880517120",
+    "t1796641350"
    ],
    "since": 1796554793
   },
