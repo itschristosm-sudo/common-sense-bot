@@ -141,15 +141,15 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "2f2a135adc0fe99e",
+    "hash": "776b9768ac266936",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "34efe0b2a7208018",
+    "hash": "84b99c86d20c072e",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "a6661c0fdee3f856",
+    "hash": "2f9a9507dc6a7f06",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -157,11 +157,11 @@
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "16739509ef6b2d20",
+    "hash": "7bfe3e57c8882e60",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "b30bbcf4015a4545",
+    "hash": "50463a2f139222be",
     "message": "1579143003765866628"
    }
   }
@@ -175,6 +175,20 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142833065959445"
    }
   },
+  "abiotic-factor": {
+   "latest": {
+    "kind": "patch",
+    "title": "Festive Feast Update",
+    "ts": 1796666532,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579730358587498639"
+   },
+   "titles": [
+    [
+     "festive feast update",
+     1796707462
+    ]
+   ]
+  },
   "aion-2": {
    "latest": {
     "kind": "patch",
@@ -186,26 +200,58 @@
   "aion-classic": {
    "latest": {
     "kind": "maintenance",
-    "title": "(Completed) Weekly Maintenance – December 1, 2026",
-    "ts": 1796065898,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164582960697375"
-   }
+    "title": "Weekly Maintenance – December 8, 2026",
+    "ts": 1796682214,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730370746650736"
+   },
+   "titles": [
+    [
+     "weekly maintenance december 8 2026",
+     1796707462
+    ]
+   ]
+  },
+  "aoe2": {
+   "latest": {
+    "kind": "patch",
+    "title": "Age of Empires Franchise 2026 Update: A Look Back, and A Look Forward",
+    "ts": 1796681782,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579730364082167880"
+   },
+   "titles": [
+    [
+     "age of empires franchise 2026 update a look back and a look forward",
+     1796707462
+    ]
+   ]
   },
   "aoe4": {
    "latest": {
-    "kind": "major",
-    "title": "Age of Empires IV – Patch 17.1.12388",
-    "ts": 1796159682,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164654536761486"
-   }
+    "kind": "patch",
+    "title": "Age of Empires Franchise 2026 Update: A Look Back, and A Look Forward",
+    "ts": 1796681878,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579730369719312505"
+   },
+   "titles": [
+    [
+     "age of empires franchise 2026 update a look back and a look forward",
+     1796707462
+    ]
+   ]
   },
   "apex": {
    "latest": {
-    "kind": "event",
-    "title": "Apex Legends™ Winter Express Event Trailer",
-    "ts": 1796314323,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142615524311190"
-   }
+    "kind": "news",
+    "title": "Drop into the cold zone in style",
+    "ts": 1796670795,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579730360764342376"
+   },
+   "titles": [
+    [
+     "drop into the cold zone in style",
+     1796707462
+    ]
+   ]
   },
   "arc-raiders": {
    "latest": {
@@ -427,11 +473,17 @@
   },
   "dota-2": {
    "latest": {
-    "kind": "major",
-    "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
-    "ts": 1796257501,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142806449160346"
-   }
+    "kind": "patch",
+    "title": "Dota 2 Update - 12/7/2026",
+    "ts": 1796687563,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579730377424244768"
+   },
+   "titles": [
+    [
+     "dota 2 update 12 7 2026",
+     1796707462
+    ]
+   ]
   },
   "dst": {
    "latest": {
@@ -490,14 +542,18 @@
   "eve": {
    "latest": {
     "kind": "news",
-    "title": "Community Beat for 4 December",
-    "ts": 1796388300,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142728347025449"
+    "title": "Monthly Economic Report - November 2026",
+    "ts": 1796662800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730351314567249"
    },
    "titles": [
     [
      "community beat for 4 december",
      1796554820
+    ],
+    [
+     "monthly economic report november 2026",
+     1796707462
     ]
    ]
   },
@@ -539,10 +595,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "news",
-    "title": "Evercold Benchmark Available Now!",
-    "ts": 1796630400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579530295282110525"
+    "kind": "maintenance",
+    "title": "The Lodestone Maintenance (Dec. 7): Late Completion Time",
+    "ts": 1796704800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730381891051601"
    },
    "titles": [
     [
@@ -552,6 +608,10 @@
     [
      "evercold benchmark available now",
      1796659768
+    ],
+    [
+     "the lodestone maintenance dec 7 late completion time",
+     1796707462
     ]
    ]
   },
@@ -714,10 +774,16 @@
   "lineage-2": {
    "latest": {
     "kind": "maintenance",
-    "title": "Maintenance | Dec. 1 (Completed)",
-    "ts": 1796146920,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164589323714581"
-   }
+    "title": "Maintenance | Dec. 8",
+    "ts": 1796685412,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730376442642453"
+   },
+   "titles": [
+    [
+     "maintenance dec 8",
+     1796707462
+    ]
+   ]
   },
   "lol": {
    "latest": {
@@ -856,10 +922,16 @@
   "osrs": {
    "latest": {
     "kind": "news",
-    "title": "Gielinor Gazette - December 2026",
-    "ts": 1796342400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142705966223573"
-   }
+    "title": "Home for the Holidays",
+    "ts": 1796601600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730339109011457"
+   },
+   "titles": [
+    [
+     "home for the holidays",
+     1796707462
+    ]
+   ]
   },
   "overwatch": {
    "latest": {
@@ -895,15 +967,23 @@
   },
   "poe2": {
    "latest": {
-    "kind": "news",
-    "title": "Path of Exile 2: Mac Client Coming with the Full Release",
-    "ts": 1796508000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142772211064964"
+    "kind": "patch",
+    "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+    "ts": 1796665745,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730344662532110"
    },
    "titles": [
     [
      "path of exile 2 mac client coming with the full release",
      1796554820
+    ],
+    [
+     "0 5 5h restart",
+     1796707462
+    ],
+    [
+     "content update 1 0 0 path of exile 2 full release",
+     1796707462
     ]
    ]
   },
@@ -994,14 +1074,30 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "Weekly Recap: November 30 - December 4, 2026",
-    "ts": 1796425241,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142997918875760"
+    "title": "Introducing Spawn Effects",
+    "ts": 1796688239,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579730360046985323"
    },
    "titles": [
     [
      "weekly recap november 30 december 4 2026",
      1796554820
+    ],
+    [
+     "observability a new set of tools to debug with session browser client logs and server management",
+     1796707462
+    ],
+    [
+     "be part of what s next for 2d on roblox",
+     1796707462
+    ],
+    [
+     "improving consistent gameplay in avatar settings",
+     1796707462
+    ],
+    [
+     "introducing spawn effects",
+     1796707462
     ]
    ]
   },
@@ -1115,6 +1211,20 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142585006686249"
    }
   },
+  "the-first-descendant": {
+   "latest": {
+    "kind": "maintenance",
+    "title": "Server Maintenance Notice (12.09(Wed) 21:00 – 12.10(Thu) 07:00 PST)",
+    "ts": 1796706027,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579730382751010847"
+   },
+   "titles": [
+    [
+     "server maintenance notice 12 09 wed 21 00 12 10 thu 07 00 pst",
+     1796707462
+    ]
+   ]
+  },
   "the-sims-4": {
    "latest": {
     "kind": "news",
@@ -1122,6 +1232,28 @@
     "ts": 1796328697,
     "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142958287036457"
    }
+  },
+  "throne-and-liberty": {
+   "latest": {
+    "kind": "event",
+    "title": "NOVA DAY Startree Solstice Event",
+    "ts": 1796689736,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730362832257107"
+   },
+   "titles": [
+    [
+     "maintenance monday december 7 pt auction house maintenance",
+     1796707462
+    ],
+    [
+     "update 4 24 0",
+     1796707462
+    ],
+    [
+     "nova day startree solstice event",
+     1796707462
+    ]
+   ]
   },
   "valheim": {
    "latest": {
@@ -1200,14 +1332,22 @@
   "wow": {
    "latest": {
     "kind": "hotfix",
-    "title": "Hotfixes: December 4, 2026",
-    "ts": 1796437209,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142759711776922"
+    "title": "Hotfixes: December 7, 2026",
+    "ts": 1796698115,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730357048311931"
    },
    "titles": [
     [
      "hotfixes december 4 2026",
      1796554820
+    ],
+    [
+     "watch the wow forever short story the road to eternity",
+     1796707462
+    ],
+    [
+     "hotfixes december 7 2026",
+     1796707462
     ]
    ]
   },
@@ -1229,7 +1369,10 @@
    "since": 1796554793
   },
   "abiotic-factor/steam/427410": {
-   "seen": [],
+   "seen": [
+    "705538537345255421",
+    "t1796666532"
+   ],
    "since": 1796554793
   },
   "aion-2/steam/3393110": {
@@ -1243,7 +1386,9 @@
     "675139239859455567",
     "t1796429667",
     "675139239859455571",
-    "t1796599858"
+    "t1796599858",
+    "675139239859455573",
+    "t1796686210"
    ],
    "since": 1796554793
   },
@@ -1259,7 +1404,8 @@
     "6adba6babcc8631989223b1b",
     "6ad6a4911b97ab3603294d13",
     "6ad66a1bd430490e63f614e1",
-    "6acd70d9e6bf57144768a900"
+    "6acd70d9e6bf57144768a900",
+    "6b1731e7b1ebb5562b9445e9"
    ],
    "since": 1796554793
   },
@@ -1275,20 +1421,27 @@
    "since": 1796554793
   },
   "aoe2/steam/813780": {
-   "seen": [],
+   "seen": [
+    "687524138834724863",
+    "t1796681782"
+   ],
    "since": 1796554793
   },
   "aoe4/steam/1466860": {
    "seen": [
     "713419201980661763",
-    "t1796159682"
+    "t1796159682",
+    "713419836693153701",
+    "t1796681878"
    ],
    "since": 1796554793
   },
   "apex/steam/1172470": {
    "seen": [
     "680768739393667751",
-    "t1796314323"
+    "t1796314323",
+    "680768739393669874",
+    "t1796670795"
    ],
    "since": 1796554793
   },
@@ -1595,7 +1748,9 @@
   "dota-2/steam/570": {
    "seen": [
     "689775303935921243",
-    "t1796257501"
+    "t1796257501",
+    "689775938650507805",
+    "t1796687563"
    ],
    "since": 1796554793
   },
@@ -1660,7 +1815,8 @@
     "6ebaNRl2YCdCVLADfamH1q",
     "4aU7iIm4S0EQoGvH8VwgVa",
     "2iKO1zrO2Jd9C49XZqaeTf",
-    "6iCPfI5261WxdAiDIKI4MX"
+    "6iCPfI5261WxdAiDIKI4MX",
+    "5GjqkRNHllvvBYEMiPl9sD"
    ],
    "since": 1796554793
   },
@@ -1736,7 +1892,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/a1e7b4b48e2d3e6e107323290d79911821b3398a",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/44e0c2c612e339d98a9b5da28c760016b6173790",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b75c192921b9689afee5d1f1eaa0105d086a9fac",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/dfb0d9225e6fd32e73831da38f861e962e9ad0e4"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/dfb0d9225e6fd32e73831da38f861e962e9ad0e4",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/fbc88a6a82ea4e8bf53d7e18e2fce927e8fd07e8"
    ],
    "since": 1796554793
   },
@@ -2001,7 +2158,8 @@
     "6ac6b19949d41d00dc124e38",
     "6abc57606aa4a15b4b8ae7d7",
     "6abc3c99feeef62e675666fb",
-    "6ab304dc1b97ab3603294779"
+    "6ab304dc1b97ab3603294779",
+    "6b173e64ccd0cf6c5c70de74"
    ],
    "since": 1796554793
   },
@@ -2170,7 +2328,8 @@
     "https://secure.runescape.com/m=news/gielinor-gazette---november-2026?oldschool=1",
     "https://secure.runescape.com/m=news/quest-month-week-3--tfa-practice-mode?oldschool=1",
     "https://secure.runescape.com/m=news/melvor-idle-2-a-runescape-adventure---early-access-out-now?oldschool=1",
-    "https://secure.runescape.com/m=news/jagex-accounts-now-required-heres-what-to-do?oldschool=1"
+    "https://secure.runescape.com/m=news/jagex-accounts-now-required-heres-what-to-do?oldschool=1",
+    "https://secure.runescape.com/m=news/home-for-the-holidays?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -2281,7 +2440,9 @@
     "4006357",
     "4004106",
     "4002822",
-    "4002365"
+    "4002365",
+    "4023015",
+    "4023062"
    ],
    "since": 1796554793
   },
@@ -2391,7 +2552,11 @@
     "devforum.roblox.com-topic-5012654",
     "devforum.roblox.com-topic-5012645",
     "devforum.roblox.com-topic-5011667",
-    "devforum.roblox.com-topic-5016804"
+    "devforum.roblox.com-topic-5016804",
+    "devforum.roblox.com-topic-5022158",
+    "devforum.roblox.com-topic-5022211",
+    "devforum.roblox.com-topic-5022403",
+    "devforum.roblox.com-topic-5022561"
    ],
    "since": 1796554793
   },
@@ -2622,7 +2787,9 @@
   "the-first-descendant/steam/2074920": {
    "seen": [
     "714545736599995255",
-    "t1796360439"
+    "t1796360439",
+    "714545736599997684",
+    "t1796706027"
    ],
    "since": 1796554793
   },
@@ -2634,7 +2801,16 @@
    "since": 1796554793
   },
   "throne-and-liberty/steam/2429640": {
-   "seen": [],
+   "seen": [
+    "683020539207354955",
+    "t1796678806",
+    "683020539207354957",
+    "t1796679008",
+    "683020539207355020",
+    "t1796688042",
+    "683020539207355055",
+    "t1796689736"
+   ],
    "since": 1796554793
   },
   "tw-warhammer-3/steam/1142710": {
@@ -2809,7 +2985,8 @@
     "24244646:Midnight Content Update Notes",
     "24246298:Second Midnight Pre-Expansion Update Notes",
     "24244455:Midnight Pre-Expansion Content Update Notes",
-    "24315749:Hotfixes: December 4, 2026"
+    "24315749:Hotfixes: December 4, 2026",
+    "24315749:Hotfixes: December 7, 2026"
    ],
    "since": 1796554793
   },
@@ -2826,7 +3003,8 @@
     "24315285:World of Warcraft: Midnight \"Eclipse” Overview",
     "24315284:A Note from Holly Longdale and Ion Hazzikostas",
     "24315647:WoW Celebration Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW Weekly",
-    "24315646:Get More from World of Warcraft with the WoW Celebration Pass"
+    "24315646:Get More from World of Warcraft with the WoW Celebration Pass",
+    "24315648:Watch the WoW: Forever Short Story, “The Road to Eternity”"
    ],
    "since": 1796554793
   },
