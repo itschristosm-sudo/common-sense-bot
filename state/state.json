@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "a1ce2f5f0ba8596e",
+    "hash": "ca21ac267a99e09a",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "e3b637ccbfdc2640",
+    "hash": "1bcfda2cc327f63e",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "149c43bc0e090def",
+    "hash": "fcfcaf052c59eb37",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "4bfeba768a373f58",
+    "hash": "5f42b6b4f5cad356",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "41e970c7bd1a3091",
+    "hash": "8d5cfc3fd0a99944",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "62a4cbd606dcc5ab",
+    "hash": "421c6856ff15aaab",
     "message": "1579143003765866628"
    }
   }
@@ -197,15 +197,19 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "maintenance",
-    "title": "[Notice] Maintenance | Dec 8 (PST) / Dec 9 (CET)",
-    "ts": 1796732907,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579907404454428865"
+    "kind": "patch",
+    "title": "[Notice] Patch Notes | Dec 8 (PST) / Dec 9 (CET)",
+    "ts": 1796792436,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244295686946869"
    },
    "titles": [
     [
      "notice maintenance dec 8 pst dec 9 cet",
      1796749662
+    ],
+    [
+     "notice patch notes dec 8 pst dec 9 cet",
+     1796829995
     ]
    ]
   },
@@ -361,15 +365,19 @@
   },
   "blue-protocol": {
    "latest": {
-    "kind": "news",
-    "title": "News | New Asterleeds Style",
-    "ts": 1796491828,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142765756022795"
+    "kind": "event",
+    "title": "COLLABORATION EVENT",
+    "ts": 1796810451,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244313349300279"
    },
    "titles": [
     [
      "news new asterleeds style",
      1796554820
+    ],
+    [
+     "collaboration event",
+     1796829995
     ]
    ]
   },
@@ -579,11 +587,17 @@
   },
   "dune-awakening": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Dune: Awakening - Hotfix 1.6.0.1 Patch Notes",
-    "ts": 1796306815,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142687502770257"
-   }
+    "kind": "event",
+    "title": "Water Crisis – A new event Is Live",
+    "ts": 1796808794,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244307988844555"
+   },
+   "titles": [
+    [
+     "water crisis a new event is live",
+     1796829995
+    ]
+   ]
   },
   "enlisted": {
    "latest": {
@@ -602,10 +616,16 @@
   "enshrouded": {
    "latest": {
     "kind": "hotfix",
-    "title": "Changelog for Hotfix #7: v1.0.2.3",
-    "ts": 1796292681,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142838959218794"
-   }
+    "title": "Changelog for Hotfix #8: v1.0.2.4",
+    "ts": 1796811224,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580244316574584873"
+   },
+   "titles": [
+    [
+     "changelog for hotfix 8 v1 0 2 4",
+     1796829995
+    ]
+   ]
   },
   "ets2": {
    "latest": {
@@ -624,10 +644,20 @@
   "eu5": {
    "latest": {
     "kind": "news",
-    "title": "Tinto Talks #134 - Integration and Coring",
-    "ts": 1796220320,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142793736233070"
-   }
+    "title": "Tinto Talks 135 - Incidents",
+    "ts": 1796825536,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244315165163642"
+   },
+   "titles": [
+    [
+     "patch 1 4 10",
+     1796829995
+    ],
+    [
+     "tinto talks 135 incidents",
+     1796829995
+    ]
+   ]
   },
   "eve": {
    "latest": {
@@ -685,15 +715,19 @@
   },
   "farming-sim-25": {
    "latest": {
-    "kind": "major",
-    "title": "Free Content Update #8 + Patch 1.26 for FS25",
-    "ts": 1796737546,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579907415548108831"
+    "kind": "patch",
+    "title": "Free Map: Swiss Future Farm Now Available for FS25",
+    "ts": 1796826718,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580244325462179892"
    },
    "titles": [
     [
      "free content update 8 patch 1 26 for fs25",
      1796749662
+    ],
+    [
+     "free map swiss future farm now available for fs25",
+     1796829995
     ]
    ]
   },
@@ -707,10 +741,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "event",
-    "title": "Crucible Rankings Season 2 Commences!",
-    "ts": 1796719500,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579907357750595668"
+    "kind": "news",
+    "title": "Join us for Duty Commenced on December 16!",
+    "ts": 1796803200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244302251167786"
    },
    "titles": [
     [
@@ -740,20 +774,28 @@
     [
      "crucible rankings season 2 commences",
      1796749662
+    ],
+    [
+     "join us for duty commenced on december 16",
+     1796829995
     ]
    ]
   },
   "football-manager": {
    "latest": {
-    "kind": "patch",
-    "title": "FM27 Update 27.2.0 Changelist",
-    "ts": 1796644971,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579530303561662645"
+    "kind": "major",
+    "title": "FM27 27.2.0 Update Out Now",
+    "ts": 1796818738,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580244322647941161"
    },
    "titles": [
     [
      "fm27 update 27 2 0 changelist",
      1796659768
+    ],
+    [
+     "fm27 27 2 0 update out now",
+     1796829995
     ]
    ]
   },
@@ -883,11 +925,17 @@
   },
   "hoi4": {
    "latest": {
-    "kind": "news",
-    "title": "HOI IV: The Price of Peace | Dev Corner - The Burma Fantasy",
-    "ts": 1796133738,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164635695681674"
-   }
+    "kind": "patch",
+    "title": "Studio Gold Update - Where We Stand on AI",
+    "ts": 1796808020,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244303362658367"
+   },
+   "titles": [
+    [
+     "studio gold update where we stand on ai",
+     1796829995
+    ]
+   ]
   },
   "hunt-showdown": {
    "latest": {
@@ -1028,6 +1076,10 @@
     [
      "marathon crew up event",
      1796783595
+    ],
+    [
+     "marathon update 1 3 0",
+     1796829995
     ]
    ]
   },
@@ -1141,10 +1193,10 @@
   },
   "osrs": {
    "latest": {
-    "kind": "news",
-    "title": "Game Status Information Centre",
-    "ts": 1796688000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579907346015068161"
+    "kind": "patch",
+    "title": "New Player Mobile Updates & More",
+    "ts": 1796774400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244278276522048"
    },
    "titles": [
     [
@@ -1154,6 +1206,10 @@
     [
      "game status information centre",
      1796749662
+    ],
+    [
+     "new player mobile updates more",
+     1796829995
     ]
    ]
   },
@@ -1415,6 +1471,34 @@
     ]
    ]
   },
+  "sea-of-thieves": {
+   "latest": {
+    "kind": "news",
+    "title": "This Month in Sea of Thieves: December 2026",
+    "ts": 1796821221,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580244324741025803"
+   },
+   "titles": [
+    [
+     "this month in sea of thieves december 2026",
+     1796829995
+    ]
+   ]
+  },
+  "sf6": {
+   "latest": {
+    "kind": "news",
+    "title": "New Outfit 4 for Ed, Lily, and E. Honda coming Dec 17!",
+    "ts": 1796781610,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580244290398068927"
+   },
+   "titles": [
+    [
+     "new outfit 4 for ed lily and e honda coming dec 17",
+     1796829995
+    ]
+   ]
+  },
   "skate": {
    "latest": {
     "kind": "news",
@@ -1461,15 +1545,19 @@
   },
   "stellaris": {
    "latest": {
-    "kind": "news",
-    "title": "Stellaris Dev Diary #444 - AI Usage in Stellaris",
-    "ts": 1796731262,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579907403728683192"
+    "kind": "patch",
+    "title": "Stellaris 4.6.2 Patch Released (9281)",
+    "ts": 1796814403,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244321439981569"
    },
    "titles": [
     [
      "stellaris dev diary 444 ai usage in stellaris",
      1796749662
+    ],
+    [
+     "stellaris 4 6 2 patch released 9281",
+     1796829995
     ]
    ]
   },
@@ -1483,11 +1571,17 @@
   },
   "swtor": {
    "latest": {
-    "kind": "patch",
-    "title": "Game Update 8.0 Developer Livestream Recap",
-    "ts": 1796333672,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142699758395413"
-   }
+    "kind": "news",
+    "title": "STAR WARS: The Old Republic - The Story So Far: Legacy of the Sith",
+    "ts": 1796776938,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244284232171600"
+   },
+   "titles": [
+    [
+     "star wars the old republic the story so far legacy of the sith",
+     1796829995
+    ]
+   ]
   },
   "tf2": {
    "latest": {
@@ -1632,10 +1726,16 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.61.0.63",
-    "ts": 1796375060,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142634704732221"
-   }
+    "title": "Update 2.61.0.67",
+    "ts": 1796819020,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580244323717484727"
+   },
+   "titles": [
+    [
+     "update 2 61 0 67",
+     1796829995
+    ]
+   ]
   },
   "warframe": {
    "latest": {
@@ -1644,6 +1744,20 @@
     "ts": 1796160300,
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164535753806008"
    }
+  },
+  "wild-rift": {
+   "latest": {
+    "kind": "patch",
+    "title": "Wild Rift Patch Notes 7.3h",
+    "ts": 1796810400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244309511249971"
+   },
+   "titles": [
+    [
+     "wild rift patch notes 7 3h",
+     1796829995
+    ]
+   ]
   },
   "world-of-tanks": {
    "latest": {
@@ -1683,10 +1797,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "event",
-    "title": "Take up Astalor’s Challenge in Midnight Season 3 Delves",
-    "ts": 1796752800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049676181446739"
+    "kind": "hotfix",
+    "title": "Hotfixes: December 8, 2026",
+    "ts": 1796778960,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244289550819370"
    },
    "titles": [
     [
@@ -1704,6 +1818,10 @@
     [
      "take up astalor s challenge in midnight season 3 delves",
      1796783595
+    ],
+    [
+     "hotfixes december 8 2026",
+     1796829995
     ]
    ]
   },
@@ -1750,7 +1868,11 @@
     "675139239859456247",
     "t1796732907",
     "675139239859455575",
-    "t1796772619"
+    "t1796772619",
+    "675139239859457327",
+    "t1796806848",
+    "670636273800577032",
+    "t1796792436"
    ],
    "since": 1796554793
   },
@@ -1774,7 +1896,9 @@
   "albion/steam/761890": {
    "seen": [
     "692027103749606008",
-    "t1796380059"
+    "t1796380059",
+    "692027738464192613",
+    "t1796811800"
    ],
    "since": 1796554793
   },
@@ -1824,7 +1948,9 @@
   "arena-breakout/steam/2073620": {
    "seen": [
     "706664437252097164",
-    "t1796382387"
+    "t1796382387",
+    "694280171836932157",
+    "t1796823302"
    ],
    "since": 1796554793
   },
@@ -1894,7 +2020,9 @@
     "671760905424341922",
     "t1796218240",
     "671761540138926145",
-    "t1796491828"
+    "t1796491828",
+    "671761540138929440",
+    "t1796810451"
    ],
    "since": 1796554793
   },
@@ -2150,7 +2278,9 @@
   "dune-awakening/steam/1172710": {
    "seen": [
     "714545736599994946",
-    "t1796306815"
+    "t1796306815",
+    "714545736599996697",
+    "t1796808794"
    ],
    "since": 1796554793
   },
@@ -2165,14 +2295,18 @@
     "697657238000500853",
     "t1796218455",
     "697657238000504120",
-    "t1796734933"
+    "t1796734933",
+    "707790970719043613",
+    "t1796823669"
    ],
    "since": 1796554793
   },
   "enshrouded/steam/1203620": {
    "seen": [
     "694279538276827673",
-    "t1796292681"
+    "t1796292681",
+    "687524796634759180",
+    "t1796811224"
    ],
    "since": 1796554793
   },
@@ -2190,7 +2324,11 @@
   "eu5/steam/3450310": {
    "seen": [
     "716797536413679711",
-    "t1796220320"
+    "t1796220320",
+    "706665070811152429",
+    "t1796810739",
+    "706665070811152447",
+    "t1796825536"
    ],
    "since": 1796554793
   },
@@ -2242,7 +2380,9 @@
   "farming-sim-25/steam/2300320": {
    "seen": [
     "693153638369988140",
-    "t1796737546"
+    "t1796737546",
+    "714546370169536609",
+    "t1796826718"
    ],
    "since": 1796554793
   },
@@ -2272,7 +2412,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/deb0dc2e1c67db1b3dd754bc41bfc8f3d156ce80",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/70b42752811828303f3b19ffdf3cef9bd2bdc958",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/4699f88f06bd1de7f7303a59653aa6d385a9065a",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/9984c6b83e32c9dacb4080b7d9d5ad64c81ff087"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/9984c6b83e32c9dacb4080b7d9d5ad64c81ff087",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ed0c790ccc9a9d3118bd2f7edb9752152249e2c6"
    ],
    "since": 1796554793
   },
@@ -2298,7 +2439,9 @@
   "football-manager/steam/4530370": {
    "seen": [
     "681894639300511878",
-    "t1796644971"
+    "t1796644971",
+    "681894639300513017",
+    "t1796818738"
    ],
    "since": 1796554793
   },
@@ -2485,7 +2628,9 @@
   "hoi4/steam/394360": {
    "seen": [
     "684145804398563476",
-    "t1796133738"
+    "t1796133738",
+    "719049969795858607",
+    "t1796808020"
    ],
    "since": 1796554793
   },
@@ -2629,7 +2774,9 @@
     "710042136972625477",
     "t1796769019",
     "710042136972627456",
-    "710042136972624387"
+    "710042136972624387",
+    "710042136972624565",
+    "t1796752808"
    ],
    "since": 1796554793
   },
@@ -2761,7 +2908,8 @@
     "https://secure.runescape.com/m=news/melvor-idle-2-a-runescape-adventure---early-access-out-now?oldschool=1",
     "https://secure.runescape.com/m=news/jagex-accounts-now-required-heres-what-to-do?oldschool=1",
     "https://secure.runescape.com/m=news/home-for-the-holidays?oldschool=1",
-    "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1"
+    "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1",
+    "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -2915,7 +3063,9 @@
     "719048701512779980",
     "t1796187616",
     "719049336226318775",
-    "t1796659362"
+    "t1796659362",
+    "677391673244778518",
+    "t1796799642"
    ],
    "since": 1796554793
   },
@@ -3060,11 +3210,17 @@
    "since": 1796554793
   },
   "sea-of-thieves/steam/1172620": {
-   "seen": [],
+   "seen": [
+    "668384473988989002",
+    "t1796821221"
+   ],
    "since": 1796554793
   },
   "sf6/steam/1364780": {
-   "seen": [],
+   "seen": [
+    "668383840418401734",
+    "t1796781610"
+   ],
    "since": 1796554793
   },
   "silksong/steam/1030300": {
@@ -3176,7 +3332,9 @@
     "687524138834723325",
     "t1796299248",
     "687524138834726235",
-    "t1796731262"
+    "t1796731262",
+    "687524138834726266",
+    "t1796814403"
    ],
    "since": 1796554793
   },
@@ -3190,7 +3348,9 @@
   "swtor/steam/1286830": {
    "seen": [
     "680768739393667753",
-    "t1796333672"
+    "t1796333672",
+    "708916870625886218",
+    "t1796776938"
    ],
    "since": 1796554793
   },
@@ -3277,7 +3437,9 @@
     "683020539207355783",
     "t1796761482",
     "683020539207355807",
-    "t1796766840"
+    "t1796766840",
+    "697657871557460012",
+    "t1796807882"
    ],
    "since": 1796554793
   },
@@ -3360,7 +3522,11 @@
     "711168574076486340",
     "t1796727909",
     "711168036880517122",
-    "t1796720468"
+    "t1796720468",
+    "681895297100546053",
+    "t1796828707",
+    "681895297100546065",
+    "t1796819020"
    ],
    "since": 1796554793
   },
@@ -3417,7 +3583,8 @@
     "4fd0266d-9858-442a-92bd-6127cfa71530.en-us",
     "ac543a6b-d0e3-4fd4-b2b2-bcfa52becdda.en-us",
     "6668d9bb-b064-4b3f-965d-497dd490f285.en-us",
-    "b9bcd2c8-d7cf-495c-9b2b-132da9441b48.en-us"
+    "b9bcd2c8-d7cf-495c-9b2b-132da9441b48.en-us",
+    "9b488456-fd6d-44ac-bd8e-a7ca18b3fcba.en-us"
    ],
    "since": 1796554793
   },
@@ -3467,7 +3634,8 @@
     "24246298:Second Midnight Pre-Expansion Update Notes",
     "24244455:Midnight Pre-Expansion Content Update Notes",
     "24315749:Hotfixes: December 4, 2026",
-    "24315749:Hotfixes: December 7, 2026"
+    "24315749:Hotfixes: December 7, 2026",
+    "24315749:Hotfixes: December 8, 2026"
    ],
    "since": 1796554793
   },
