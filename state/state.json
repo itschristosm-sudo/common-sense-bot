@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "a31f875db56dc6f4",
+    "hash": "a1ce2f5f0ba8596e",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "ddd0c8ab4c7a5bd9",
+    "hash": "e3b637ccbfdc2640",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "4750ff66379fd796",
+    "hash": "149c43bc0e090def",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "d359ed47e2e3d581",
+    "hash": "4bfeba768a373f58",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "6bb851ab7e252ec8",
+    "hash": "41e970c7bd1a3091",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "ed54aa43b9f86c36",
+    "hash": "62a4cbd606dcc5ab",
     "message": "1579143003765866628"
    }
   }
@@ -170,10 +170,16 @@
   "7-days-to-die": {
    "latest": {
     "kind": "patch",
-    "title": "V3.5.0 EXP",
-    "ts": 1796234427,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142833065959445"
-   }
+    "title": "Older Builds (Pre-V3.0): Epic Online Services Support Ends December 14",
+    "ts": 1796759037,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580049691842838620"
+   },
+   "titles": [
+    [
+     "older builds pre v3 0 epic online services support ends december 14",
+     1796783595
+    ]
+   ]
   },
   "abiotic-factor": {
    "latest": {
@@ -217,6 +223,20 @@
     ]
    ]
   },
+  "among-us": {
+   "latest": {
+    "kind": "patch",
+    "title": "Avatar: The Last Airbender x Among Us Is Out Now!",
+    "ts": 1796752806,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580049677552853134"
+   },
+   "titles": [
+    [
+     "avatar the last airbender x among us is out now",
+     1796783595
+    ]
+   ]
+  },
   "aoe2": {
    "latest": {
     "kind": "patch",
@@ -247,15 +267,19 @@
   },
   "apex": {
    "latest": {
-    "kind": "news",
-    "title": "Drop into the cold zone in style",
-    "ts": 1796670795,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579730360764342376"
+    "kind": "event",
+    "title": "Apex Legends™: Winter Express Event",
+    "ts": 1796765367,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049703515459596"
    },
    "titles": [
     [
      "drop into the cold zone in style",
      1796707462
+    ],
+    [
+     "apex legends winter express event",
+     1796783595
     ]
    ]
   },
@@ -356,6 +380,20 @@
     "ts": 1796066300,
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164498097479931"
    }
+  },
+  "brawlhalla": {
+   "latest": {
+    "kind": "major",
+    "title": "Brawlhalla x My Hero Academia Crossover Event – Patch 11.02",
+    "ts": 1796754961,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580049687082442815"
+   },
+   "titles": [
+    [
+     "brawlhalla x my hero academia crossover event patch 11 02",
+     1796783595
+    ]
+   ]
   },
   "call-of-duty": {
    "latest": {
@@ -497,11 +535,17 @@
   },
   "diablo-4": {
    "latest": {
-    "kind": "news",
-    "title": "PSA: Ring of Misfortune, Ring of the Jinx, and Amulet of Dark Omens Blocklisted",
-    "ts": 1796152662,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164595485155412"
-   }
+    "kind": "hotfix",
+    "title": "HOTFIX 1 - December 8, 2026 - 3.3.0",
+    "ts": 1796759062,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049696519495931"
+   },
+   "titles": [
+    [
+     "hotfix 1 december 8 2026 3 3 0",
+     1796783595
+    ]
+   ]
   },
   "diablo-immortal": {
    "latest": {
@@ -623,15 +667,19 @@
   },
   "fallout-76": {
    "latest": {
-    "kind": "news",
-    "title": "Upcoming Update Announcement",
-    "ts": 1796403695,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142752795631678"
+    "kind": "event",
+    "title": "Fallout Shelter: The Experiment Trailer",
+    "ts": 1796745896,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049662499627190"
    },
    "titles": [
     [
      "upcoming update announcement",
      1796554820
+    ],
+    [
+     "fallout shelter the experiment trailer",
+     1796783595
     ]
    ]
   },
@@ -768,10 +816,30 @@
   "guilty-gear-strive": {
    "latest": {
     "kind": "news",
-    "title": "Introducing a new control scheme: NEXUS",
-    "ts": 1796360298,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579142915777630352"
-   }
+    "title": "Here comes Daredevil... Bridget and Potemkin plushies are back!",
+    "ts": 1796773365,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580049710776062116"
+   },
+   "titles": [
+    [
+     "here comes daredevil bridget and potemkin plushies are back",
+     1796783595
+    ]
+   ]
+  },
+  "gw2": {
+   "latest": {
+    "kind": "news",
+    "title": "Build Your Legacy: The New Hall of Monuments Has Arrived",
+    "ts": 1796749237,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049670317809849"
+   },
+   "titles": [
+    [
+     "build your legacy the new hall of monuments has arrived",
+     1796783595
+    ]
+   ]
   },
   "hearthstone": {
    "latest": {
@@ -823,10 +891,10 @@
   },
   "hunt-showdown": {
    "latest": {
-    "kind": "event",
-    "title": "2.10 Carrion's Call is available now!",
-    "ts": 1796727335,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579907376285360203"
+    "kind": "news",
+    "title": "Temporary solution for players with blocked DLLs",
+    "ts": 1796753396,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049679058731070"
    },
    "titles": [
     [
@@ -840,6 +908,10 @@
     [
      "2 10 carrion s call is available now",
      1796749662
+    ],
+    [
+     "temporary solution for players with blocked dlls",
+     1796783595
     ]
    ]
   },
@@ -867,11 +939,17 @@
   },
   "last-epoch": {
    "latest": {
-    "kind": "news",
-    "title": "Eterra Monthly: November Edition 2026",
-    "ts": 1796162707,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164602120413409"
-   }
+    "kind": "patch",
+    "title": "Last Epoch Patch 1.5.6 Notes",
+    "ts": 1796756888,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049690521641001"
+   },
+   "titles": [
+    [
+     "last epoch patch 1 5 6 notes",
+     1796783595
+    ]
+   ]
   },
   "lineage-2": {
    "latest": {
@@ -889,11 +967,17 @@
   },
   "lol": {
    "latest": {
-    "kind": "news",
-    "title": "League 2026 Year-in-Review",
-    "ts": 1796144400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142780662317178"
-   }
+    "kind": "patch",
+    "title": "League of Legends Patch 26.24 Notes",
+    "ts": 1796756400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580049688374157504"
+   },
+   "titles": [
+    [
+     "league of legends patch 26 24 notes",
+     1796783595
+    ]
+   ]
   },
   "lost-ark": {
    "latest": {
@@ -920,14 +1004,30 @@
   "marathon": {
    "latest": {
     "kind": "event",
-    "title": "Symbiosis Cinematic Trailer | Marathon",
-    "ts": 1796652942,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579530309966372957"
+    "title": "Marathon Symbiosis Open Play",
+    "ts": 1796769019,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049709140283467"
    },
    "titles": [
     [
      "symbiosis cinematic trailer marathon",
      1796659768
+    ],
+    [
+     "marathon symbiosis launch blog",
+     1796783595
+    ],
+    [
+     "marathon symbiosis open play",
+     1796783595
+    ],
+    [
+     "expedition overview marathon pve",
+     1796783595
+    ],
+    [
+     "marathon crew up event",
+     1796783595
     ]
    ]
   },
@@ -975,15 +1075,19 @@
   },
   "minecraft": {
    "latest": {
-    "kind": "news",
-    "title": "The Deep Freeze is available now!",
-    "ts": 1796688000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579907353648562258"
+    "kind": "patch",
+    "title": "Minecraft Java Edition - 26.4",
+    "ts": 1796748613,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580049663787278381"
    },
    "titles": [
     [
      "the deep freeze is available now",
      1796749662
+    ],
+    [
+     "minecraft java edition 26 4",
+     1796783595
     ]
    ]
   },
@@ -1055,11 +1159,29 @@
   },
   "overwatch": {
    "latest": {
-    "kind": "news",
-    "title": "Replay codes will be wiped on Tuesday, December 8",
-    "ts": 1796204013,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164549268111381"
-   }
+    "kind": "event",
+    "title": "Welcome to Winter Wanderland",
+    "ts": 1796765925,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049685744197656"
+   },
+   "titles": [
+    [
+     "overwatch retail patch notes december 8 2026",
+     1796783595
+    ],
+    [
+     "overwatch reign of talon season 6 chasing shadows now live",
+     1796783595
+    ],
+    [
+     "shot in the dark hudson hero trailer",
+     1796783595
+    ],
+    [
+     "welcome to winter wanderland",
+     1796783595
+    ]
+   ]
   },
   "palworld": {
    "latest": {
@@ -1115,11 +1237,17 @@
   },
   "project-zomboid": {
    "latest": {
-    "kind": "patch",
-    "title": "42.23.0-RC2 Pre-Release",
-    "ts": 1796380080,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142876816736368"
-   }
+    "kind": "news",
+    "title": "Update on Build 41 and ‘back-up’ betas",
+    "ts": 1796754872,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580049683307430001"
+   },
+   "titles": [
+    [
+     "update on build 41 and back up betas",
+     1796783595
+    ]
+   ]
   },
   "pubg": {
    "latest": {
@@ -1200,9 +1328,9 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "Introducing Spawn Effects",
-    "ts": 1796688239,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579730360046985323"
+    "title": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
+    "ts": 1796766304,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580049689410019413"
    },
    "titles": [
     [
@@ -1228,6 +1356,18 @@
     [
      "require by string aliases now available",
      1796749662
+    ],
+    [
+     "early access program build motion controls with the input action system",
+     1796783595
+    ],
+    [
+     "studio beta draft status keep building with fewer interruptions",
+     1796783595
+    ],
+    [
+     "studio beta high fidelity motion leveling up roblox character movement",
+     1796783595
     ]
    ]
   },
@@ -1278,10 +1418,16 @@
   "skate": {
    "latest": {
     "kind": "news",
-    "title": "The Weekly Grind - Dec 1, 2026",
-    "ts": 1796171133,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579164699163893901"
-   }
+    "title": "The Weekly Grind - Dec 8, 2026",
+    "ts": 1796760667,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580049697374994458"
+   },
+   "titles": [
+    [
+     "the weekly grind dec 8 2026",
+     1796783595
+    ]
+   ]
   },
   "slay-the-spire-2": {
    "latest": {
@@ -1343,6 +1489,20 @@
     "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142699758395413"
    }
   },
+  "tf2": {
+   "latest": {
+    "kind": "patch",
+    "title": "Team Fortress 2 Update Released",
+    "ts": 1796776477,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049715410501723"
+   },
+   "titles": [
+    [
+     "team fortress 2 update released",
+     1796783595
+    ]
+   ]
+  },
   "tft": {
    "latest": {
     "kind": "news",
@@ -1354,10 +1514,16 @@
   "the-crew-motorfest": {
    "latest": {
     "kind": "patch",
-    "title": "This Week in The Crew - December 1st",
-    "ts": 1796144435,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579164692457459805"
-   }
+    "title": "This Week in The Crew - December 8th",
+    "ts": 1796749203,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580049666593259551"
+   },
+   "titles": [
+    [
+     "this week in the crew december 8th",
+     1796783595
+    ]
+   ]
   },
   "the-finals": {
    "latest": {
@@ -1391,10 +1557,10 @@
   },
   "throne-and-liberty": {
    "latest": {
-    "kind": "event",
-    "title": "NOVA DAY Startree Solstice Event",
-    "ts": 1796689736,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730362832257107"
+    "kind": "maintenance",
+    "title": "Tuesday, December 8 PT Scheduled Maintenance",
+    "ts": 1796766840,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049702324539475"
    },
    "titles": [
     [
@@ -1408,6 +1574,14 @@
     [
      "nova day startree solstice event",
      1796707462
+    ],
+    [
+     "geforce now support returns with the december 15 pt update",
+     1796783595
+    ],
+    [
+     "tuesday december 8 pt scheduled maintenance",
+     1796783595
     ]
    ]
   },
@@ -1509,10 +1683,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfixes: December 7, 2026",
-    "ts": 1796698115,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730357048311931"
+    "kind": "event",
+    "title": "Take up Astalor’s Challenge in Midnight Season 3 Delves",
+    "ts": 1796752800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049676181446739"
    },
    "titles": [
     [
@@ -1526,6 +1700,10 @@
     [
      "hotfixes december 7 2026",
      1796707462
+    ],
+    [
+     "take up astalor s challenge in midnight season 3 delves",
+     1796783595
     ]
    ]
   },
@@ -1542,7 +1720,9 @@
   "7-days-to-die/steam/251570": {
    "seen": [
     "689775938650505540",
-    "t1796234427"
+    "t1796234427",
+    "689775938650508619",
+    "t1796759037"
    ],
    "since": 1796554793
   },
@@ -1568,7 +1748,9 @@
     "675139239859455573",
     "t1796686210",
     "675139239859456247",
-    "t1796732907"
+    "t1796732907",
+    "675139239859455575",
+    "t1796772619"
    ],
    "since": 1796554793
   },
@@ -1597,7 +1779,10 @@
    "since": 1796554793
   },
   "among-us/steam/945360": {
-   "seen": [],
+   "seen": [
+    "671760905424341689",
+    "t1796752806"
+   ],
    "since": 1796554793
   },
   "aoe2/steam/813780": {
@@ -1621,7 +1806,9 @@
     "680768739393667751",
     "t1796314323",
     "680768739393669874",
-    "t1796670795"
+    "t1796670795",
+    "680768739393670803",
+    "t1796765367"
    ],
    "since": 1796554793
   },
@@ -1721,7 +1908,10 @@
    "since": 1796554793
   },
   "brawlhalla/steam/291550": {
-   "seen": [],
+   "seen": [
+    "680768739393670771",
+    "t1796754961"
+   ],
    "since": 1796554793
   },
   "call-of-duty/steam/1938090": {
@@ -1771,7 +1961,10 @@
    "since": 1796554793
   },
   "cs2/steam/730": {
-   "seen": [],
+   "seen": [
+    "694279538276829775",
+    "t1796750502"
+   ],
    "since": 1796554793
   },
   "cyberpunk-2077/steam/1091500": {
@@ -1881,7 +2074,9 @@
     "us.forums.blizzard.com-post-2277225",
     "us.forums.blizzard.com-post-2277199",
     "us.forums.blizzard.com-post-2273592",
-    "us.forums.blizzard.com-post-2271527"
+    "us.forums.blizzard.com-post-2271527",
+    "us.forums.blizzard.com-post-2299476",
+    "us.forums.blizzard.com-post-2299479"
    ],
    "since": 1796554793
   },
@@ -2038,7 +2233,9 @@
     "708914968608637681",
     "t1796148465",
     "708916237065782690",
-    "t1796403695"
+    "t1796403695",
+    "708916237065784623",
+    "t1796745896"
    ],
    "since": 1796554793
   },
@@ -2207,7 +2404,9 @@
     "669509740326289885",
     "t1796360298",
     "669509740326290244",
-    "t1796350835"
+    "t1796350835",
+    "703287371091673091",
+    "t1796773365"
    ],
    "since": 1796554793
   },
@@ -2222,7 +2421,8 @@
     "https://www.guildwars2.com/?p=60356",
     "https://www.guildwars2.com/?p=60349",
     "https://www.guildwars2.com/?p=60295",
-    "https://www.guildwars2.com/?p=60253"
+    "https://www.guildwars2.com/?p=60253",
+    "https://www.guildwars2.com/?p=60569"
    ],
    "since": 1796554793
   },
@@ -2307,7 +2507,9 @@
     "685272339021038130",
     "t1796724042",
     "685272339021040863",
-    "t1796727335"
+    "t1796727335",
+    "685272339021040911",
+    "t1796753396"
    ],
    "since": 1796554793
   },
@@ -2351,7 +2553,9 @@
   "last-epoch/steam/899770": {
    "seen": [
     "703286102818032608",
-    "t1796162707"
+    "t1796162707",
+    "703286737531571515",
+    "t1796756888"
    ],
    "since": 1796554793
   },
@@ -2387,7 +2591,8 @@
     "b3cd12ec-4cf2-4531-854d-8a7951042fa9.en-us",
     "patchNote.753a7647-9b4f-4f59-a46c-04ab7e396846.en-us",
     "e8c9c3b4-248c-40d2-a9db-706ef608d439.en-us",
-    "patchNote.6c2279e8-d509-4c6e-b333-2ec6a19c9eb3.en-us"
+    "patchNote.6c2279e8-d509-4c6e-b333-2ec6a19c9eb3.en-us",
+    "f5337a07-3d2b-4987-bb1f-10ca1af9c5c6.en-us"
    ],
    "since": 1796554793
   },
@@ -2418,7 +2623,13 @@
     "710041502255942678",
     "t1796227252",
     "710042136972624415",
-    "t1796652942"
+    "t1796652942",
+    "710042136972624391",
+    "t1796768543",
+    "710042136972625477",
+    "t1796769019",
+    "710042136972627456",
+    "710042136972624387"
    ],
    "since": 1796554793
   },
@@ -2462,7 +2673,8 @@
     "49175370527501",
     "48915928859789",
     "48913133328013",
-    "50315932701837"
+    "50315932701837",
+    "51002078163085"
    ],
    "since": 1796554793
   },
@@ -2566,12 +2778,21 @@
     "us.forums.blizzard.com-topic-1032868",
     "us.forums.blizzard.com-topic-1032368",
     "us.forums.blizzard.com-topic-1032131",
-    "us.forums.blizzard.com-topic-1028336"
+    "us.forums.blizzard.com-topic-1028336",
+    "us.forums.blizzard.com-topic-1049473",
+    "us.forums.blizzard.com-topic-1048986"
    ],
    "since": 1796554793
   },
   "overwatch/steam/2357570": {
-   "seen": [],
+   "seen": [
+    "678516939583130275",
+    "t1796756709",
+    "678516304865397861",
+    "t1796765882",
+    "678516281836568619",
+    "t1796765925"
+   ],
    "since": 1796554793
   },
   "palworld/steam/1623730": {
@@ -2671,7 +2892,9 @@
   "project-zomboid/steam/108600": {
    "seen": [
     "672887440046817408",
-    "t1796380080"
+    "t1796380080",
+    "672887440046820942",
+    "t1796754872"
    ],
    "since": 1796554793
   },
@@ -2779,7 +3002,10 @@
     "devforum.roblox.com-topic-5022211",
     "devforum.roblox.com-topic-5022403",
     "devforum.roblox.com-topic-5022561",
-    "devforum.roblox.com-topic-5022154"
+    "devforum.roblox.com-topic-5022154",
+    "devforum.roblox.com-topic-5023613",
+    "devforum.roblox.com-topic-5023769",
+    "devforum.roblox.com-topic-5023799"
    ],
    "since": 1796554793
   },
@@ -2848,7 +3074,9 @@
   "skate/steam/3354750": {
    "seen": [
     "704412637438410758",
-    "t1796171133"
+    "t1796171133",
+    "704412637438414243",
+    "t1796760667"
    ],
    "since": 1796554793
   },
@@ -2979,7 +3207,12 @@
    "since": 1796554793
   },
   "tf2/steam/440": {
-   "seen": [],
+   "seen": [
+    "717923436320525619",
+    "t1796772970",
+    "671762173709516805",
+    "t1796776477"
+   ],
    "since": 1796554793
   },
   "tft/json/17dec34b61": {
@@ -3002,7 +3235,9 @@
   "the-crew-motorfest/steam/2698940": {
    "seen": [
     "706662533824512053",
-    "t1796144435"
+    "t1796144435",
+    "562547437198115267",
+    "t1796749203"
    ],
    "since": 1796554793
   },
@@ -3038,7 +3273,11 @@
     "683020539207355020",
     "t1796688042",
     "683020539207355055",
-    "t1796689736"
+    "t1796689736",
+    "683020539207355783",
+    "t1796761482",
+    "683020539207355807",
+    "t1796766840"
    ],
    "since": 1796554793
   },
@@ -3246,7 +3485,9 @@
     "24315284:A Note from Holly Longdale and Ion Hazzikostas",
     "24315647:WoW Celebration Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW Weekly",
     "24315646:Get More from World of Warcraft with the WoW Celebration Pass",
-    "24315648:Watch the WoW: Forever Short Story, “The Road to Eternity”"
+    "24315648:Watch the WoW: Forever Short Story, “The Road to Eternity”",
+    "24319209:Get the World of Warcraft® Celebration Bundle",
+    "24316737:Take up Astalor’s Challenge in Midnight Season 3 Delves"
    ],
    "since": 1796554793
   },
