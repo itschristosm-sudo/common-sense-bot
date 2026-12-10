@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "d692d0c17562e405",
+    "hash": "b1ea0f19ba066e79",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "6ad37b3f432fb7e3",
+    "hash": "80df4942728af0b8",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "9c5b271836a35482",
+    "hash": "77b3668838a5996b",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "e7eee36049c4fee1",
+    "hash": "6dec6f15a36a2b6a",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "94bfe4802f138a0c",
+    "hash": "9c89591931f21883",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "a979a732e812a710",
+    "hash": "ffc514a949268fd2",
     "message": "1579143003765866628"
    }
   }
@@ -205,10 +205,10 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "news",
-    "title": "[Winner’s Announcement] Ludra Outfit Contest",
-    "ts": 1796846421,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580463202112639009"
+    "kind": "patch",
+    "title": "[Notice] Client Patch: Dec 10",
+    "ts": 1796907133,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712846184943690"
    },
    "titles": [
     [
@@ -222,6 +222,10 @@
     [
      "winner s announcement ludra outfit contest",
      1796882185
+    ],
+    [
+     "notice client patch dec 10",
+     1796941701
     ]
    ]
   },
@@ -236,6 +240,20 @@
     [
      "weekly maintenance december 8 2026",
      1796707462
+    ]
+   ]
+  },
+  "albion": {
+   "latest": {
+    "kind": "news",
+    "title": "Updates From the Devs",
+    "ts": 1796896996,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712829802123305"
+   },
+   "titles": [
+    [
+     "updates from the devs",
+     1796941701
     ]
    ]
   },
@@ -467,11 +485,17 @@
   },
   "ck3": {
    "latest": {
-    "kind": "patch",
-    "title": "Update 1.21.1",
-    "ts": 1796299794,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142819128279042"
-   }
+    "kind": "news",
+    "title": "Crusader Kings III and AI Use",
+    "ts": 1796908820,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580712855332847640"
+   },
+   "titles": [
+    [
+     "crusader kings iii and ai use",
+     1796941701
+    ]
+   ]
   },
   "crimson-desert": {
    "latest": {
@@ -503,10 +527,10 @@
   },
   "darktide": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfix 1.14.1 patch notes",
-    "ts": 1796728958,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579907395117912146"
+    "kind": "news",
+    "title": "Feature Highlight: Sisters Novitiate Personalities",
+    "ts": 1796914854,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580712828405289074"
    },
    "titles": [
     [
@@ -520,6 +544,14 @@
     [
      "hotfix 1 14 1 patch notes",
      1796749662
+    ],
+    [
+     "hotfix 1 14 2 patch notes",
+     1796941701
+    ],
+    [
+     "feature highlight sisters novitiate personalities",
+     1796941701
     ]
    ]
   },
@@ -565,11 +597,35 @@
   },
   "deep-rock": {
    "latest": {
-    "kind": "major",
-    "title": "Season 07: 'Contingency Protocol' is NOW LIVE!",
-    "ts": 1796299308,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142845699325983"
-   }
+    "kind": "hotfix",
+    "title": "Patch Notes: HOTFIX S07.01",
+    "ts": 1796908304,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580712843798511723"
+   },
+   "titles": [
+    [
+     "yuletide 2026 preview",
+     1796941701
+    ],
+    [
+     "patch notes hotfix s07 01",
+     1796941701
+    ]
+   ]
+  },
+  "delta-force": {
+   "latest": {
+    "kind": "patch",
+    "title": "Cozy Winter Is Coming & Mid-Season Balance Adjustments",
+    "ts": 1796907647,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712854267625472"
+   },
+   "titles": [
+    [
+     "cozy winter is coming mid season balance adjustments",
+     1796941701
+    ]
+   ]
   },
   "diablo-4": {
    "latest": {
@@ -587,11 +643,17 @@
   },
   "diablo-immortal": {
    "latest": {
-    "kind": "news",
-    "title": "[Bug][Social] Players cannot access clans and party Joining",
-    "ts": 1796252830,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164620608905301"
-   }
+    "kind": "patch",
+    "title": "Rule in Flames: Your First Look at Our Next Update",
+    "ts": 1796911200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712863843221637"
+   },
+   "titles": [
+    [
+     "rule in flames your first look at our next update",
+     1796941701
+    ]
+   ]
   },
   "dota-2": {
    "latest": {
@@ -621,15 +683,19 @@
   },
   "dune-awakening": {
    "latest": {
-    "kind": "event",
-    "title": "Water Crisis – A new event Is Live",
-    "ts": 1796808794,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244307988844555"
+    "kind": "hotfix",
+    "title": "Dune: Awakening - Hotfix 1.6.0.2 Patch Notes",
+    "ts": 1796903070,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712840308727923"
    },
    "titles": [
     [
      "water crisis a new event is live",
      1796829995
+    ],
+    [
+     "dune awakening hotfix 1 6 0 2 patch notes",
+     1796941701
     ]
    ]
   },
@@ -695,10 +761,10 @@
   },
   "eve": {
    "latest": {
-    "kind": "event",
-    "title": "Winter Nexus Is Live: Brave the Storms",
-    "ts": 1796688000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579907340499689555"
+    "kind": "patch",
+    "title": "HUD Update: Built With You",
+    "ts": 1796860800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712811267358842"
    },
    "titles": [
     [
@@ -712,6 +778,10 @@
     [
      "winter nexus is live brave the storms",
      1796749662
+    ],
+    [
+     "hud update built with you",
+     1796941701
     ]
    ]
   },
@@ -731,10 +801,10 @@
   },
   "fallout-76": {
    "latest": {
-    "kind": "event",
-    "title": "Fallout Shelter: The Experiment Trailer",
-    "ts": 1796745896,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049662499627190"
+    "kind": "maintenance",
+    "title": "Maintenance Announcement - December 10, 2026",
+    "ts": 1796910432,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712857710887105"
    },
    "titles": [
     [
@@ -744,6 +814,10 @@
     [
      "fallout shelter the experiment trailer",
      1796783595
+    ],
+    [
+     "maintenance announcement december 10 2026",
+     1796941701
     ]
    ]
   },
@@ -782,9 +856,9 @@
   "ffxiv": {
    "latest": {
     "kind": "news",
-    "title": "Join us for Duty Commenced on December 16!",
-    "ts": 1796803200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244302251167786"
+    "title": "Starlight Celebration Begins December 17!",
+    "ts": 1796889600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712823783166136"
    },
    "titles": [
     [
@@ -818,6 +892,10 @@
     [
      "join us for duty commenced on december 16",
      1796829995
+    ],
+    [
+     "starlight celebration begins december 17",
+     1796941701
     ]
    ]
   },
@@ -890,10 +968,16 @@
   "gta-online": {
    "latest": {
     "kind": "news",
-    "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
-    "ts": 1796299200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142951731335242"
-   }
+    "title": "GTA+ Members Can Claim a Supercar and More in GTA Online",
+    "ts": 1796904000,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580712842095628359"
+   },
+   "titles": [
+    [
+     "gta members can claim a supercar and more in gta online",
+     1796941701
+    ]
+   ]
   },
   "guilty-gear-strive": {
    "latest": {
@@ -933,10 +1017,10 @@
   },
   "helldivers-2": {
    "latest": {
-    "kind": "major",
-    "title": "Invasion of the Automatons in HELLDIVERS™ 2’s Wings of Annihilation Major Update",
-    "ts": 1796735151,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579907370987946156"
+    "kind": "patch",
+    "title": "Wings of Annihilation: 8.0.1",
+    "ts": 1796907643,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712847384641631"
    },
    "titles": [
     [
@@ -946,6 +1030,10 @@
     [
      "invasion of the automatons in helldivers 2 s wings of annihilation major update",
      1796749662
+    ],
+    [
+     "wings of annihilation 8 0 1",
+     1796941701
     ]
    ]
   },
@@ -966,14 +1054,18 @@
   "hoi4": {
    "latest": {
     "kind": "patch",
-    "title": "Studio Gold Update - Where We Stand on AI",
-    "ts": 1796808020,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244303362658367"
+    "title": "HOI IV | Patch 1.20.2 & Open Beta 1.20.3",
+    "ts": 1796911673,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580712865642320014"
    },
    "titles": [
     [
      "studio gold update where we stand on ai",
      1796829995
+    ],
+    [
+     "hoi iv patch 1 20 2 open beta 1 20 3",
+     1796941701
     ]
    ]
   },
@@ -1004,6 +1096,24 @@
     [
      "dlc pearl of the bayou is out now",
      1796882185
+    ]
+   ]
+  },
+  "hytale": {
+   "latest": {
+    "kind": "patch",
+    "title": "Update 8 Patch Notes",
+    "ts": 1796896860,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580712825465339946"
+   },
+   "titles": [
+    [
+     "pre release patch notes update 9",
+     1796941701
+    ],
+    [
+     "update 8 patch notes",
+     1796941701
     ]
    ]
   },
@@ -1133,11 +1243,25 @@
   },
   "marvel-rivals": {
    "latest": {
-    "kind": "patch",
-    "title": "Marvel Rivals Version 20261203 Patch Notes",
-    "ts": 1796286178,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164567659880650"
-   }
+    "kind": "event",
+    "title": "Season 11.5: Dracula Joins the Roster // Dev Vision Vol. 24 | Marvel Rivals",
+    "ts": 1796897641,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712837284896984"
+   },
+   "titles": [
+    [
+     "marvel rivals version 20261211 balance post",
+     1796941701
+    ],
+    [
+     "marvel rivals version 20261211 patch notes season 11 5 begins",
+     1796941701
+    ],
+    [
+     "season 11 5 dracula joins the roster dev vision vol 24 marvel rivals",
+     1796941701
+    ]
+   ]
   },
   "marvel-snap": {
    "latest": {
@@ -1224,9 +1348,9 @@
   "once-human": {
    "latest": {
     "kind": "patch",
-    "title": "3.2.2 Bug Fixes (December 8)",
-    "ts": 1796725696,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579907388880719996"
+    "title": "3.2.2 Bug Fixes (December 10)",
+    "ts": 1796897472,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580712834596216852"
    },
    "titles": [
     [
@@ -1236,6 +1360,10 @@
     [
      "3 2 2 bug fixes december 8",
      1796749662
+    ],
+    [
+     "3 2 2 bug fixes december 10",
+     1796941701
     ]
    ]
   },
@@ -1391,15 +1519,19 @@
   },
   "rematch": {
    "latest": {
-    "kind": "patch",
-    "title": "S6.1 Patch Notes - Netcode 2.0 Update",
-    "ts": 1796650968,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579530309039292547"
+    "kind": "hotfix",
+    "title": "Patch Notes - S6 Hotfix 1 & 2",
+    "ts": 1796897551,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580712835955032158"
    },
    "titles": [
     [
      "s6 1 patch notes netcode 2 0 update",
      1796659768
+    ],
+    [
+     "patch notes s6 hotfix 1 2",
+     1796941701
     ]
    ]
   },
@@ -1423,13 +1555,13 @@
    "latest": {
     "kind": "patch",
     "title": "Update",
-    "ts": 1796396599,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142740552318977"
+    "ts": 1796888946,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712817206497432"
    },
    "titles": [
     [
      "update",
-     1796554820
+     1796941701
     ]
    ]
   },
@@ -1545,15 +1677,19 @@
   },
   "sea-of-thieves": {
    "latest": {
-    "kind": "news",
-    "title": "This Month in Sea of Thieves: December 2026",
-    "ts": 1796821221,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580244324741025803"
+    "kind": "patch",
+    "title": "Sea of Thieves Release Notes – 3.10.0",
+    "ts": 1796910317,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580712856540807250"
    },
    "titles": [
     [
      "this month in sea of thieves december 2026",
      1796829995
+    ],
+    [
+     "sea of thieves release notes 3 10 0",
+     1796941701
     ]
    ]
   },
@@ -1698,10 +1834,16 @@
   "the-finals": {
    "latest": {
     "kind": "patch",
-    "title": "Update 12.6.0",
-    "ts": 1796291959,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142585006686249"
-   }
+    "title": "Jingle Blast is live with update 12.7.0!",
+    "ts": 1796896841,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712827075694623"
+   },
+   "titles": [
+    [
+     "jingle blast is live with update 12 7 0",
+     1796941701
+    ]
+   ]
   },
   "the-first-descendant": {
    "latest": {
@@ -1769,15 +1911,19 @@
   },
   "tw-warhammer-3": {
    "latest": {
-    "kind": "patch",
-    "title": "Patch 9.0.6",
-    "ts": 1796727815,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579907390839455805"
+    "kind": "news",
+    "title": "Total War: Show & Tell - End of Year 2026",
+    "ts": 1796914929,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580712871548166236"
    },
    "titles": [
     [
      "patch 9 0 6",
      1796749662
+    ],
+    [
+     "total war show tell end of year 2026",
+     1796941701
     ]
    ]
   },
@@ -1814,23 +1960,27 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.61.0.67",
-    "ts": 1796819020,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580244323717484727"
+    "title": "New Locations and the Exhibition Center in the Spectre 35 Update!",
+    "ts": 1796914833,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712866871251116"
    },
    "titles": [
     [
      "update 2 61 0 67",
      1796829995
+    ],
+    [
+     "new locations and the exhibition center in the spectre 35 update",
+     1796941701
     ]
    ]
   },
   "warframe": {
    "latest": {
-    "kind": "news",
-    "title": "TennoGen Tau Available Now",
-    "ts": 1796841540,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580463179652403215"
+    "kind": "hotfix",
+    "title": "Tau: Hotfix 45.0.1",
+    "ts": 1796941701,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712809941958771"
    },
    "titles": [
     [
@@ -1848,6 +1998,10 @@
     [
      "tennogen tau available now",
      1796882185
+    ],
+    [
+     "tau hotfix 45 0 1",
+     1796941701
     ]
    ]
   },
@@ -1885,10 +2039,10 @@
   },
   "world-of-warships": {
    "latest": {
-    "kind": "news",
-    "title": "Pearl Harbor: A Chronicle of War and Recovery",
-    "ts": 1796723600,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579907364339974205"
+    "kind": "patch",
+    "title": "Work in Progress: Update 16.0",
+    "ts": 1796915253,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712872655327273"
    },
    "titles": [
     [
@@ -1898,6 +2052,10 @@
     [
      "pearl harbor a chronicle of war and recovery",
      1796749662
+    ],
+    [
+     "work in progress update 16 0",
+     1796941701
     ]
    ]
   },
@@ -1992,7 +2150,9 @@
     "670636273800577032",
     "t1796792436",
     "675139239859455585",
-    "t1796846421"
+    "t1796846421",
+    "670636273800577457",
+    "t1796907133"
    ],
    "since": 1796554793
   },
@@ -2018,7 +2178,9 @@
     "692027103749606008",
     "t1796380059",
     "692027738464192613",
-    "t1796811800"
+    "t1796811800",
+    "716798261583675514",
+    "t1796896996"
    ],
    "since": 1796554793
   },
@@ -2157,7 +2319,9 @@
     "705538537345253877",
     "t1796317217",
     "705537902631717618",
-    "t1796066300"
+    "t1796066300",
+    "693154271938478187",
+    "t1796922047"
    ],
    "since": 1796554793
   },
@@ -2203,7 +2367,9 @@
   "ck3/steam/1158310": {
    "seen": [
     "699909037811040609",
-    "t1796299794"
+    "t1796299794",
+    "562549970963530217",
+    "t1796908820"
    ],
    "since": 1796554793
   },
@@ -2254,7 +2420,11 @@
     "688648135317128925",
     "t1796655610",
     "679642839486827887",
-    "t1796728958"
+    "t1796728958",
+    "688650672310059296",
+    "t1796896922",
+    "688650672310059731",
+    "t1796914854"
    ],
    "since": 1796554793
   },
@@ -2299,14 +2469,20 @@
   "deep-rock/steam/548430": {
    "seen": [
     "692027738464191018",
-    "t1796299308"
+    "t1796299308",
+    "716798261583675599",
+    "t1796904024",
+    "716798261583675944",
+    "t1796908304"
    ],
    "since": 1796554793
   },
   "delta-force/steam/2507950": {
    "seen": [
     "676265139769444884",
-    "t1796635541"
+    "t1796635541",
+    "672888073616360133",
+    "t1796907647"
    ],
    "since": 1796554793
   },
@@ -2383,7 +2559,8 @@
     "24296055:Diablo Immortal and Todd McFarlane are coming to BlizzCon",
     "24297202:Made to Suffer: Your First Look at our next Update",
     "24297201:Cross-Server Bout of Realms Returns",
-    "24295393:Burn Through the Darkening Decades"
+    "24295393:Burn Through the Darkening Decades",
+    "24315745:Rule in Flames: Your First Look at Our Next Update"
    ],
    "since": 1796554793
   },
@@ -2410,7 +2587,9 @@
     "714545736599994946",
     "t1796306815",
     "714545736599996697",
-    "t1796808794"
+    "t1796808794",
+    "713420470262694136",
+    "t1796903070"
    ],
    "since": 1796554793
   },
@@ -2473,7 +2652,8 @@
     "2iKO1zrO2Jd9C49XZqaeTf",
     "6iCPfI5261WxdAiDIKI4MX",
     "5GjqkRNHllvvBYEMiPl9sD",
-    "5fhsMOlZnb9WigwINaGSZ"
+    "5fhsMOlZnb9WigwINaGSZ",
+    "34S4f9UkPwHAC5NO4SUs0q"
    ],
    "since": 1796554793
   },
@@ -2503,7 +2683,9 @@
     "708916237065782690",
     "t1796403695",
     "708916237065784623",
-    "t1796745896"
+    "t1796745896",
+    "668384473988989590",
+    "t1796910432"
    ],
    "since": 1796554793
   },
@@ -2545,7 +2727,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/70b42752811828303f3b19ffdf3cef9bd2bdc958",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/4699f88f06bd1de7f7303a59653aa6d385a9065a",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/9984c6b83e32c9dacb4080b7d9d5ad64c81ff087",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ed0c790ccc9a9d3118bd2f7edb9752152249e2c6"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ed0c790ccc9a9d3118bd2f7edb9752152249e2c6",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e49cb16993867b4bea7624e0ffe3a94a7fd3aca8"
    ],
    "since": 1796554793
   },
@@ -2670,7 +2853,8 @@
     "17841423624114",
     "17842345576273",
     "17841447465309",
-    "17829215495984"
+    "17829215495984",
+    "17936521548735"
    ],
    "since": 1796554793
   },
@@ -2744,7 +2928,9 @@
     "708915602349098093",
     "t1796724025",
     "708916237065783406",
-    "t1796735151"
+    "t1796735151",
+    "668384473988989583",
+    "t1796907643"
    ],
    "since": 1796554793
   },
@@ -2762,7 +2948,9 @@
     "684145804398563476",
     "t1796133738",
     "719049969795858607",
-    "t1796808020"
+    "t1796808020",
+    "719049969795859608",
+    "t1796911673"
    ],
    "since": 1796554793
   },
@@ -2805,7 +2993,9 @@
     "https://hytale.com/news/2026/7/2026-07-16-first-look-chapter-1-and-more/",
     "https://hytale.com/news/2026/5/2026-05-28-pre-release-patch-notes-update-6/",
     "https://hytale.com/news/2026/5/2026-05-27-hotfixes-update-5/",
-    "https://hytale.com/news/2026/5/2026-05-25-update-5-patch-notes/"
+    "https://hytale.com/news/2026/5/2026-05-25-update-5-patch-notes/",
+    "https://hytale.com/news/2026/12/2026-12-10-pre-release-patch-notes-update-9/",
+    "https://hytale.com/news/2026/12/2026-12-07-update-8-patch-notes/"
    ],
    "since": 1796554793
   },
@@ -2919,7 +3109,13 @@
   "marvel-rivals/steam/2767030": {
    "seen": [
     "703286737531568682",
-    "t1796286178"
+    "t1796286178",
+    "699909759597281349",
+    "t1796897605",
+    "703286737531571573",
+    "t1796897622",
+    "699909759597281351",
+    "t1796897641"
    ],
    "since": 1796554793
   },
@@ -3025,7 +3221,9 @@
     "713419836693153785",
     "t1796634139",
     "713419836693155053",
-    "t1796725696"
+    "t1796725696",
+    "712294570355851533",
+    "t1796897472"
    ],
    "since": 1796554793
   },
@@ -3243,7 +3441,9 @@
   "rematch/steam/2138720": {
    "seen": [
     "668383840418400643",
-    "t1796650968"
+    "t1796650968",
+    "692028372031635785",
+    "t1796897551"
    ],
    "since": 1796554793
   },
@@ -3268,7 +3468,9 @@
   "rob-run/steam/4262460": {
    "seen": [
     "712293936786310656",
-    "t1796396599"
+    "t1796396599",
+    "717924069889016062",
+    "t1796888946"
    ],
    "since": 1796554793
   },
@@ -3355,7 +3557,9 @@
   "sea-of-thieves/steam/1172620": {
    "seen": [
     "668384473988989002",
-    "t1796821221"
+    "t1796821221",
+    "668384473988989197",
+    "t1796910317"
    ],
    "since": 1796554793
   },
@@ -3551,7 +3755,9 @@
   "the-finals/steam/2073850": {
    "seen": [
     "703286737531568695",
-    "t1796291959"
+    "t1796291959",
+    "704413270998515760",
+    "t1796896841"
    ],
    "since": 1796554793
   },
@@ -3599,7 +3805,9 @@
   "tw-warhammer-3/steam/1142710": {
    "seen": [
     "671761540138928395",
-    "t1796727815"
+    "t1796727815",
+    "706665159038337554",
+    "t1796914929"
    ],
    "since": 1796554793
   },
@@ -3679,7 +3887,15 @@
     "681895297100546053",
     "t1796828707",
     "681895297100546065",
-    "t1796819020"
+    "t1796819020",
+    "681895297100546049",
+    "t1796904238",
+    "681895385810075655",
+    "t1796900783",
+    "681895385810075653",
+    "t1796893999",
+    "681895297100546055",
+    "t1796914833"
    ],
    "since": 1796554793
   },
@@ -3698,7 +3914,8 @@
     "https://www.warframe.com/en/news/tau-merch-collection",
     "https://www.warframe.com/en/news/warframe-x-hyperx-headset-giveaway-2026",
     "https://www.warframe.com/en/news/tau-bundles-available-now",
-    "https://www.warframe.com/en/news/tennogen-tau-available-now"
+    "https://www.warframe.com/en/news/tennogen-tau-available-now",
+    "https://www.warframe.com/en/news/hoku-props-goes-all-in-on-this-brysko-cosplay"
    ],
    "since": 1796554793
   },
@@ -3718,7 +3935,8 @@
     "44-1-1:iceblade of narin the icebind hotfix 44 1 1",
     "39-0-0:update 39 isleweaver",
     "44-1-4:iceblade of narin the icebind hotfix 44 1 4 1",
-    "45-0-0:update 45 tau"
+    "45-0-0:update 45 tau",
+    "45-0-1:tau hotfix 45 0 1"
    ],
    "since": 1796554793
   },
@@ -3775,7 +3993,9 @@
     "698783137904199034",
     "t1796468411",
     "698783137904199819",
-    "t1796723600"
+    "t1796723600",
+    "698783771464302674",
+    "t1796915253"
    ],
    "since": 1796554793
   },
