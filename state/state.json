@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "b1ea0f19ba066e79",
+    "hash": "6ca3ae037eddabab",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "80df4942728af0b8",
+    "hash": "8316f12a4538568c",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "77b3668838a5996b",
+    "hash": "af2d51b82be61b21",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "6dec6f15a36a2b6a",
+    "hash": "52f8279e78c174e9",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "9c89591931f21883",
+    "hash": "6367614b2062266b",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "ffc514a949268fd2",
+    "hash": "1d8687d7b374a923",
     "message": "1579143003765866628"
    }
   }
@@ -309,10 +309,10 @@
   },
   "apex": {
    "latest": {
-    "kind": "patch",
-    "title": "Apex Legends: Latest Update - 12/09/2026",
-    "ts": 1796850515,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580463211843428486"
+    "kind": "news",
+    "title": "Apex Legends: Latest Update 12/10/2026",
+    "ts": 1796950530,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913813589598364"
    },
    "titles": [
     [
@@ -326,6 +326,10 @@
     [
      "apex legends latest update 12 09 2026",
      1796882185
+    ],
+    [
+     "apex legends latest update 12 10 2026",
+     1796989610
     ]
    ]
   },
@@ -392,10 +396,16 @@
   "black-desert": {
    "latest": {
     "kind": "patch",
-    "title": "[December 3] Countdown for Calpheon Ball 2026 Begins! Twilights await~!",
-    "ts": 1796324968,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142693647290369"
-   }
+    "title": "[December 10] Join the Calpheon Ball Watch Party for Exclusive Rewards!!",
+    "ts": 1796935450,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580913805024698502"
+   },
+   "titles": [
+    [
+     "december 10 join the calpheon ball watch party for exclusive rewards",
+     1796989610
+    ]
+   ]
   },
   "bloons-td-6": {
    "latest": {
@@ -455,15 +465,19 @@
   },
   "cfb-27": {
    "latest": {
-    "kind": "news",
-    "title": "Take home the title for the holidays",
-    "ts": 1796416615,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579142923717709835"
+    "kind": "patch",
+    "title": "Title Update - December 10",
+    "ts": 1796928028,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580913797600649399"
    },
    "titles": [
     [
      "take home the title for the holidays",
      1796554820
+    ],
+    [
+     "title update december 10",
+     1796989610
     ]
    ]
   },
@@ -525,6 +539,20 @@
     ]
    ]
   },
+  "d2r": {
+   "latest": {
+    "kind": "event",
+    "title": "22 Nights of Terror Holiday Event",
+    "ts": 1796925600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580913794383614053"
+   },
+   "titles": [
+    [
+     "22 nights of terror holiday event",
+     1796989610
+    ]
+   ]
+  },
   "darktide": {
    "latest": {
     "kind": "news",
@@ -557,10 +585,10 @@
   },
   "dawn-of-war-4": {
    "latest": {
-    "kind": "event",
-    "title": "Warhammer 40,000: Dawn of War IV - Accolades Trailer",
-    "ts": 1796659221,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579530315926343812"
+    "kind": "patch",
+    "title": "Warhammer 40,000: Dawn of War IV – Patch 1",
+    "ts": 1796920008,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580913774418854030"
    },
    "titles": [
     [
@@ -570,30 +598,44 @@
     [
      "warhammer 40 000 dawn of war iv accolades trailer",
      1796659768
+    ],
+    [
+     "warhammer 40 000 dawn of war iv patch 1",
+     1796989610
     ]
    ]
   },
   "dead-by-daylight": {
    "latest": {
     "kind": "patch",
-    "title": "10.3.2 | Bugfix Patch",
-    "ts": 1796745646,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579907416877695018"
+    "title": "Live Balance Update | December 10, 2026",
+    "ts": 1796918619,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580913767917682743"
    },
    "titles": [
     [
      "10 3 2 bugfix patch",
      1796749662
+    ],
+    [
+     "live balance update december 10 2026",
+     1796989610
     ]
    ]
   },
   "deadlock": {
    "latest": {
     "kind": "patch",
-    "title": "Minor Update - 11-30-2026",
-    "ts": 1796052223,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164491982045216"
-   }
+    "title": "Holiday Greetings from NYC",
+    "ts": 1796934201,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913798569787554"
+   },
+   "titles": [
+    [
+     "holiday greetings from nyc",
+     1796989610
+    ]
+   ]
   },
   "deep-rock": {
    "latest": {
@@ -842,23 +884,27 @@
   "fc-27": {
    "latest": {
     "kind": "patch",
-    "title": "EA SPORTS FC™ 27 | The Grounds Developer Notes - December",
-    "ts": 1796832139,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580463193459925084"
+    "title": "EA SPORTS FC 27 version 1.3.1",
+    "ts": 1796915940,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580913754466680995"
    },
    "titles": [
     [
      "ea sports fc 27 the grounds developer notes december",
      1796882185
+    ],
+    [
+     "ea sports fc 27 version 1 3 1",
+     1796989610
     ]
    ]
   },
   "ffxiv": {
    "latest": {
     "kind": "news",
-    "title": "Starlight Celebration Begins December 17!",
-    "ts": 1796889600,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712823783166136"
+    "title": "Additional Eorzean Symphony World Tour Performances Announced!",
+    "ts": 1796922000,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580913782559998058"
    },
    "titles": [
     [
@@ -896,6 +942,10 @@
     [
      "starlight celebration begins december 17",
      1796941701
+    ],
+    [
+     "additional eorzean symphony world tour performances announced",
+     1796989610
     ]
    ]
   },
@@ -933,11 +983,17 @@
   },
   "forza-horizon-6": {
    "latest": {
-    "kind": "patch",
-    "title": "Forza Horizon 6 Anti-Cheat Update",
-    "ts": 1796330505,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579142909595492433"
-   }
+    "kind": "event",
+    "title": "Take the Celebration Off the Road with the SVT Raptor",
+    "ts": 1796916655,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580913761219518535"
+   },
+   "titles": [
+    [
+     "take the celebration off the road with the svt raptor",
+     1796989610
+    ]
+   ]
   },
   "fragpunk": {
    "latest": {
@@ -1009,11 +1065,17 @@
   },
   "hearthstone": {
    "latest": {
-    "kind": "event",
-    "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More!",
-    "ts": 1796147700,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142787469680832"
-   }
+    "kind": "patch",
+    "title": "37.2.2 Patch Notes",
+    "ts": 1796921700,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580913781884584049"
+   },
+   "titles": [
+    [
+     "37 2 2 patch notes",
+     1796989610
+    ]
+   ]
   },
   "helldivers-2": {
    "latest": {
@@ -1039,15 +1101,19 @@
   },
   "hll-vietnam": {
    "latest": {
-    "kind": "major",
-    "title": "Update 2.0 | Full Changelog | Live Now",
-    "ts": 1796641895,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579530297823985716"
+    "kind": "hotfix",
+    "title": "The Road Ahead | Hell Let Loose: Vietnam Roadmap + U2.0 Hotfix Update",
+    "ts": 1796921197,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913780529959005"
    },
    "titles": [
     [
      "update 2 0 full changelog live now",
      1796659768
+    ],
+    [
+     "the road ahead hell let loose vietnam roadmap u2 0 hotfix update",
+     1796989610
     ]
    ]
   },
@@ -1114,6 +1180,10 @@
     [
      "update 8 patch notes",
      1796941701
+    ],
+    [
+     "hotfixes update 8",
+     1796989610
     ]
    ]
   },
@@ -1128,9 +1198,9 @@
   "killing-floor-3": {
    "latest": {
     "kind": "hotfix",
-    "title": "KF 3 Cold Rage - Hotfix 2",
-    "ts": 1796829998,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580463185960640623"
+    "title": "KF 3 Cold Rage - Hotfix 3",
+    "ts": 1796920517,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913775329153195"
    },
    "titles": [
     [
@@ -1140,6 +1210,10 @@
     [
      "kf 3 cold rage hotfix 2",
      1796882185
+    ],
+    [
+     "kf 3 cold rage hotfix 3",
+     1796989610
     ]
    ]
   },
@@ -1318,10 +1392,16 @@
   "msfs-2024": {
    "latest": {
     "kind": "news",
-    "title": "December 3rd, 2026 MSFS Weekly Briefing",
-    "ts": 1796342001,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142971037585564"
-   }
+    "title": "December 10th, 2026 MSFS Weekly Briefing",
+    "ts": 1796945558,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580913812285038604"
+   },
+   "titles": [
+    [
+     "december 10th 2026 msfs weekly briefing",
+     1796989610
+    ]
+   ]
   },
   "naraka": {
    "latest": {
@@ -1391,10 +1471,10 @@
   },
   "overwatch": {
    "latest": {
-    "kind": "event",
-    "title": "Welcome to Winter Wanderland",
-    "ts": 1796765925,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049685744197656"
+    "kind": "news",
+    "title": "Replay codes will be wiped on Thursday, December 17",
+    "ts": 1796934848,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913804072722553"
    },
    "titles": [
     [
@@ -1412,16 +1492,26 @@
     [
      "welcome to winter wanderland",
      1796783595
+    ],
+    [
+     "replay codes will be wiped on thursday december 17",
+     1796989610
     ]
    ]
   },
   "palworld": {
    "latest": {
     "kind": "news",
-    "title": "Palworld: Side by Side Arrives December 15!",
-    "ts": 1796346027,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142864212984063"
-   }
+    "title": "Play Palworld for Free This Weekend on Steam!",
+    "ts": 1796925677,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580913795499556905"
+   },
+   "titles": [
+    [
+     "play palworld for free this weekend on steam",
+     1796989610
+    ]
+   ]
   },
   "phasmophobia": {
    "latest": {
@@ -1470,9 +1560,9 @@
   "project-zomboid": {
    "latest": {
     "kind": "patch",
-    "title": "42.23.0-RC3 Pre-Release",
-    "ts": 1796830008,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580463187378176091"
+    "title": "42.23.0-RC4 Pre-Release",
+    "ts": 1796923658,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580913789476544523"
    },
    "titles": [
     [
@@ -1482,6 +1572,10 @@
     [
      "42 23 0 rc3 pre release",
      1796882185
+    ],
+    [
+     "42 23 0 rc4 pre release",
+     1796989610
     ]
    ]
   },
@@ -1519,10 +1613,10 @@
   },
   "rematch": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Patch Notes - S6 Hotfix 1 & 2",
-    "ts": 1796897551,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580712835955032158"
+    "kind": "news",
+    "title": "Play Rematch for Free on Steam, December 11–14!",
+    "ts": 1796922061,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580913783616962623"
    },
    "titles": [
     [
@@ -1532,6 +1626,10 @@
     [
      "patch notes s6 hotfix 1 2",
      1796941701
+    ],
+    [
+     "play rematch for free on steam december 11 14",
+     1796989610
     ]
    ]
   },
@@ -1567,10 +1665,10 @@
   },
   "roblox": {
    "latest": {
-    "kind": "event",
-    "title": "Open Cloud Memory Stores: Hash Map Is Now Available",
-    "ts": 1796859780,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580463210836787325"
+    "kind": "news",
+    "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
+    "ts": 1796940114,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580913806605811859"
    },
    "titles": [
     [
@@ -1624,6 +1722,18 @@
     [
      "open cloud memory stores hash map is now available",
      1796882185
+    ],
+    [
+     "full release badges updates awarded dates rarity stats badges insights and more",
+     1796989610
+    ],
+    [
+     "introducing cloud play smoother more stable gameplay on lower end devices",
+     1796989610
+    ],
+    [
+     "studio beta grab throw and use objects with the character controller library",
+     1796989610
     ]
    ]
   },
@@ -1727,11 +1837,17 @@
   },
   "slay-the-spire-2": {
    "latest": {
-    "kind": "news",
-    "title": "The Neowsletter - November 2026",
-    "ts": 1796085873,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164629622587625"
-   }
+    "kind": "patch",
+    "title": "Beta Patch Notes - v0.115.0",
+    "ts": 1796950699,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580913815430758474"
+   },
+   "titles": [
+    [
+     "beta patch notes v0 115 0",
+     1796989610
+    ]
+   ]
   },
   "smite-2": {
    "latest": {
@@ -1776,10 +1892,16 @@
   "subnautica-2": {
    "latest": {
     "kind": "hotfix",
-    "title": "Subnautica 2 Early Access Tar Trek Hotfix 1",
-    "ts": 1796314719,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142851705577543"
-   }
+    "title": "Subnautica 2 Early Access Tar Trek Hotfix 2",
+    "ts": 1796918753,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580913773575929977"
+   },
+   "titles": [
+    [
+     "subnautica 2 early access tar trek hotfix 2",
+     1796989610
+    ]
+   ]
   },
   "swtor": {
    "latest": {
@@ -1870,10 +1992,20 @@
   "the-sims-4": {
    "latest": {
     "kind": "news",
-    "title": "The Sims™ 4 Writer’s Room Kit & Walk-In Closet Kit Have Arrived",
-    "ts": 1796328697,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142958287036457"
-   }
+    "title": "The Sims™ 4 Unwrapped 2026",
+    "ts": 1796929274,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580913796749467820"
+   },
+   "titles": [
+    [
+     "simmer feedback reports fixes",
+     1796989610
+    ],
+    [
+     "the sims 4 unwrapped 2026",
+     1796989610
+    ]
+   ]
   },
   "throne-and-liberty": {
    "latest": {
@@ -1946,23 +2078,27 @@
   "vrchat": {
    "latest": {
     "kind": "event",
-    "title": "Hatsune Miku YOZORA PROGRAM is Coming to VRChat",
-    "ts": 1796408976,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142990419599471"
+    "title": "New Year’s Eve with bbno$!",
+    "ts": 1796923665,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580913790696816651"
    },
    "titles": [
     [
      "hatsune miku yozora program is coming to vrchat",
      1796554820
+    ],
+    [
+     "new year s eve with bbno",
+     1796989610
     ]
    ]
   },
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "New Locations and the Exhibition Center in the Spectre 35 Update!",
-    "ts": 1796914833,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712866871251116"
+    "title": "Update 2.61.0.69 and a Server Update",
+    "ts": 1796918387,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913761689272332"
    },
    "titles": [
     [
@@ -1972,6 +2108,10 @@
     [
      "new locations and the exhibition center in the spectre 35 update",
      1796941701
+    ],
+    [
+     "update 2 61 0 69 and a server update",
+     1796989610
     ]
    ]
   },
@@ -2002,6 +2142,10 @@
     [
      "tau hotfix 45 0 1",
      1796941701
+    ],
+    [
+     "prime legends",
+     1796989610
     ]
    ]
   },
@@ -2061,10 +2205,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfixes: December 9, 2026",
-    "ts": 1796869500,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580463216612614217"
+    "kind": "news",
+    "title": "Watch the WoW: Forever Podcast – Design Philosophy and More",
+    "ts": 1796922900,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580913788461518950"
    },
    "titles": [
     [
@@ -2094,6 +2238,10 @@
     [
      "hotfixes december 9 2026",
      1796882185
+    ],
+    [
+     "watch the wow forever podcast design philosophy and more",
+     1796989610
     ]
    ]
   },
@@ -2180,7 +2328,9 @@
     "692027738464192613",
     "t1796811800",
     "716798261583675514",
-    "t1796896996"
+    "t1796896996",
+    "692027738464193695",
+    "t1796989534"
    ],
    "since": 1796554793
   },
@@ -2220,7 +2370,9 @@
     "680768739393670803",
     "t1796765367",
     "708916870625886401",
-    "t1796850515"
+    "t1796850515",
+    "737064457493021320",
+    "t1796950530"
    ],
    "since": 1796554793
   },
@@ -2292,7 +2444,9 @@
   "black-desert/steam/582660": {
    "seen": [
     "716797536413680012",
-    "t1796324968"
+    "t1796324968",
+    "706665070811152539",
+    "t1796935450"
    ],
    "since": 1796554793
   },
@@ -2344,7 +2498,9 @@
   "cfb-27/steam/4032350": {
    "seen": [
     "678516939583129166",
-    "t1796416615"
+    "t1796416615",
+    "684147185623761426",
+    "t1796928028"
    ],
    "since": 1796554793
   },
@@ -2409,7 +2565,8 @@
     "24261478:Diablo II: Resurrected Ladder Season 14 Has Concluded",
     "24266710:Diablo II: Resurrected PTR 3.2 Now Live",
     "24271875:Reign of the Warlock - 3.1.2 Patch Notes",
-    "24263998:Enter the Warlock Hardcore 99 Race"
+    "24263998:Enter the Warlock Hardcore 99 Race",
+    "24317685:22 Nights of Terror Holiday Event"
    ],
    "since": 1796554793
   },
@@ -2439,7 +2596,9 @@
     "696531338090514060",
     "t1796402015",
     "696531338090514875",
-    "t1796659221"
+    "t1796659221",
+    "689776572217950998",
+    "t1796920008"
    ],
    "since": 1796554793
   },
@@ -2455,14 +2614,18 @@
     "692027103749606278",
     "t1796141010",
     "692027738464192952",
-    "t1796745646"
+    "t1796745646",
+    "716798261583675971",
+    "t1796918619"
    ],
    "since": 1796554793
   },
   "deadlock/steam/1422450": {
    "seen": [
     "680768104678034212",
-    "t1796052223"
+    "t1796052223",
+    "708916870625886389",
+    "t1796934201"
    ],
    "since": 1796554793
   },
@@ -2707,7 +2870,9 @@
     "699907769355993781",
     "t1795197731",
     "699909671371145280",
-    "t1796832139"
+    "t1796832139",
+    "562549970963530258",
+    "t1796915940"
    ],
    "since": 1796554793
   },
@@ -2728,7 +2893,9 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/4699f88f06bd1de7f7303a59653aa6d385a9065a",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/9984c6b83e32c9dacb4080b7d9d5ad64c81ff087",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ed0c790ccc9a9d3118bd2f7edb9752152249e2c6",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e49cb16993867b4bea7624e0ffe3a94a7fd3aca8"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e49cb16993867b4bea7624e0ffe3a94a7fd3aca8",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/0ad7c02a9d727161c52ac6ebe5de2008fbca0099",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/d92fc76755400f37d9c955a40711231c3bd208b5"
    ],
    "since": 1796554793
   },
@@ -2782,7 +2949,9 @@
     "702160837624726389",
     "t1796330505",
     "702160837624726111",
-    "t1796311859"
+    "t1796311859",
+    "702160837624726115",
+    "t1796916655"
    ],
    "since": 1796554793
   },
@@ -2904,7 +3073,8 @@
     "24301454",
     "24303864",
     "24294373",
-    "24296231"
+    "24296231",
+    "24323167"
    ],
    "since": 1796554793
   },
@@ -2939,7 +3109,9 @@
     "695405438183670328",
     "t1796308175",
     "695405438183671805",
-    "t1796641895"
+    "t1796641895",
+    "675139873430045289",
+    "t1796921197"
    ],
    "since": 1796554793
   },
@@ -2995,7 +3167,8 @@
     "https://hytale.com/news/2026/5/2026-05-27-hotfixes-update-5/",
     "https://hytale.com/news/2026/5/2026-05-25-update-5-patch-notes/",
     "https://hytale.com/news/2026/12/2026-12-10-pre-release-patch-notes-update-9/",
-    "https://hytale.com/news/2026/12/2026-12-07-update-8-patch-notes/"
+    "https://hytale.com/news/2026/12/2026-12-07-update-8-patch-notes/",
+    "https://hytale.com/news/2026/12/2026-12-10-hotfixes-update-8/"
    ],
    "since": 1796554793
   },
@@ -3017,7 +3190,9 @@
     "684146439115245799",
     "t1796396937",
     "719049969795858772",
-    "t1796829998"
+    "t1796829998",
+    "719049969795859689",
+    "t1796920517"
    ],
    "since": 1796554793
   },
@@ -3182,7 +3357,9 @@
   "msfs-2024/steam/2537590": {
    "seen": [
     "679642839486825345",
-    "t1796342001"
+    "t1796342001",
+    "688650672310059881",
+    "t1796945558"
    ],
    "since": 1796554793
   },
@@ -3262,7 +3439,8 @@
     "us.forums.blizzard.com-topic-1032131",
     "us.forums.blizzard.com-topic-1028336",
     "us.forums.blizzard.com-topic-1049473",
-    "us.forums.blizzard.com-topic-1048986"
+    "us.forums.blizzard.com-topic-1048986",
+    "us.forums.blizzard.com-topic-1049959"
    ],
    "since": 1796554793
   },
@@ -3280,7 +3458,9 @@
   "palworld/steam/1623730": {
    "seen": [
     "677391039676285467",
-    "t1796346027"
+    "t1796346027",
+    "674013973523202364",
+    "t1796925677"
    ],
    "since": 1796554793
   },
@@ -3378,7 +3558,9 @@
     "672887440046820942",
     "t1796754872",
     "696531971650617463",
-    "t1796830008"
+    "t1796830008",
+    "711168758665708085",
+    "t1796923658"
    ],
    "since": 1796554793
   },
@@ -3417,7 +3599,9 @@
   "ready-or-not/steam/1144200": {
    "seen": [
     "717922801603839713",
-    "t1796329384"
+    "t1796329384",
+    "671762173709516944",
+    "t1796957511"
    ],
    "since": 1796554793
   },
@@ -3443,7 +3627,9 @@
     "668383840418400643",
     "t1796650968",
     "692028372031635785",
-    "t1796897551"
+    "t1796897551",
+    "692028372031635525",
+    "t1796922061"
    ],
    "since": 1796554793
   },
@@ -3499,7 +3685,10 @@
     "devforum.roblox.com-topic-5025072",
     "devforum.roblox.com-topic-5025081",
     "devforum.roblox.com-topic-5025106",
-    "devforum.roblox.com-topic-5025268"
+    "devforum.roblox.com-topic-5025268",
+    "devforum.roblox.com-topic-5026424",
+    "devforum.roblox.com-topic-5026467",
+    "devforum.roblox.com-topic-5026502"
    ],
    "since": 1796554793
   },
@@ -3588,7 +3777,9 @@
   "slay-the-spire-2/steam/2868840": {
    "seen": [
     "680768104678031993",
-    "t1796085873"
+    "t1796085873",
+    "737064457493021249",
+    "t1796950699"
    ],
    "since": 1796554793
   },
@@ -3690,7 +3881,9 @@
   "subnautica-2/steam/1962700": {
    "seen": [
     "670635005516450958",
-    "t1796314719"
+    "t1796314719",
+    "670635640232086881",
+    "t1796918753"
    ],
    "since": 1796554793
   },
@@ -3722,7 +3915,9 @@
     "671762173709516805",
     "t1796776477",
     "671762173709516913",
-    "t1796854708"
+    "t1796854708",
+    "671762173709517573",
+    "t1796943024"
    ],
    "since": 1796554793
   },
@@ -3770,14 +3965,22 @@
     "713420470262694075",
     "t1796878824",
     "713420470262694085",
-    "t1796878912"
+    "t1796878912",
+    "713420470262694757",
+    "t1796965235",
+    "714545736599996447",
+    "t1796959846"
    ],
    "since": 1796554793
   },
   "the-sims-4/steam/1222670": {
    "seen": [
     "695405438183670557",
-    "t1796328697"
+    "t1796328697",
+    "675139873430045281",
+    "t1796925822",
+    "675139873430045303",
+    "t1796929274"
    ],
    "since": 1796554793
   },
@@ -3844,7 +4047,9 @@
     "680768739393668745",
     "t1796418376",
     "680768739393668743",
-    "t1796408976"
+    "t1796408976",
+    "737064457493021217",
+    "t1796923665"
    ],
    "since": 1796554793
   },
@@ -3895,7 +4100,11 @@
     "681895385810075653",
     "t1796893999",
     "681895297100546055",
-    "t1796914833"
+    "t1796914833",
+    "681895385810076269",
+    "t1796986411",
+    "681895385810075866",
+    "t1796918387"
    ],
    "since": 1796554793
   },
@@ -3915,7 +4124,8 @@
     "https://www.warframe.com/en/news/warframe-x-hyperx-headset-giveaway-2026",
     "https://www.warframe.com/en/news/tau-bundles-available-now",
     "https://www.warframe.com/en/news/tennogen-tau-available-now",
-    "https://www.warframe.com/en/news/hoku-props-goes-all-in-on-this-brysko-cosplay"
+    "https://www.warframe.com/en/news/hoku-props-goes-all-in-on-this-brysko-cosplay",
+    "https://www.warframe.com/en/shop/prime/legends"
    ],
    "since": 1796554793
   },
@@ -4036,7 +4246,8 @@
     "24315648:Watch the WoW: Forever Short Story, “The Road to Eternity”",
     "24319209:Get the World of Warcraft® Celebration Bundle",
     "24316737:Take up Astalor’s Challenge in Midnight Season 3 Delves",
-    "24320506:World of Warcraft: Forever Raids Now Live!"
+    "24320506:World of Warcraft: Forever Raids Now Live!",
+    "24315649:Watch the WoW: Forever Podcast – Design Philosophy and More"
    ],
    "since": 1796554793
   },
