@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "8bf90f8e1cbaa6e8",
+    "hash": "2ff4744ef0cd05d7",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "edf6cb791ceb9fb7",
+    "hash": "222bb2ac3fa2e26f",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "1a56dfc16c8e0260",
+    "hash": "75075d3e9e05ead3",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "7972a01989407a61",
+    "hash": "b2cdfda4c500612b",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "6367614b2062266b",
+    "hash": "c1e46e127a13e01d",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "0315b2eaf8f57184",
+    "hash": "2ec16ecd0ece41b5",
     "message": "1579143003765866628"
    }
   }
@@ -264,14 +264,18 @@
   "among-us": {
    "latest": {
     "kind": "patch",
-    "title": "Avatar: The Last Airbender x Among Us Is Out Now!",
-    "ts": 1796752806,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580049677552853134"
+    "title": "Bean In Review - 2026 Recap",
+    "ts": 1797022824,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1581430194177187864"
    },
    "titles": [
     [
      "avatar the last airbender x among us is out now",
      1796783595
+    ],
+    [
+     "bean in review 2026 recap",
+     1797112733
     ]
    ]
   },
@@ -500,10 +504,16 @@
   "civ-7": {
    "latest": {
     "kind": "news",
-    "title": "This Month in Civ: November Update and News Recap",
-    "ts": 1796061860,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164622764769453"
-   }
+    "title": "Save the date: Watch your favorite Civ Creators stream for charity on Dec 19!",
+    "ts": 1797012110,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1581430180822388777"
+   },
+   "titles": [
+    [
+     "save the date watch your favorite civ creators stream for charity on dec 19",
+     1797112733
+    ]
+   ]
   },
   "ck3": {
    "latest": {
@@ -737,11 +747,17 @@
   },
   "dst": {
    "latest": {
-    "kind": "event",
-    "title": "Finder’s Feast - Holiday Skin Event!",
-    "ts": 1796150748,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579164688296714261"
-   }
+    "kind": "news",
+    "title": "Winter's Feast Arrives Next Week!",
+    "ts": 1797013435,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1581430181824831641"
+   },
+   "titles": [
+    [
+     "winter s feast arrives next week",
+     1797112733
+    ]
+   ]
   },
   "dune-awakening": {
    "latest": {
@@ -827,10 +843,10 @@
   },
   "eve": {
    "latest": {
-    "kind": "patch",
-    "title": "HUD Update: Built With You",
-    "ts": 1796860800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712811267358842"
+    "kind": "news",
+    "title": "Yoiul Star SKINs Return to the NES",
+    "ts": 1797073200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581430170747674770"
    },
    "titles": [
     [
@@ -848,6 +864,14 @@
     [
      "hud update built with you",
      1796941701
+    ],
+    [
+     "important eve online security update 11 december 2026",
+     1797112733
+    ],
+    [
+     "yoiul star skins return to the nes",
+     1797112733
     ]
    ]
   },
@@ -1126,6 +1150,14 @@
     [
      "ver 2 04 known issues december 11 2026",
      1797054354
+    ],
+    [
+     "ragna the bloodedge starter guide out now",
+     1797112733
+    ],
+    [
+     "ggst season5 dlc character 3 ragna the bloodedge trailer released",
+     1797112733
     ]
    ]
   },
@@ -1367,10 +1399,10 @@
   },
   "marathon": {
    "latest": {
-    "kind": "event",
-    "title": "Marathon Symbiosis Open Play",
-    "ts": 1796769019,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049709140283467"
+    "kind": "news",
+    "title": "From Symbiosis to Evolved",
+    "ts": 1797010394,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430172136120322"
    },
    "titles": [
     [
@@ -1396,6 +1428,10 @@
     [
      "marathon update 1 3 0",
      1796829995
+    ],
+    [
+     "from symbiosis to evolved",
+     1797112733
     ]
    ]
   },
@@ -1667,10 +1703,10 @@
   },
   "project-zomboid": {
    "latest": {
-    "kind": "patch",
-    "title": "42.23.0-RC4 Pre-Release",
-    "ts": 1796923658,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580913789476544523"
+    "kind": "news",
+    "title": "Prepping for 42.23 Stable",
+    "ts": 1797020326,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1581430188422467736"
    },
    "titles": [
     [
@@ -1684,6 +1720,10 @@
     [
      "42 23 0 rc4 pre release",
      1796989610
+    ],
+    [
+     "prepping for 42 23 stable",
+     1797112733
     ]
    ]
   },
@@ -1778,9 +1818,9 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
-    "ts": 1796940114,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1580913806605811859"
+    "title": "Weekly Recap: December 7 - December 11, 2026",
+    "ts": 1797030015,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1581430183821578434"
    },
    "titles": [
     [
@@ -1846,6 +1886,22 @@
     [
      "studio beta grab throw and use objects with the character controller library",
      1796989610
+    ],
+    [
+     "early access build richer more believable materials coat occlusion and new surface controls",
+     1797112733
+    ],
+    [
+     "new visual audio debugging tools in studio",
+     1797112733
+    ],
+    [
+     "sunsetting productid in getproductinfoasync",
+     1797112733
+    ],
+    [
+     "weekly recap december 7 december 11 2026",
+     1797112733
     ]
    ]
   },
@@ -1958,14 +2014,18 @@
   "skate": {
    "latest": {
     "kind": "news",
-    "title": "The Weekly Grind - Dec 8, 2026",
-    "ts": 1796760667,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580049697374994458"
+    "title": "Sleigh the streets this winter with EA Play",
+    "ts": 1797054717,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1581430197322911796"
    },
    "titles": [
     [
      "the weekly grind dec 8 2026",
      1796783595
+    ],
+    [
+     "sleigh the streets this winter with ea play",
+     1797112733
     ]
    ]
   },
@@ -2002,6 +2062,20 @@
     [
      "hotfix 16 1",
      1796749662
+    ]
+   ]
+  },
+  "squad": {
+   "latest": {
+    "kind": "major",
+    "title": "Squad Update 10.7 Release Notes",
+    "ts": 1797011077,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430178096095334"
+   },
+   "titles": [
+    [
+     "squad update 10 7 release notes",
+     1797112733
     ]
    ]
   },
@@ -2055,13 +2129,13 @@
    "latest": {
     "kind": "patch",
     "title": "Team Fortress 2 Update Released",
-    "ts": 1796776477,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580049715410501723"
+    "ts": 1797031761,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430195913752808"
    },
    "titles": [
     [
      "team fortress 2 update released",
-     1796783595
+     1797112733
     ]
    ]
   },
@@ -2349,10 +2423,10 @@
   },
   "world-of-warships": {
    "latest": {
-    "kind": "patch",
-    "title": "Work in Progress: Update 16.0",
-    "ts": 1796915253,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712872655327273"
+    "kind": "news",
+    "title": "Weekend Highlights | 15.11 #2",
+    "ts": 1797080907,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430201567543419"
    },
    "titles": [
     [
@@ -2366,15 +2440,19 @@
     [
      "work in progress update 16 0",
      1796941701
+    ],
+    [
+     "weekend highlights 15 11 2",
+     1797112733
     ]
    ]
   },
   "wow": {
    "latest": {
-    "kind": "news",
-    "title": "Watch the WoW: Forever Podcast – Design Philosophy and More",
-    "ts": 1796922900,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580913788461518950"
+    "kind": "hotfix",
+    "title": "Hotfixes: December 11, 2026",
+    "ts": 1797041277,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581430179345997911"
    },
    "titles": [
     [
@@ -2408,6 +2486,14 @@
     [
      "watch the wow forever podcast design philosophy and more",
      1796989610
+    ],
+    [
+     "wow forever raids are now live forever podcast midnight season 3 delves and more in wow weekly",
+     1797112733
+    ],
+    [
+     "hotfixes december 11 2026",
+     1797112733
     ]
    ]
   },
@@ -2505,7 +2591,9 @@
   "among-us/steam/945360": {
    "seen": [
     "671760905424341689",
-    "t1796752806"
+    "t1796752806",
+    "706665159038337030",
+    "t1797022824"
    ],
    "since": 1796554793
   },
@@ -2686,7 +2774,9 @@
   "civ-7/steam/1295660": {
    "seen": [
     "672886805331184405",
-    "t1796061860"
+    "t1796061860",
+    "711168758665708207",
+    "t1797012110"
    ],
    "since": 1796554793
   },
@@ -2715,7 +2805,9 @@
   "cs2/steam/730": {
    "seen": [
     "694279538276829775",
-    "t1796750502"
+    "t1796750502",
+    "687524885344290194",
+    "t1797102140"
    ],
    "since": 1796554793
   },
@@ -2917,7 +3009,9 @@
   "dst/steam/322330": {
    "seen": [
     "710041502255942674",
-    "t1796150748"
+    "t1796150748",
+    "669510373894783647",
+    "t1797013435"
    ],
    "since": 1796554793
   },
@@ -2994,7 +3088,9 @@
     "6iCPfI5261WxdAiDIKI4MX",
     "5GjqkRNHllvvBYEMiPl9sD",
     "5fhsMOlZnb9WigwINaGSZ",
-    "34S4f9UkPwHAC5NO4SUs0q"
+    "34S4f9UkPwHAC5NO4SUs0q",
+    "2a5T85N4zSZ3luX73iz98T",
+    "1w8kzijRJ7E6h6PkHl4qc6"
    ],
    "since": 1796554793
   },
@@ -3230,7 +3326,11 @@
     "698783859690438687",
     "t1796970199",
     "698783859690438698",
-    "t1796975643"
+    "t1796975643",
+    "698783859690438691",
+    "t1796957816",
+    "698783859690438689",
+    "t1796957903"
    ],
    "since": 1796554793
   },
@@ -3475,7 +3575,9 @@
     "710042136972627456",
     "710042136972624387",
     "710042136972624565",
-    "t1796752808"
+    "t1796752808",
+    "669510373894784024",
+    "t1797010394"
    ],
    "since": 1796554793
   },
@@ -3765,7 +3867,9 @@
     "696531971650617463",
     "t1796830008",
     "711168758665708085",
-    "t1796923658"
+    "t1796923658",
+    "711168758665708862",
+    "t1797020326"
    ],
    "since": 1796554793
   },
@@ -3790,7 +3894,9 @@
     "677391673244778518",
     "t1796799642",
     "677391786182706065",
-    "t1797001764"
+    "t1797001764",
+    "677391786182706067",
+    "t1797091223"
    ],
    "since": 1796554793
   },
@@ -3899,7 +4005,11 @@
     "devforum.roblox.com-topic-5025268",
     "devforum.roblox.com-topic-5026424",
     "devforum.roblox.com-topic-5026467",
-    "devforum.roblox.com-topic-5026502"
+    "devforum.roblox.com-topic-5026502",
+    "devforum.roblox.com-topic-5027583",
+    "devforum.roblox.com-topic-5027755",
+    "devforum.roblox.com-topic-5027794",
+    "devforum.roblox.com-topic-5027988"
    ],
    "since": 1796554793
   },
@@ -3987,7 +4097,9 @@
     "704412637438410758",
     "t1796171133",
     "704412637438414243",
-    "t1796760667"
+    "t1796760667",
+    "701035659504125385",
+    "t1797054717"
    ],
    "since": 1796554793
   },
@@ -4015,7 +4127,10 @@
    "since": 1796554793
   },
   "squad/steam/393380": {
-   "seen": [],
+   "seen": [
+    "672887440046817647",
+    "t1797011077"
+   ],
    "since": 1796554793
   },
   "stalker-2/steam/1643320": {
@@ -4137,7 +4252,9 @@
     "671762173709516913",
     "t1796854708",
     "671762173709517573",
-    "t1796943024"
+    "t1796943024",
+    "671762173709518451",
+    "t1797031761"
    ],
    "since": 1796554793
   },
@@ -4333,7 +4450,9 @@
     "681895385810075866",
     "t1796918387",
     "681895385810077005",
-    "t1797048908"
+    "t1797048908",
+    "681895385810076267",
+    "t1797055218"
    ],
    "since": 1796554793
   },
@@ -4437,7 +4556,9 @@
     "698783137904199819",
     "t1796723600",
     "698783771464302674",
-    "t1796915253"
+    "t1796915253",
+    "561424071056687668",
+    "t1797080907"
    ],
    "since": 1796554793
   },
@@ -4457,7 +4578,8 @@
     "24315749:Hotfixes: December 4, 2026",
     "24315749:Hotfixes: December 7, 2026",
     "24315749:Hotfixes: December 8, 2026",
-    "24315749:Hotfixes: December 9, 2026"
+    "24315749:Hotfixes: December 9, 2026",
+    "24315749:Hotfixes: December 11, 2026"
    ],
    "since": 1796554793
   },
@@ -4479,7 +4601,8 @@
     "24319209:Get the World of Warcraft® Celebration Bundle",
     "24316737:Take up Astalor’s Challenge in Midnight Season 3 Delves",
     "24320506:World of Warcraft: Forever Raids Now Live!",
-    "24315649:Watch the WoW: Forever Podcast – Design Philosophy and More"
+    "24315649:Watch the WoW: Forever Podcast – Design Philosophy and More",
+    "24319212:WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly"
    ],
    "since": 1796554793
   },
