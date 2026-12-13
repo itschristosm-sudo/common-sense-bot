@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "222bb2ac3fa2e26f",
+    "hash": "1576584d9a3fb9cf",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -967,10 +967,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "news",
-    "title": "Additional Eorzean Symphony World Tour Performances Announced!",
-    "ts": 1796922000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580913782559998058"
+    "kind": "maintenance",
+    "title": "COMPANION App Maintenance (Dec. 14)",
+    "ts": 1797134400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581605753402167411"
    },
    "titles": [
     [
@@ -1012,6 +1012,10 @@
     [
      "additional eorzean symphony world tour performances announced",
      1796989610
+    ],
+    [
+     "companion app maintenance dec 14",
+     1797154595
     ]
    ]
   },
@@ -1902,6 +1906,10 @@
     [
      "weekly recap december 7 december 11 2026",
      1797112733
+    ],
+    [
+     "introducing roblox archives rbx",
+     1797154595
     ]
    ]
   },
@@ -3193,7 +3201,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/fbc88a6a82ea4e8bf53d7e18e2fce927e8fd07e8",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/dd8c17f081f23b26472396b7628161a936ba9447",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/168aac285753bd371ac56d7605649b5db20391a9",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b883eb06be80ed1fec998a633b1aa0d9db4f0af2"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b883eb06be80ed1fec998a633b1aa0d9db4f0af2",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/0fbf294ef964b39ad28fdcecbe89a79e89ea5a4e"
    ],
    "since": 1796554793
   },
@@ -3896,7 +3905,9 @@
     "677391786182706065",
     "t1797001764",
     "677391786182706067",
-    "t1797091223"
+    "t1797091223",
+    "677391786182706855",
+    "t1797149294"
    ],
    "since": 1796554793
   },
@@ -4009,7 +4020,8 @@
     "devforum.roblox.com-topic-5027583",
     "devforum.roblox.com-topic-5027755",
     "devforum.roblox.com-topic-5027794",
-    "devforum.roblox.com-topic-5027988"
+    "devforum.roblox.com-topic-5027988",
+    "devforum.roblox.com-topic-5027517"
    ],
    "since": 1796554793
   },
