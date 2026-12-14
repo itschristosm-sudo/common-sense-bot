@@ -141,19 +141,19 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "2ff4744ef0cd05d7",
+    "hash": "c7e4894353379d54",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "2b5b6b53ef417a67",
+    "hash": "e315d31f055e6cb9",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "75075d3e9e05ead3",
+    "hash": "59f8db752d2b9b6a",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "e99d2582128a75c1",
+    "hash": "333a361e2d893deb",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "2ec16ecd0ece41b5",
+    "hash": "02d68271b3766cc3",
     "message": "1579143003765866628"
    }
   }
@@ -635,6 +635,20 @@
     ]
    ]
   },
+  "dayz": {
+   "latest": {
+    "kind": "event",
+    "title": "DayZ Christmas 2026",
+    "ts": 1797254597,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582069616954318962"
+   },
+   "titles": [
+    [
+     "dayz christmas 2026",
+     1797265182
+    ]
+   ]
+  },
   "dead-by-daylight": {
    "latest": {
     "kind": "patch",
@@ -715,15 +729,23 @@
   },
   "diablo-immortal": {
    "latest": {
-    "kind": "patch",
-    "title": "Rule in Flames: Your First Look at Our Next Update",
-    "ts": 1796911200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712863843221637"
+    "kind": "news",
+    "title": "5.2 New Legendary Gear, Set Items, and Class Balance",
+    "ts": 1797256825,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069618078650592"
    },
    "titles": [
     [
      "rule in flames your first look at our next update",
      1796941701
+    ],
+    [
+     "confront the aspects of pain and anguish in rule in flames",
+     1797265182
+    ],
+    [
+     "5 2 new legendary gear set items and class balance",
+     1797265182
     ]
    ]
   },
@@ -779,10 +801,10 @@
   },
   "enlisted": {
    "latest": {
-    "kind": "news",
-    "title": "From track marks to mirrors",
-    "ts": 1797003087,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581185377463570515"
+    "kind": "major",
+    "title": "Update \"Operation Husky\"",
+    "ts": 1797250037,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069609886912676"
    },
    "titles": [
     [
@@ -792,6 +814,10 @@
     [
      "from track marks to mirrors",
      1797054354
+    ],
+    [
+     "update operation husky",
+     1797265182
     ]
    ]
   },
@@ -812,14 +838,18 @@
   "ets2": {
    "latest": {
     "kind": "event",
-    "title": "Volvo Trucks Iceland DLC Commercial Behind The Scenes",
-    "ts": 1796400017,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142983436075113"
+    "title": "Tokens of Winterland Event 2026",
+    "ts": 1797264049,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582069630636400822"
    },
    "titles": [
     [
      "volvo trucks iceland dlc commercial behind the scenes",
      1796554820
+    ],
+    [
+     "tokens of winterland event 2026",
+     1797265182
     ]
    ]
   },
@@ -844,9 +874,9 @@
   "eve": {
    "latest": {
     "kind": "news",
-    "title": "Yoiul Star SKINs Return to the NES",
-    "ts": 1797073200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581430170747674770"
+    "title": "Winter Nexus: Don't Miss the Big SP Haul",
+    "ts": 1797206400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069584976937061"
    },
    "titles": [
     [
@@ -872,6 +902,10 @@
     [
      "yoiul star skins return to the nes",
      1797112733
+    ],
+    [
+     "winter nexus don t miss the big sp haul",
+     1797265182
     ]
    ]
   },
@@ -949,10 +983,10 @@
   },
   "fc-27": {
    "latest": {
-    "kind": "patch",
-    "title": "EA SPORTS FC 27 version 1.3.1",
-    "ts": 1796915940,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580913754466680995"
+    "kind": "news",
+    "title": "Be merry and multiply (your XP)",
+    "ts": 1797232876,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582069597857652928"
    },
    "titles": [
     [
@@ -962,6 +996,10 @@
     [
      "ea sports fc 27 version 1 3 1",
      1796989610
+    ],
+    [
+     "be merry and multiply your xp",
+     1797265182
     ]
    ]
   },
@@ -1053,10 +1091,10 @@
   },
   "forza-horizon-6": {
    "latest": {
-    "kind": "event",
-    "title": "Forza Horizon 6: Racers Paradise Coming January 21",
-    "ts": 1796961646,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1581185335587770441"
+    "kind": "news",
+    "title": "Welcome to Okinawa!",
+    "ts": 1797257385,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582069619437600779"
    },
    "titles": [
     [
@@ -1066,6 +1104,10 @@
     [
      "forza horizon 6 racers paradise coming january 21",
      1797054354
+    ],
+    [
+     "welcome to okinawa",
+     1797265182
     ]
    ]
   },
@@ -1076,6 +1118,20 @@
     "ts": 1796225433,
     "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164560991064147"
    }
+  },
+  "genshin": {
+   "latest": {
+    "kind": "maintenance",
+    "title": "Version 7.3 Update Maintenance Preview",
+    "ts": 1797217806,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069596117139461"
+   },
+   "titles": [
+    [
+     "version 7 3 update maintenance preview",
+     1797265182
+    ]
+   ]
   },
   "gray-zone-warfare": {
    "latest": {
@@ -1190,6 +1246,20 @@
     [
      "37 2 2 patch notes",
      1796989610
+    ]
+   ]
+  },
+  "hell-let-loose": {
+   "latest": {
+    "kind": "major",
+    "title": "Update 22 | Full Changelog | Live Now",
+    "ts": 1797246055,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069604094705700"
+   },
+   "titles": [
+    [
+     "update 22 full changelog live now",
+     1797265182
     ]
    ]
   },
@@ -1712,9 +1782,9 @@
   "project-zomboid": {
    "latest": {
     "kind": "news",
-    "title": "Prepping for 42.23 Stable",
-    "ts": 1797020326,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1581430188422467736"
+    "title": "Build 42.23 Released",
+    "ts": 1797259313,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582069622960562297"
    },
    "titles": [
     [
@@ -1732,6 +1802,10 @@
     [
      "prepping for 42 23 stable",
      1797112733
+    ],
+    [
+     "build 42 23 released",
+     1797265182
     ]
    ]
   },
@@ -1919,10 +1993,10 @@
   },
   "rs3": {
    "latest": {
-    "kind": "news",
-    "title": "What happens at the end of the Free Membership Trial",
-    "ts": 1796947200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581185310543450244"
+    "kind": "patch",
+    "title": "Enchanted Bolts Rebalance & Cosmetic Gifting",
+    "ts": 1797206400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069590521942189"
    },
    "titles": [
     [
@@ -1936,6 +2010,10 @@
     [
      "what happens at the end of the free membership trial",
      1797054354
+    ],
+    [
+     "enchanted bolts rebalance cosmetic gifting",
+     1797265182
     ]
    ]
   },
@@ -1971,10 +2049,10 @@
   },
   "sea-of-thieves": {
    "latest": {
-    "kind": "patch",
-    "title": "Sea of Thieves Release Notes – 3.10.0",
-    "ts": 1796910317,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580712856540807250"
+    "kind": "event",
+    "title": "Stride into the Spotlight in Sea of Thieves Season 22",
+    "ts": 1797250807,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582069611275489473"
    },
    "titles": [
     [
@@ -1984,6 +2062,10 @@
     [
      "sea of thieves release notes 3 10 0",
      1796941701
+    ],
+    [
+     "stride into the spotlight in sea of thieves season 22",
+     1797265182
     ]
    ]
   },
@@ -2011,15 +2093,19 @@
   },
   "silksong": {
    "latest": {
-    "kind": "major",
-    "title": "Hollow Knight: Silksong - Sea of Sorrow, Available Now!",
-    "ts": 1797001396,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581185376368992318"
+    "kind": "patch",
+    "title": "Patch Version 1.1.33404 Now Live",
+    "ts": 1797237930,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069602169524367"
    },
    "titles": [
     [
      "hollow knight silksong sea of sorrow available now",
      1797054354
+    ],
+    [
+     "patch version 1 1 33404 now live",
+     1797265182
     ]
    ]
   },
@@ -2334,9 +2420,9 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.61.0.69 and a Server Update",
-    "ts": 1796918387,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913761689272332"
+    "title": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
+    "ts": 1797260478,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069629642211341"
    },
    "titles": [
     [
@@ -2350,6 +2436,10 @@
     [
      "update 2 61 0 69 and a server update",
      1796989610
+    ],
+    [
+     "aircraft helicopter camera interface improvements in the spectre 35 update",
+     1797265182
     ]
    ]
   },
@@ -2418,9 +2508,9 @@
   "world-of-tanks": {
    "latest": {
     "kind": "event",
-    "title": "Winter Raid: Join the Gift-Fueled Mayhem!",
-    "ts": 1796734851,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579907408313188353"
+    "title": "Battle Pass: Christmas Conspiracy",
+    "ts": 1797259599,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069623979900949"
    },
    "titles": [
     [
@@ -2430,6 +2520,10 @@
     [
      "winter raid join the gift fueled mayhem",
      1796749662
+    ],
+    [
+     "battle pass christmas conspiracy",
+     1797265182
     ]
    ]
   },
@@ -2885,7 +2979,9 @@
   "dayz/steam/221100": {
    "seen": [
     "713419836693152337",
-    "t1796306756"
+    "t1796306756",
+    "712294570355853252",
+    "t1797254597"
    ],
    "since": 1796554793
   },
@@ -2925,7 +3021,9 @@
     "676265139769444884",
     "t1796635541",
     "672888073616360133",
-    "t1796907647"
+    "t1796907647",
+    "672888073616361682",
+    "t1797242388"
    ],
    "since": 1796554793
   },
@@ -2985,7 +3083,8 @@
     "us.forums.blizzard.com-topic-15889",
     "us.forums.blizzard.com-topic-15882",
     "us.forums.blizzard.com-topic-15818",
-    "us.forums.blizzard.com-topic-15807"
+    "us.forums.blizzard.com-topic-15807",
+    "us.forums.blizzard.com-topic-16313"
    ],
    "since": 1796554793
   },
@@ -3003,7 +3102,8 @@
     "24297202:Made to Suffer: Your First Look at our next Update",
     "24297201:Cross-Server Bout of Realms Returns",
     "24295393:Burn Through the Darkening Decades",
-    "24315745:Rule in Flames: Your First Look at Our Next Update"
+    "24315745:Rule in Flames: Your First Look at Our Next Update",
+    "24315207:Confront the Aspects of Pain and Anguish in Rule in Flames"
    ],
    "since": 1796554793
   },
@@ -3053,7 +3153,11 @@
     "707790970719043613",
     "t1796823669",
     "735938557586178703",
-    "t1797003087"
+    "t1797003087",
+    "735938557586179491",
+    "t1797253764",
+    "697656603284867554",
+    "t1797250037"
    ],
    "since": 1796554793
   },
@@ -3073,7 +3177,9 @@
   "ets2/steam/227300": {
    "seen": [
     "711168036880516141",
-    "t1796400017"
+    "t1796400017",
+    "681895385810077237",
+    "t1797264049"
    ],
    "since": 1796554793
   },
@@ -3102,7 +3208,8 @@
     "5fhsMOlZnb9WigwINaGSZ",
     "34S4f9UkPwHAC5NO4SUs0q",
     "2a5T85N4zSZ3luX73iz98T",
-    "1w8kzijRJ7E6h6PkHl4qc6"
+    "1w8kzijRJ7E6h6PkHl4qc6",
+    "2up6Qj0nBvFnfrApNSVcuH"
    ],
    "since": 1796554793
   },
@@ -3163,7 +3270,9 @@
     "699909671371145280",
     "t1796832139",
     "562549970963530258",
-    "t1796915940"
+    "t1796915940",
+    "562549970963531371",
+    "t1797232876"
    ],
    "since": 1796554793
   },
@@ -3245,7 +3354,9 @@
     "702160837624726115",
     "t1796916655",
     "676265773337936686",
-    "t1796961646"
+    "t1796961646",
+    "676265773337935964",
+    "t1797257385"
    ],
    "since": 1796554793
   },
@@ -3265,7 +3376,8 @@
     "46794217",
     "46791577",
     "46771203",
-    "46236390"
+    "46236390",
+    "47787792"
    ],
    "since": 1796554793
   },
@@ -3397,7 +3509,10 @@
    "since": 1796554793
   },
   "hell-let-loose/steam/686810": {
-   "seen": [],
+   "seen": [
+    "686398872497423584",
+    "t1797246055"
+   ],
    "since": 1796554793
   },
   "helldivers-2/steam/553850": {
@@ -3883,7 +3998,9 @@
     "711168758665708085",
     "t1796923658",
     "711168758665708862",
-    "t1797020326"
+    "t1797020326",
+    "711168758665709393",
+    "t1797259313"
    ],
    "since": 1796554793
   },
@@ -4057,7 +4174,8 @@
     "https://secure.runescape.com/m=news/adventure-guide--remastered-journey-preview-round-up",
     "https://secure.runescape.com/m=news/the-week-ahead-christmas-village-is-back",
     "https://secure.runescape.com/m=news/rs-plugins---behind-the-scenes-december",
-    "https://secure.runescape.com/m=news/what-happens-at-the-end-of-the-free-membership-trial"
+    "https://secure.runescape.com/m=news/what-happens-at-the-end-of-the-free-membership-trial",
+    "https://secure.runescape.com/m=news/enchanted-bolts-rebalance--cosmetic-gifting-"
    ],
    "since": 1796554793
   },
@@ -4087,7 +4205,9 @@
     "668384473988989002",
     "t1796821221",
     "668384473988989197",
-    "t1796910317"
+    "t1796910317",
+    "668384473988990809",
+    "t1797250807"
    ],
    "since": 1796554793
   },
@@ -4105,7 +4225,9 @@
   "silksong/steam/1030300": {
    "seen": [
     "687524138834723321",
-    "t1797001396"
+    "t1797001396",
+    "679643473055319888",
+    "t1797237930"
    ],
    "since": 1796554793
   },
@@ -4175,6 +4297,9 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
+   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
+   "failing_since": "2026-12-14T16:19Z",
+   "fails": 1,
    "seen": [
     "21429",
     "21351",
@@ -4469,7 +4594,15 @@
     "681895385810077005",
     "t1797048908",
     "681895385810076267",
-    "t1797055218"
+    "t1797055218",
+    "681895385810077185",
+    "t1797256550",
+    "681895385810077183",
+    "t1797246545",
+    "681895385810077313",
+    "t1797243828",
+    "681895385810077187",
+    "t1797260478"
    ],
    "since": 1796554793
   },
@@ -4554,7 +4687,9 @@
     "667247155276152925",
     "t1796386838",
     "687522235410286371",
-    "t1796734851"
+    "t1796734851",
+    "694278903563289747",
+    "t1797259599"
    ],
    "since": 1796554793
   },
