@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "c7e4894353379d54",
+    "hash": "bb194db9f0d051f7",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "e315d31f055e6cb9",
+    "hash": "ecc6efebc4e641a9",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "59f8db752d2b9b6a",
+    "hash": "20b8e059be8185b6",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "333a361e2d893deb",
+    "hash": "5c9bdf4cb49abe51",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "c1e46e127a13e01d",
+    "hash": "36a61db72765e392",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "02d68271b3766cc3",
+    "hash": "8c16383c19341c23",
     "message": "1579143003765866628"
    }
   }
@@ -205,10 +205,10 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "news",
-    "title": "[Notice] Important Update on Strengthened RMT Enforcement Measures",
-    "ts": 1796998803,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581185370413072568"
+    "kind": "maintenance",
+    "title": "[Notice] Maintenance | Dec 15 (PST) / Dec 16 (CET)",
+    "ts": 1797334245,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381572957671518"
    },
    "titles": [
     [
@@ -230,34 +230,54 @@
     [
      "notice important update on strengthened rmt enforcement measures",
      1797054354
+    ],
+    [
+     "notice transcendence ranking points and season 1 rewards",
+     1797339554
+    ],
+    [
+     "notice maintenance dec 15 pst dec 16 cet",
+     1797339554
     ]
    ]
   },
   "aion-classic": {
    "latest": {
     "kind": "maintenance",
-    "title": "Weekly Maintenance – December 8, 2026",
-    "ts": 1796682214,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730370746650736"
+    "title": "Weekly Maintenance – December 15, 2026",
+    "ts": 1796925512,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381526061162679"
    },
    "titles": [
     [
      "weekly maintenance december 8 2026",
      1796707462
+    ],
+    [
+     "weekly maintenance december 15 2026",
+     1797339554
     ]
    ]
   },
   "albion": {
    "latest": {
     "kind": "news",
-    "title": "Updates From the Devs",
-    "ts": 1796896996,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712829802123305"
+    "title": "Dev Talk: 2026 in Review",
+    "ts": 1797336177,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381590372286539"
    },
    "titles": [
     [
      "updates from the devs",
      1796941701
+    ],
+    [
+     "follow the tales of buttercup",
+     1797339554
+    ],
+    [
+     "dev talk 2026 in review",
+     1797339554
     ]
    ]
   },
@@ -318,9 +338,9 @@
   "apex": {
    "latest": {
     "kind": "news",
-    "title": "Apex Legends: Latest Update 12/10/2026",
-    "ts": 1796950530,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913813589598364"
+    "title": "Apex Legends: Latest Update 12/14/2026",
+    "ts": 1797276245,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381540485242923"
    },
    "titles": [
     [
@@ -338,20 +358,28 @@
     [
      "apex legends latest update 12 10 2026",
      1796989610
+    ],
+    [
+     "apex legends latest update 12 14 2026",
+     1797339554
     ]
    ]
   },
   "arc-raiders": {
    "latest": {
     "kind": "patch",
-    "title": "Live Update 2.9.0",
-    "ts": 1796724112,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579907382044139631"
+    "title": "Store Update 2.10.0",
+    "ts": 1797329008,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381591425065102"
    },
    "titles": [
     [
      "live update 2 9 0",
      1796749662
+    ],
+    [
+     "store update 2 10 0",
+     1797339554
     ]
    ]
   },
@@ -585,10 +613,10 @@
   },
   "darktide": {
    "latest": {
-    "kind": "news",
-    "title": "Feature Highlight: Sisters Novitiate Personalities",
-    "ts": 1796914854,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580712828405289074"
+    "kind": "hotfix",
+    "title": "Hotfix 1.14.3 patch notes",
+    "ts": 1797329029,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582381593299918880"
    },
    "titles": [
     [
@@ -610,6 +638,10 @@
     [
      "feature highlight sisters novitiate personalities",
      1796941701
+    ],
+    [
+     "hotfix 1 14 3 patch notes",
+     1797339554
     ]
    ]
   },
@@ -856,9 +888,9 @@
   "eu5": {
    "latest": {
     "kind": "news",
-    "title": "Tinto Talks 135 - Incidents",
-    "ts": 1796825536,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244315165163642"
+    "title": "Happy Holidays from Paradox Tinto!",
+    "ts": 1797272026,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582381539608625193"
    },
    "titles": [
     [
@@ -868,6 +900,10 @@
     [
      "tinto talks 135 incidents",
      1796829995
+    ],
+    [
+     "happy holidays from paradox tinto",
+     1797339554
     ]
    ]
   },
@@ -1006,9 +1042,9 @@
   "ffxiv": {
    "latest": {
     "kind": "maintenance",
-    "title": "COMPANION App Maintenance (Dec. 14)",
-    "ts": 1797134400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581605753402167411"
+    "title": "COMPANION App Maintenance (Dec. 14): Follow-up",
+    "ts": 1797322800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381578376581328"
    },
    "titles": [
     [
@@ -1054,6 +1090,22 @@
     [
      "companion app maintenance dec 14",
      1797154595
+    ],
+    [
+     "online store mog station maintenance dec 16",
+     1797339554
+    ],
+    [
+     "companion app updated dec 14",
+     1797339554
+    ],
+    [
+     "final fantasy xiv dawntrail the art of succession relics of eternity now available",
+     1797339554
+    ],
+    [
+     "companion app maintenance dec 14 follow up",
+     1797339554
     ]
    ]
   },
@@ -1092,9 +1144,9 @@
   "forza-horizon-6": {
    "latest": {
     "kind": "news",
-    "title": "Welcome to Okinawa!",
-    "ts": 1797257385,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582069619437600779"
+    "title": "2026 Forza Year in Review",
+    "ts": 1797278728,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582381541353590845"
    },
    "titles": [
     [
@@ -1108,6 +1160,10 @@
     [
      "welcome to okinawa",
      1797265182
+    ],
+    [
+     "2026 forza year in review",
+     1797339554
     ]
    ]
   },
@@ -1235,6 +1291,20 @@
     ]
    ]
   },
+  "hades-2": {
+   "latest": {
+    "kind": "news",
+    "title": "See the Hades Art Exhibition!",
+    "ts": 1797296825,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381560798253259"
+   },
+   "titles": [
+    [
+     "see the hades art exhibition",
+     1797339554
+    ]
+   ]
+  },
   "hearthstone": {
    "latest": {
     "kind": "patch",
@@ -1288,9 +1358,9 @@
   "hll-vietnam": {
    "latest": {
     "kind": "hotfix",
-    "title": "Hotfix 2.0.1 | Changelog | Hell Let Loose: Vietnam",
-    "ts": 1796997670,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581185369603575909"
+    "title": "Hotfix 2.0.2 | Changelog | Live Now",
+    "ts": 1797332442,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381600312664259"
    },
    "titles": [
     [
@@ -1304,6 +1374,10 @@
     [
      "hotfix 2 0 1 changelog hell let loose vietnam",
      1797054354
+    ],
+    [
+     "hotfix 2 0 2 changelog live now",
+     1797339554
     ]
    ]
   },
@@ -1327,10 +1401,10 @@
   },
   "hunt-showdown": {
    "latest": {
-    "kind": "event",
-    "title": "DLC Pearl of the Bayou is out now",
-    "ts": 1796830637,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580463192222601347"
+    "kind": "patch",
+    "title": "2.10.1 Patch Notes",
+    "ts": 1797335025,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381607493570672"
    },
    "titles": [
     [
@@ -1352,6 +1426,10 @@
     [
      "dlc pearl of the bayou is out now",
      1796882185
+    ],
+    [
+     "2 10 1 patch notes",
+     1797339554
     ]
    ]
   },
@@ -1379,11 +1457,17 @@
   },
   "infinity-nikki": {
    "latest": {
-    "kind": "patch",
-    "title": "⭐ Behind the Seams | Version 3.0 Star Crown & Five-Star Outfits",
-    "ts": 1796206250,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579164614657179741"
-   }
+    "kind": "major",
+    "title": "December 15: Version 3.0 Update Notice",
+    "ts": 1797328818,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381584592408627"
+   },
+   "titles": [
+    [
+     "december 15 version 3 0 update notice",
+     1797339554
+    ]
+   ]
   },
   "killing-floor-3": {
    "latest": {
@@ -1424,14 +1508,18 @@
   "lineage-2": {
    "latest": {
     "kind": "maintenance",
-    "title": "Maintenance | Dec. 8",
-    "ts": 1796685412,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579730376442642453"
+    "title": "Maintenance | Dec. 15",
+    "ts": 1797290407,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381547984658545"
    },
    "titles": [
     [
      "maintenance dec 8",
      1796707462
+    ],
+    [
+     "maintenance dec 15",
+     1797339554
     ]
    ]
   },
@@ -1465,11 +1553,17 @@
   },
   "madden-27": {
    "latest": {
-    "kind": "event",
-    "title": "Stay frosty during Zero Chill",
-    "ts": 1796326937,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579142903618478101"
-   }
+    "kind": "news",
+    "title": "Round out your holiday fun with the rookies",
+    "ts": 1797323992,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582381581853655186"
+   },
+   "titles": [
+    [
+     "round out your holiday fun with the rookies",
+     1797339554
+    ]
+   ]
   },
   "marathon": {
    "latest": {
@@ -1709,15 +1803,19 @@
   },
   "palworld": {
    "latest": {
-    "kind": "news",
-    "title": "Play Palworld for Free This Weekend on Steam!",
-    "ts": 1796925677,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580913795499556905"
+    "kind": "major",
+    "title": "Palworld: Side by Side Is Out Now",
+    "ts": 1797303864,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582381568406720694"
    },
    "titles": [
     [
      "play palworld for free this weekend on steam",
      1796989610
+    ],
+    [
+     "palworld side by side is out now",
+     1797339554
     ]
    ]
   },
@@ -1900,9 +1998,9 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "Weekly Recap: December 7 - December 11, 2026",
-    "ts": 1797030015,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1581430183821578434"
+    "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
+    "ts": 1797271205,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582381536727269388"
    },
    "titles": [
     [
@@ -1988,6 +2086,10 @@
     [
      "introducing roblox archives rbx",
      1797154595
+    ],
+    [
+     "pre roll ads a new way to earn on roblox",
+     1797339554
     ]
    ]
   },
@@ -2111,10 +2213,10 @@
   },
   "skate": {
    "latest": {
-    "kind": "news",
-    "title": "Sleigh the streets this winter with EA Play",
-    "ts": 1797054717,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1581430197322911796"
+    "kind": "event",
+    "title": "Winter at SUMR Camp (Dec 15 - Jan 5)",
+    "ts": 1797267651,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582381527327711274"
    },
    "titles": [
     [
@@ -2124,6 +2226,14 @@
     [
      "sleigh the streets this winter with ea play",
      1797112733
+    ],
+    [
+     "winter at sumr camp dec 15 jan 5",
+     1797339554
+    ],
+    [
+     "0 33 2 patch notes",
+     1797339554
     ]
    ]
   },
@@ -2211,15 +2321,19 @@
   },
   "swtor": {
    "latest": {
-    "kind": "news",
-    "title": "STAR WARS: The Old Republic - The Story So Far: Legacy of the Sith",
-    "ts": 1796776938,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244284232171600"
+    "kind": "patch",
+    "title": "Game Update 8.0 \"Masters of the Force\" Patch Notes",
+    "ts": 1797282078,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381542200840273"
    },
    "titles": [
     [
      "star wars the old republic the story so far legacy of the sith",
      1796829995
+    ],
+    [
+     "game update 8 0 masters of the force patch notes",
+     1797339554
     ]
    ]
   },
@@ -2275,10 +2389,10 @@
   },
   "the-first-descendant": {
    "latest": {
-    "kind": "major",
-    "title": "Colosseum-A Out Now! Become the Colossus and Face the Descendants",
-    "ts": 1796976575,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581185343695360032"
+    "kind": "patch",
+    "title": "Patch 1.4.12 Schedule for December 16 (Wed)",
+    "ts": 1797318137,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381579836194829"
    },
    "titles": [
     [
@@ -2300,6 +2414,10 @@
     [
      "colosseum a out now become the colossus and face the descendants",
      1797054354
+    ],
+    [
+     "patch 1 4 12 schedule for december 16 wed",
+     1797339554
     ]
    ]
   },
@@ -2327,10 +2445,10 @@
   },
   "throne-and-liberty": {
    "latest": {
-    "kind": "news",
-    "title": "Forged in Frost: Introducing the Taboo Breaker Collection",
-    "ts": 1796844237,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580463196454527091"
+    "kind": "patch",
+    "title": "Update 4.25.0",
+    "ts": 1797294863,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381554401935400"
    },
    "titles": [
     [
@@ -2356,6 +2474,10 @@
     [
      "forged in frost introducing the taboo breaker collection",
      1796882185
+    ],
+    [
+     "update 4 25 0",
+     1797339554
     ]
    ]
   },
@@ -2480,14 +2602,18 @@
   "wild-rift": {
    "latest": {
     "kind": "patch",
-    "title": "Wild Rift Patch Notes 7.3h",
-    "ts": 1796810400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244309511249971"
+    "title": "Wild Rift Patch 8.0: Treasure Mall Launch",
+    "ts": 1797271200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582381533594128486"
    },
    "titles": [
     [
      "wild rift patch notes 7 3h",
      1796829995
+    ],
+    [
+     "wild rift patch 8 0 treasure mall launch",
+     1797339554
     ]
    ]
   },
@@ -2555,10 +2681,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfixes: December 11, 2026",
-    "ts": 1797041277,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581430179345997911"
+    "kind": "news",
+    "title": "Eclipse and the Road Ahead for The Worldsoul Saga",
+    "ts": 1797271200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381532381708340"
    },
    "titles": [
     [
@@ -2600,6 +2726,24 @@
     [
      "hotfixes december 11 2026",
      1797112733
+    ],
+    [
+     "eclipse and the road ahead for the worldsoul saga",
+     1797339554
+    ]
+   ]
+  },
+  "wuthering-waves": {
+   "latest": {
+    "kind": "maintenance",
+    "title": "Wuthering Waves Version 4.0 Update Maintenance Notice",
+    "ts": 1797300000,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381567160877238"
+   },
+   "titles": [
+    [
+     "wuthering waves version 4 0 update maintenance notice",
+     1797339554
     ]
    ]
   },
@@ -2660,7 +2804,11 @@
     "670636273800577457",
     "t1796907133",
     "670636273800577900",
-    "t1796998803"
+    "t1796998803",
+    "670636273800579329",
+    "t1797304868",
+    "670636273800579383",
+    "t1797334245"
    ],
    "since": 1796554793
   },
@@ -2677,7 +2825,8 @@
     "6ad6a4911b97ab3603294d13",
     "6ad66a1bd430490e63f614e1",
     "6acd70d9e6bf57144768a900",
-    "6b1731e7b1ebb5562b9445e9"
+    "6b1731e7b1ebb5562b9445e9",
+    "6b1ae8489ce50b2224f3e4ee"
    ],
    "since": 1796554793
   },
@@ -2690,7 +2839,11 @@
     "716798261583675514",
     "t1796896996",
     "692027738464193695",
-    "t1796989534"
+    "t1796989534",
+    "716798261583677326",
+    "t1797328842",
+    "716798261583677461",
+    "t1797336177"
    ],
    "since": 1796554793
   },
@@ -2734,7 +2887,11 @@
     "708916870625886401",
     "t1796850515",
     "737064457493021320",
-    "t1796950530"
+    "t1796950530",
+    "737064457493022634",
+    "t1797271102",
+    "737064457493022649",
+    "t1797276245"
    ],
    "since": 1796554793
   },
@@ -2743,7 +2900,9 @@
     "719048701512780658",
     "t1796119347",
     "719049336226319887",
-    "t1796724112"
+    "t1796724112",
+    "677391786182705226",
+    "t1797329008"
    ],
    "since": 1796554793
   },
@@ -2955,7 +3114,9 @@
     "688650672310059296",
     "t1796896922",
     "688650672310059731",
-    "t1796914854"
+    "t1796914854",
+    "688650672310061438",
+    "t1797329029"
    ],
    "since": 1796554793
   },
@@ -3190,7 +3351,9 @@
     "706665070811152429",
     "t1796810739",
     "706665070811152447",
-    "t1796825536"
+    "t1796825536",
+    "729183157176239966",
+    "t1797272026"
    ],
    "since": 1796554793
   },
@@ -3295,7 +3458,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ed0c790ccc9a9d3118bd2f7edb9752152249e2c6",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e49cb16993867b4bea7624e0ffe3a94a7fd3aca8",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/0ad7c02a9d727161c52ac6ebe5de2008fbca0099",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/d92fc76755400f37d9c955a40711231c3bd208b5"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/d92fc76755400f37d9c955a40711231c3bd208b5",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/97533ece4125f0194f18ce2692541f808a461f73"
    ],
    "since": 1796554793
   },
@@ -3315,7 +3479,10 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/dd8c17f081f23b26472396b7628161a936ba9447",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/168aac285753bd371ac56d7605649b5db20391a9",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b883eb06be80ed1fec998a633b1aa0d9db4f0af2",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/0fbf294ef964b39ad28fdcecbe89a79e89ea5a4e"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/0fbf294ef964b39ad28fdcecbe89a79e89ea5a4e",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/0e1a292353cd47cdbeac4f9ef26b06d10ca45fdd",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/a355ca071d6a7faaa52a1d35decd306b7c427494",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b91aee555c59ca6274eee22e3275f1135d936cd1"
    ],
    "since": 1796554793
   },
@@ -3356,7 +3523,9 @@
     "676265773337936686",
     "t1796961646",
     "676265773337935964",
-    "t1797257385"
+    "t1797257385",
+    "676265773337937985",
+    "t1797278728"
    ],
    "since": 1796554793
   },
@@ -3476,7 +3645,10 @@
    "since": 1796554793
   },
   "hades-2/steam/1145350": {
-   "seen": [],
+   "seen": [
+    "676265773337938028",
+    "t1797296825"
+   ],
    "since": 1796554793
   },
   "halo-infinite/json/37fc3b10e0": {
@@ -3537,7 +3709,9 @@
     "675139873430045289",
     "t1796921197",
     "675139873430045420",
-    "t1796997670"
+    "t1796997670",
+    "675139873430046731",
+    "t1797332442"
    ],
    "since": 1796554793
   },
@@ -3574,7 +3748,9 @@
     "685272339021040911",
     "t1796753396",
     "678517573151621194",
-    "t1796830637"
+    "t1796830637",
+    "678517573151623187",
+    "t1797335025"
    ],
    "since": 1796554793
   },
@@ -3601,7 +3777,9 @@
   "infinity-nikki/steam/3164330": {
    "seen": [
     "686398238927880228",
-    "t1796206250"
+    "t1796206250",
+    "649244263790413740",
+    "t1797328818"
    ],
    "since": 1796554793
   },
@@ -3646,7 +3824,8 @@
     "6abc57606aa4a15b4b8ae7d7",
     "6abc3c99feeef62e675666fb",
     "6ab304dc1b97ab3603294779",
-    "6b173e64ccd0cf6c5c70de74"
+    "6b173e64ccd0cf6c5c70de74",
+    "6b2079a7407f90483185f29e"
    ],
    "since": 1796554793
   },
@@ -3680,7 +3859,9 @@
     "715671636505789339",
     "t1796326937",
     "715671636505789079",
-    "t1796314847"
+    "t1796314847",
+    "683021172777945105",
+    "t1797323992"
    ],
    "since": 1796554793
   },
@@ -3799,7 +3980,9 @@
     "715671636505788513",
     "t1796225195",
     "715671636505791962",
-    "t1796736124"
+    "t1796736124",
+    "683021172777945118",
+    "t1797334731"
    ],
    "since": 1796554793
   },
@@ -3893,7 +4076,9 @@
     "677391039676285467",
     "t1796346027",
     "674013973523202364",
-    "t1796925677"
+    "t1796925677",
+    "674013973523203753",
+    "t1797303864"
    ],
    "since": 1796554793
   },
@@ -4143,7 +4328,8 @@
     "devforum.roblox.com-topic-5027755",
     "devforum.roblox.com-topic-5027794",
     "devforum.roblox.com-topic-5027988",
-    "devforum.roblox.com-topic-5027517"
+    "devforum.roblox.com-topic-5027517",
+    "devforum.roblox.com-topic-5032249"
    ],
    "since": 1796554793
   },
@@ -4238,7 +4424,10 @@
     "704412637438414243",
     "t1796760667",
     "701035659504125385",
-    "t1797054717"
+    "t1797054717",
+    "701035659504124936",
+    "t1797267651",
+    "701035659504124941"
    ],
    "since": 1796554793
   },
@@ -4297,9 +4486,6 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
-   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
-   "failing_since": "2026-12-14T16:19Z",
-   "fails": 1,
    "seen": [
     "21429",
     "21351",
@@ -4366,7 +4552,9 @@
     "680768739393667753",
     "t1796333672",
     "708916870625886218",
-    "t1796776938"
+    "t1796776938",
+    "737064457493022665",
+    "t1797282078"
    ],
    "since": 1796554793
   },
@@ -4452,7 +4640,9 @@
     "713420470262694802",
     "t1796968490",
     "714545736599995278",
-    "t1796976575"
+    "t1796976575",
+    "713420470262696120",
+    "t1797318137"
    ],
    "since": 1796554793
   },
@@ -4486,7 +4676,9 @@
     "697657871557460012",
     "t1796807882",
     "697657871557460095",
-    "t1796844237"
+    "t1796844237",
+    "654873763323578327",
+    "t1797294863"
    ],
    "since": 1796554793
   },
@@ -4602,7 +4794,9 @@
     "681895385810077313",
     "t1797243828",
     "681895385810077187",
-    "t1797260478"
+    "t1797260478",
+    "681895385810077567",
+    "t1797333349"
    ],
    "since": 1796554793
   },
@@ -4669,7 +4863,8 @@
     "ac543a6b-d0e3-4fd4-b2b2-bcfa52becdda.en-us",
     "6668d9bb-b064-4b3f-965d-497dd490f285.en-us",
     "b9bcd2c8-d7cf-495c-9b2b-132da9441b48.en-us",
-    "9b488456-fd6d-44ac-bd8e-a7ca18b3fcba.en-us"
+    "9b488456-fd6d-44ac-bd8e-a7ca18b3fcba.en-us",
+    "a50e759e-5f7d-4fe1-92ae-8aa70f878a27.en-us"
    ],
    "since": 1796554793
   },
@@ -4754,7 +4949,8 @@
     "24316737:Take up Astalor’s Challenge in Midnight Season 3 Delves",
     "24320506:World of Warcraft: Forever Raids Now Live!",
     "24315649:Watch the WoW: Forever Podcast – Design Philosophy and More",
-    "24319212:WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly"
+    "24319212:WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly",
+    "24317870:Eclipse and the Road Ahead for The Worldsoul Saga"
    ],
    "since": 1796554793
   },
@@ -4771,7 +4967,8 @@
     "5281",
     "5023",
     "4973",
-    "4819"
+    "4819",
+    "5930"
    ],
    "since": 1796554793
   },
