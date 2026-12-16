@@ -141,15 +141,15 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "5d9f01558e437a30",
+    "hash": "df7c5317e5296b02",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "8438f97e5c1e99a7",
+    "hash": "c25d2d0b2b07ef1a",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "0c45652124e28fa0",
+    "hash": "b91defc174211995",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -157,11 +157,11 @@
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "45483d1f7ee371a2",
+    "hash": "7f284fc3ef205649",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "bd6a531a0ad1bb52",
+    "hash": "a0f44f68cbeb7dac",
     "message": "1579143003765866628"
    }
   }
@@ -262,6 +262,22 @@
     [
      "season 2 known issues updated dec 16 5 30 pst",
      1797442313
+    ],
+    [
+     "event winter s blessing",
+     1797463978
+    ],
+    [
+     "notice december 16 wed event product info",
+     1797463978
+    ],
+    [
+     "notice server matchmaking december 16",
+     1797463978
+    ],
+    [
+     "notice patch notes december 16",
+     1797463978
     ]
    ]
   },
@@ -361,10 +377,10 @@
   },
   "apex": {
    "latest": {
-    "kind": "news",
-    "title": "Apex Legends: Latest Update 12/15/2026",
-    "ts": 1797396166,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812557805232250"
+    "kind": "patch",
+    "title": "Anti-Cheat Enforcement Update - 12/16/2026",
+    "ts": 1797444511,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582903411181879379"
    },
    "titles": [
     [
@@ -390,6 +406,10 @@
     [
      "apex legends latest update 12 15 2026",
      1797442313
+    ],
+    [
+     "anti cheat enforcement update 12 16 2026",
+     1797463978
     ]
    ]
   },
@@ -629,6 +649,24 @@
     ]
    ]
   },
+  "cs2": {
+   "latest": {
+    "kind": "patch",
+    "title": "Counter-Strike 2 Update",
+    "ts": 1797462593,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582903431104954400"
+   },
+   "titles": [
+    [
+     "furia champions of singapore",
+     1797463978
+    ],
+    [
+     "counter strike 2 update",
+     1797463978
+    ]
+   ]
+  },
   "cyberpunk-2077": {
    "latest": {
     "kind": "news",
@@ -798,14 +836,18 @@
   "diablo-4": {
    "latest": {
     "kind": "hotfix",
-    "title": "HOTFIX 1 - December 8, 2026 - 3.3.0",
-    "ts": 1796759062,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580049696519495931"
+    "title": "HOTFIX 1 - December 16, 2026 - 3.3.1",
+    "ts": 1797456037,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582903421256863816"
    },
    "titles": [
     [
      "hotfix 1 december 8 2026 3 3 0",
      1796783595
+    ],
+    [
+     "hotfix 1 december 16 2026 3 3 1",
+     1797463978
     ]
    ]
   },
@@ -927,15 +969,19 @@
   },
   "eso": {
    "latest": {
-    "kind": "news",
-    "title": "ESO Director's 2026 End-of-Year Letter",
-    "ts": 1797415220,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812582207819997"
+    "kind": "event",
+    "title": "Spread Cheer and Earn Bonus Rewards during the New Life Festival",
+    "ts": 1797458541,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582903426784952448"
    },
    "titles": [
     [
      "eso director s 2026 end of year letter",
      1797442313
+    ],
+    [
+     "spread cheer and earn bonus rewards during the new life festival",
+     1797463978
     ]
    ]
   },
@@ -1214,14 +1260,18 @@
   "fortnite": {
    "latest": {
     "kind": "maintenance",
-    "title": "Fortnite: Downtime for v44.00 Update",
-    "ts": 1796502971,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142673129021545"
+    "title": "Fortnite: Downtime for v44.10 Update",
+    "ts": 1797456073,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582903425400832032"
    },
    "titles": [
     [
      "fortnite downtime for v44 00 update",
      1796554820
+    ],
+    [
+     "fortnite downtime for v44 10 update",
+     1797463978
     ]
    ]
   },
@@ -1697,10 +1747,10 @@
   },
   "marathon": {
    "latest": {
-    "kind": "patch",
-    "title": "Marathon Update 1.3.0.1",
-    "ts": 1797357604,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645825769574534"
+    "kind": "news",
+    "title": "Marathon Free Starter Edition Announcement",
+    "ts": 1797444043,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582903405469245441"
    },
    "titles": [
     [
@@ -1734,6 +1784,10 @@
     [
      "marathon update 1 3 0 1",
      1797402559
+    ],
+    [
+     "marathon free starter edition announcement",
+     1797463978
     ]
    ]
   },
@@ -2172,9 +2226,9 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "Experiments: Break Down Results by Player Segments",
-    "ts": 1797357610,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582645814709190710"
+    "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
+    "ts": 1797462460,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582903420350758936"
    },
    "titles": [
     [
@@ -2276,6 +2330,22 @@
     [
      "experiments break down results by player segments",
      1797402559
+    ],
+    [
+     "serialize datatypes tables with serializevalue",
+     1797463978
+    ],
+    [
+     "server authority improvements and what s next",
+     1797463978
+    ],
+    [
+     "flag editor now available in studio",
+     1797463978
+    ],
+    [
+     "studio updates better studio performance and new mcp capabilities",
+     1797463978
     ]
    ]
   },
@@ -2503,15 +2573,19 @@
   },
   "squad": {
    "latest": {
-    "kind": "major",
-    "title": "Squad Update 10.7 Release Notes",
-    "ts": 1797011077,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430178096095334"
+    "kind": "hotfix",
+    "title": "Squad Hotfix 10.7.1 Release Notes",
+    "ts": 1797454784,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582903419180425338"
    },
    "titles": [
     [
      "squad update 10 7 release notes",
      1797112733
+    ],
+    [
+     "squad hotfix 10 7 1 release notes",
+     1797463978
     ]
    ]
   },
@@ -2549,10 +2623,10 @@
   },
   "swtor": {
    "latest": {
-    "kind": "patch",
-    "title": "Game Update 8.0 Features: Difficulty Modes and Two New Ventures",
-    "ts": 1797384397,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812550838624389"
+    "kind": "news",
+    "title": "Ryloth Comes to SWTOR With Brand New Dynamic Encounters",
+    "ts": 1797452870,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582903414499709041"
    },
    "titles": [
     [
@@ -2570,6 +2644,10 @@
     [
      "game update 8 0 features difficulty modes and two new ventures",
      1797442313
+    ],
+    [
+     "ryloth comes to swtor with brand new dynamic encounters",
+     1797463978
     ]
    ]
   },
@@ -2837,10 +2915,10 @@
   },
   "warframe": {
    "latest": {
-    "kind": "news",
-    "title": "Print Your Own Brysko Sculpture from Musingtian",
-    "ts": 1797436920,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812623655669801"
+    "kind": "hotfix",
+    "title": "Tau: Hotfix 45.0.3",
+    "ts": 1797463978,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582903396942221427"
    },
    "titles": [
     [
@@ -2874,6 +2952,10 @@
     [
      "print your own brysko sculpture from musingtian",
      1797442313
+    ],
+    [
+     "tau hotfix 45 0 3",
+     1797463978
     ]
    ]
   },
@@ -2967,10 +3049,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfixes: December 15, 2026",
-    "ts": 1797375750,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812532543062107"
+    "kind": "news",
+    "title": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
+    "ts": 1797444000,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582903404563267756"
    },
    "titles": [
     [
@@ -3024,6 +3106,10 @@
     [
      "hotfixes december 15 2026",
      1797442313
+    ],
+    [
+     "the world of warcraft forever hardcore ruleset goes live february 4",
+     1797463978
     ]
    ]
   },
@@ -3116,7 +3202,15 @@
     "670636273800578727",
     "t1797410068",
     "670636273800579585",
-    "t1797430732"
+    "t1797430732",
+    "670636273800579413",
+    "t1797408625",
+    "670636273800579399",
+    "t1797408710",
+    "670636273800579444",
+    "t1797408770",
+    "670636273800579553",
+    "t1797408827"
    ],
    "since": 1796554793
   },
@@ -3201,7 +3295,9 @@
     "737064457493022649",
     "t1797276245",
     "675140507765047307",
-    "t1797396166"
+    "t1797396166",
+    "675140507765047876",
+    "t1797444511"
    ],
    "since": 1796554793
   },
@@ -3390,7 +3486,11 @@
     "694279538276829775",
     "t1796750502",
     "687524885344290194",
-    "t1797102140"
+    "t1797102140",
+    "687524885344290673",
+    "t1797462574",
+    "697658505892463122",
+    "t1797462593"
    ],
    "since": 1796554793
   },
@@ -3528,7 +3628,8 @@
     "us.forums.blizzard.com-post-2273592",
     "us.forums.blizzard.com-post-2271527",
     "us.forums.blizzard.com-post-2299476",
-    "us.forums.blizzard.com-post-2299479"
+    "us.forums.blizzard.com-post-2299479",
+    "us.forums.blizzard.com-post-2304456"
    ],
    "since": 1796554793
   },
@@ -3656,7 +3757,9 @@
   "eso/steam/306130": {
    "seen": [
     "676266407665598651",
-    "t1797415220"
+    "t1797415220",
+    "676266407665599092",
+    "t1797458541"
    ],
    "since": 1796554793
   },
@@ -3839,7 +3942,8 @@
     "s3qp2f8c3f9t",
     "n3l9b0gzdccm",
     "8wzqzjqbtx8j",
-    "c3mr0g1h9m2z"
+    "c3mr0g1h9m2z",
+    "c3k5xm2ktddk"
    ],
    "since": 1796554793
   },
@@ -4241,7 +4345,9 @@
     "669510373894784024",
     "t1797010394",
     "669510373894784933",
-    "t1797357604"
+    "t1797357604",
+    "669510373894785172",
+    "t1797444043"
    ],
    "since": 1796554793
   },
@@ -4704,7 +4810,11 @@
     "devforum.roblox.com-topic-5034023",
     "devforum.roblox.com-topic-5033731",
     "devforum.roblox.com-topic-5033771",
-    "devforum.roblox.com-topic-5033807"
+    "devforum.roblox.com-topic-5033807",
+    "devforum.roblox.com-topic-5035493",
+    "devforum.roblox.com-topic-5035614",
+    "devforum.roblox.com-topic-5035650",
+    "devforum.roblox.com-topic-5035671"
    ],
    "since": 1796554793
   },
@@ -4847,7 +4957,9 @@
   "squad/steam/393380": {
    "seen": [
     "672887440046817647",
-    "t1797011077"
+    "t1797011077",
+    "708917504969277600",
+    "t1797454784"
    ],
    "since": 1796554793
   },
@@ -4948,7 +5060,9 @@
     "737064457493022951",
     "t1797373091",
     "675140507765047313",
-    "t1797384397"
+    "t1797384397",
+    "675140507765047893",
+    "t1797452870"
    ],
    "since": 1796554793
   },
@@ -5084,7 +5198,9 @@
     "654873763323578541",
     "t1797361377",
     "690903106461892832",
-    "t1797411240"
+    "t1797411240",
+    "654873763323578577",
+    "t1797444043"
    ],
    "since": 1796554793
   },
@@ -5259,7 +5375,8 @@
     "44-1-4:iceblade of narin the icebind hotfix 44 1 4 1",
     "45-0-0:update 45 tau",
     "45-0-1:tau hotfix 45 0 1",
-    "45-0-2:tau hotfix 45 0 2 2 1"
+    "45-0-2:tau hotfix 45 0 2 2 1",
+    "45-0-3:tau hotfix 45 0 3"
    ],
    "since": 1796554793
   },
@@ -5377,7 +5494,8 @@
     "24315649:Watch the WoW: Forever Podcast – Design Philosophy and More",
     "24319212:WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly",
     "24317870:Eclipse and the Road Ahead for The Worldsoul Saga",
-    "24315750:The Festive Feast of Winter Veil Fun Has Begun!"
+    "24315750:The Festive Feast of Winter Veil Fun Has Begun!",
+    "24319210:The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4"
    ],
    "since": 1796554793
   },
