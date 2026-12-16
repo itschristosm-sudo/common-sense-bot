@@ -141,15 +141,15 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "3f4572ac0d034527",
+    "hash": "5d9f01558e437a30",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "5b9c5ee02a4686e0",
+    "hash": "8438f97e5c1e99a7",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "3051fd1a7b05a83e",
+    "hash": "0c45652124e28fa0",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -157,11 +157,11 @@
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "553e24cd1f2ce49d",
+    "hash": "45483d1f7ee371a2",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "8fe25cc63e28c512",
+    "hash": "bd6a531a0ad1bb52",
     "message": "1579143003765866628"
    }
   }
@@ -205,10 +205,10 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "news",
-    "title": "Account Sanctions | December 15",
-    "ts": 1797364614,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645813006438445"
+    "kind": "patch",
+    "title": "Season 2 Known Issues [Updated Dec 16, 5:30 PST]",
+    "ts": 1797430732,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812562968285288"
    },
    "titles": [
     [
@@ -246,6 +246,22 @@
     [
      "account sanctions december 15",
      1797402559
+    ],
+    [
+     "notice december 16 wed new pass products",
+     1797442313
+    ],
+    [
+     "event december community events",
+     1797442313
+    ],
+    [
+     "event holiday advent calendar",
+     1797442313
+    ],
+    [
+     "season 2 known issues updated dec 16 5 30 pst",
+     1797442313
     ]
    ]
   },
@@ -346,9 +362,9 @@
   "apex": {
    "latest": {
     "kind": "news",
-    "title": "Apex Legends: Latest Update 12/14/2026",
-    "ts": 1797276245,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381540485242923"
+    "title": "Apex Legends: Latest Update 12/15/2026",
+    "ts": 1797396166,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812557805232250"
    },
    "titles": [
     [
@@ -370,6 +386,10 @@
     [
      "apex legends latest update 12 14 2026",
      1797339554
+    ],
+    [
+     "apex legends latest update 12 15 2026",
+     1797442313
     ]
    ]
   },
@@ -423,12 +443,26 @@
     ]
    ]
   },
+  "arknights-endfield": {
+   "latest": {
+    "kind": "news",
+    "title": "Arknights: Endfield Steam Points Shop — New Items Available!",
+    "ts": 1797393605,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812556496732394"
+   },
+   "titles": [
+    [
+     "arknights endfield steam points shop new items available",
+     1797442313
+    ]
+   ]
+  },
   "battlefield-6": {
    "latest": {
-    "kind": "event",
-    "title": "Battlefield 6 | REDSEC Season 5 Frozen Aces Live Now",
-    "ts": 1796745698,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579907419549733049"
+    "kind": "news",
+    "title": "Battlefield 6 - Anticheat Metrics - October",
+    "ts": 1797436833,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812611140128870"
    },
    "titles": [
     [
@@ -438,6 +472,10 @@
     [
      "battlefield 6 redsec season 5 frozen aces live now",
      1796749662
+    ],
+    [
+     "battlefield 6 anticheat metrics october",
+     1797442313
     ]
    ]
   },
@@ -827,10 +865,10 @@
   },
   "dune-awakening": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Dune: Awakening - Hotfix 1.6.0.2 Patch Notes",
-    "ts": 1796903070,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580712840308727923"
+    "kind": "patch",
+    "title": "Dune: Awakening - 1.6.05.0 Patch Notes",
+    "ts": 1797427338,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812594006270004"
    },
    "titles": [
     [
@@ -840,6 +878,10 @@
     [
      "dune awakening hotfix 1 6 0 2 patch notes",
      1796941701
+    ],
+    [
+     "dune awakening 1 6 05 0 patch notes",
+     1797442313
     ]
    ]
   },
@@ -883,6 +925,20 @@
     ]
    ]
   },
+  "eso": {
+   "latest": {
+    "kind": "news",
+    "title": "ESO Director's 2026 End-of-Year Letter",
+    "ts": 1797415220,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812582207819997"
+   },
+   "titles": [
+    [
+     "eso director s 2026 end of year letter",
+     1797442313
+    ]
+   ]
+  },
   "ets2": {
    "latest": {
     "kind": "event",
@@ -908,9 +964,9 @@
   "eu5": {
    "latest": {
     "kind": "news",
-    "title": "Happy Holidays from Paradox Tinto!",
-    "ts": 1797272026,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582381539608625193"
+    "title": "Tinto Talks 136 - Building Orders",
+    "ts": 1797438245,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582812626033971253"
    },
    "titles": [
     [
@@ -924,6 +980,10 @@
     [
      "happy holidays from paradox tinto",
      1797339554
+    ],
+    [
+     "tinto talks 136 building orders",
+     1797442313
     ]
    ]
   },
@@ -1201,24 +1261,32 @@
   },
   "genshin": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Version 7.3 Update Maintenance Preview",
-    "ts": 1797217806,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069596117139461"
+    "kind": "patch",
+    "title": "V7.3 Known Issues & Update",
+    "ts": 1797411903,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812527061115042"
    },
    "titles": [
     [
      "version 7 3 update maintenance preview",
      1797265182
+    ],
+    [
+     "version 7 3 the world she loves update details",
+     1797442313
+    ],
+    [
+     "v7 3 known issues update",
+     1797442313
     ]
    ]
   },
   "gray-zone-warfare": {
    "latest": {
-    "kind": "news",
-    "title": "Allied Ops: Gray Zone Warfare and Escape from Tarkov Join Forces",
-    "ts": 1796994093,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581185364008243262"
+    "kind": "patch",
+    "title": "Jingle Shells Patch 0.5.3.0 Now Live - Changelog",
+    "ts": 1797416332,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812592802631744"
    },
    "titles": [
     [
@@ -1232,6 +1300,10 @@
     [
      "allied ops gray zone warfare and escape from tarkov join forces",
      1797054354
+    ],
+    [
+     "jingle shells patch 0 5 3 0 now live changelog",
+     1797442313
     ]
    ]
   },
@@ -1345,15 +1417,19 @@
   },
   "hell-let-loose": {
    "latest": {
-    "kind": "major",
-    "title": "Update 22 | Full Changelog | Live Now",
-    "ts": 1797246055,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069604094705700"
+    "kind": "news",
+    "title": "Update 22 | Armor Changes Info",
+    "ts": 1797434569,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812604349550693"
    },
    "titles": [
     [
      "update 22 full changelog live now",
      1797265182
+    ],
+    [
+     "update 22 armor changes info",
+     1797442313
     ]
    ]
   },
@@ -1412,9 +1488,9 @@
   "hoi4": {
    "latest": {
     "kind": "patch",
-    "title": "HOI IV | Patch 1.20.2 & Open Beta 1.20.3",
-    "ts": 1796911673,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580712865642320014"
+    "title": "HOI IV Patch 1.20.2.1",
+    "ts": 1797429959,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582812596258611473"
    },
    "titles": [
     [
@@ -1424,6 +1500,10 @@
     [
      "hoi iv patch 1 20 2 open beta 1 20 3",
      1796941701
+    ],
+    [
+     "hoi iv patch 1 20 2 1",
+     1797442313
     ]
    ]
   },
@@ -1784,9 +1864,9 @@
   "once-human": {
    "latest": {
     "kind": "patch",
-    "title": "3.2.2 Bug Fixes (December 11)",
-    "ts": 1796984869,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1581185357565796393"
+    "title": "Version 3.2.3 Update Announcement (December 16 PT)",
+    "ts": 1797411648,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582812561408262217"
    },
    "titles": [
     [
@@ -1804,15 +1884,27 @@
     [
      "3 2 2 bug fixes december 11",
      1797054354
+    ],
+    [
+     "stardust secret crate rules and probability announcement december 16 pt",
+     1797442313
+    ],
+    [
+     "battle pass redeem shop lost returned pack december 16 pt update",
+     1797442313
+    ],
+    [
+     "version 3 2 3 update announcement december 16 pt",
+     1797442313
     ]
    ]
   },
   "osrs": {
    "latest": {
     "kind": "patch",
-    "title": "New Player Mobile Updates & More",
-    "ts": 1796774400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580244278276522048"
+    "title": "Christmas 2026 & Native Mobile GE Notifications",
+    "ts": 1797379200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812538721271931"
    },
    "titles": [
     [
@@ -1826,6 +1918,10 @@
     [
      "new player mobile updates more",
      1796829995
+    ],
+    [
+     "christmas 2026 native mobile ge notifications",
+     1797442313
     ]
    ]
   },
@@ -2025,6 +2121,20 @@
     ]
    ]
   },
+  "repo": {
+   "latest": {
+    "kind": "news",
+    "title": "FINAL DEVLOG OF THE YEAR!",
+    "ts": 1797427341,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582812595386323035"
+   },
+   "titles": [
+    [
+     "final devlog of the year",
+     1797442313
+    ]
+   ]
+  },
   "rimworld": {
    "latest": {
     "kind": "major",
@@ -2189,10 +2299,10 @@
   },
   "rs3": {
    "latest": {
-    "kind": "news",
-    "title": "The RuneScape Linux Launcher Beta is here!",
-    "ts": 1797292800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645786876059694"
+    "kind": "event",
+    "title": "Grandmaster Clue Scrolls Launch January 2027",
+    "ts": 1797379200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812545314726091"
    },
    "titles": [
     [
@@ -2214,6 +2324,10 @@
     [
      "the runescape linux launcher beta is here",
      1797402559
+    ],
+    [
+     "grandmaster clue scrolls launch january 2027",
+     1797442313
     ]
    ]
   },
@@ -2436,9 +2550,9 @@
   "swtor": {
    "latest": {
     "kind": "patch",
-    "title": "Game Update 8.0 “Masters of the Force” is now live!",
-    "ts": 1797373091,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645835944960082"
+    "title": "Game Update 8.0 Features: Difficulty Modes and Two New Ventures",
+    "ts": 1797384397,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812550838624389"
    },
    "titles": [
     [
@@ -2452,6 +2566,10 @@
     [
      "game update 8 0 masters of the force is now live",
      1797402559
+    ],
+    [
+     "game update 8 0 features difficulty modes and two new ventures",
+     1797442313
     ]
    ]
   },
@@ -2459,13 +2577,13 @@
    "latest": {
     "kind": "patch",
     "title": "Team Fortress 2 Update Released",
-    "ts": 1797031761,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430195913752808"
+    "ts": 1797385215,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812551593595043"
    },
    "titles": [
     [
      "team fortress 2 update released",
-     1797112733
+     1797442313
     ]
    ]
   },
@@ -2507,15 +2625,19 @@
   },
   "the-finals": {
    "latest": {
-    "kind": "patch",
-    "title": "Jingle Blast is live with update 12.7.0!",
-    "ts": 1796896841,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712827075694623"
+    "kind": "hotfix",
+    "title": "Hotfix 12.7.1",
+    "ts": 1797411561,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812575756980415"
    },
    "titles": [
     [
      "jingle blast is live with update 12 7 0",
      1796941701
+    ],
+    [
+     "hotfix 12 7 1",
+     1797442313
     ]
    ]
   },
@@ -2577,10 +2699,10 @@
   },
   "throne-and-liberty": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Tuesday, December 15 PT Scheduled Maintenance",
-    "ts": 1797361377,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645830563799213"
+    "kind": "news",
+    "title": "Celebrate the Season: Solstice Celebration Packs Arrive to the Shop",
+    "ts": 1797411240,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812569813393419"
    },
    "titles": [
     [
@@ -2614,15 +2736,19 @@
     [
      "tuesday december 15 pt scheduled maintenance",
      1797402559
+    ],
+    [
+     "celebrate the season solstice celebration packs arrive to the shop",
+     1797442313
     ]
    ]
   },
   "tw-warhammer-3": {
    "latest": {
     "kind": "news",
-    "title": "Total War: Show & Tell - End of Year 2026",
-    "ts": 1796914929,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580712871548166236"
+    "title": "Total War Show & Tell – End of Year 2026 - Recap",
+    "ts": 1797433232,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582812602395000923"
    },
    "titles": [
     [
@@ -2632,6 +2758,10 @@
     [
      "total war show tell end of year 2026",
      1796941701
+    ],
+    [
+     "total war show tell end of year 2026 recap",
+     1797442313
     ]
    ]
   },
@@ -2677,10 +2807,10 @@
   },
   "war-thunder": {
    "latest": {
-    "kind": "patch",
-    "title": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
-    "ts": 1797260478,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069629642211341"
+    "kind": "major",
+    "title": "Meet the “Spectre 35” Major Update!",
+    "ts": 1797412960,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812581217964255"
    },
    "titles": [
     [
@@ -2698,15 +2828,19 @@
     [
      "aircraft helicopter camera interface improvements in the spectre 35 update",
      1797265182
+    ],
+    [
+     "meet the spectre 35 major update",
+     1797442313
     ]
    ]
   },
   "warframe": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Tau: Hotfix 45.0.2 + 2.1",
-    "ts": 1797402559,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645784879566859"
+    "kind": "news",
+    "title": "Print Your Own Brysko Sculpture from Musingtian",
+    "ts": 1797436920,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812623655669801"
    },
    "titles": [
     [
@@ -2736,6 +2870,10 @@
     [
      "tau hotfix 45 0 2 2 1",
      1797402559
+    ],
+    [
+     "print your own brysko sculpture from musingtian",
+     1797442313
     ]
    ]
   },
@@ -2773,10 +2911,10 @@
   },
   "world-of-tanks": {
    "latest": {
-    "kind": "event",
-    "title": "Battle Pass: Christmas Conspiracy",
-    "ts": 1797259599,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069623979900949"
+    "kind": "news",
+    "title": "A Christmas Surprise from Steve Buscemi: The Tornrigg!",
+    "ts": 1797415221,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812586951311634"
    },
    "titles": [
     [
@@ -2790,6 +2928,10 @@
     [
      "battle pass christmas conspiracy",
      1797265182
+    ],
+    [
+     "a christmas surprise from steve buscemi the tornrigg",
+     1797442313
     ]
    ]
   },
@@ -2825,10 +2967,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "news",
-    "title": "The Festive Feast of Winter Veil Fun Has Begun!",
-    "ts": 1797357600,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645825069391923"
+    "kind": "hotfix",
+    "title": "Hotfixes: December 15, 2026",
+    "ts": 1797375750,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812532543062107"
    },
    "titles": [
     [
@@ -2878,6 +3020,10 @@
     [
      "the festive feast of winter veil fun has begun",
      1797402559
+    ],
+    [
+     "hotfixes december 15 2026",
+     1797442313
     ]
    ]
   },
@@ -2960,7 +3106,17 @@
     "670636273800579307",
     "t1797354002",
     "670636273800579320",
-    "t1797364614"
+    "t1797364614",
+    "675139239859455583",
+    "t1797429204",
+    "670636273800579403",
+    "t1797409989",
+    "675139239859457430",
+    "t1797410020",
+    "670636273800578727",
+    "t1797410068",
+    "670636273800579585",
+    "t1797430732"
    ],
    "since": 1796554793
   },
@@ -3043,7 +3199,9 @@
     "737064457493022634",
     "t1797271102",
     "737064457493022649",
-    "t1797276245"
+    "t1797276245",
+    "675140507765047307",
+    "t1797396166"
    ],
    "since": 1796554793
   },
@@ -3097,7 +3255,9 @@
     "n1845383656396280",
     "t1791289888",
     "n1842212951295714",
-    "t1787716874"
+    "t1787716874",
+    "671762173709518671",
+    "t1797393605"
    ],
    "since": 1796554793
   },
@@ -3110,7 +3270,9 @@
     "680768739393669412",
     "t1796745698",
     "737064457493022901",
-    "t1797351883"
+    "t1797351883",
+    "737064457493022806",
+    "t1797436833"
    ],
    "since": 1796554793
   },
@@ -3451,7 +3613,9 @@
     "714545736599996697",
     "t1796808794",
     "713420470262694136",
-    "t1796903070"
+    "t1796903070",
+    "681895907197714594",
+    "t1797427338"
    ],
    "since": 1796554793
   },
@@ -3490,7 +3654,10 @@
    "since": 1796554793
   },
   "eso/steam/306130": {
-   "seen": [],
+   "seen": [
+    "676266407665598651",
+    "t1797415220"
+   ],
    "since": 1796554793
   },
   "ets2/steam/227300": {
@@ -3513,7 +3680,9 @@
     "706665070811152447",
     "t1796825536",
     "729183157176239966",
-    "t1797272026"
+    "t1797272026",
+    "671762808035082497",
+    "t1797438245"
    ],
    "since": 1796554793
   },
@@ -3708,7 +3877,9 @@
     "46791577",
     "46771203",
     "46236390",
-    "47787792"
+    "47787792",
+    "47807626",
+    "47820217"
    ],
    "since": 1796554793
   },
@@ -3725,7 +3896,9 @@
     "674013973523202885",
     "t1796994093",
     "674013973523204155",
-    "t1797350595"
+    "t1797350595",
+    "706665705156640959",
+    "t1797416332"
    ],
    "since": 1796554793
   },
@@ -3847,7 +4020,9 @@
   "hell-let-loose/steam/686810": {
    "seen": [
     "686398872497423584",
-    "t1797246055"
+    "t1797246055",
+    "670636908128240140",
+    "t1797434569"
    ],
    "since": 1796554793
   },
@@ -3888,7 +4063,9 @@
     "719049969795858607",
     "t1796808020",
     "719049969795859608",
-    "t1796911673"
+    "t1796911673",
+    "719049969795862563",
+    "t1797429959"
    ],
    "since": 1796554793
   },
@@ -4195,7 +4372,13 @@
     "712294570355851533",
     "t1796897472",
     "712294570355852113",
-    "t1796984869"
+    "t1796984869",
+    "680770007290872004",
+    "t1797406534",
+    "680770007290872006",
+    "t1797406837",
+    "680770007290872020",
+    "t1797411648"
    ],
    "since": 1796554793
   },
@@ -4215,7 +4398,9 @@
     "https://secure.runescape.com/m=news/jagex-accounts-now-required-heres-what-to-do?oldschool=1",
     "https://secure.runescape.com/m=news/home-for-the-holidays?oldschool=1",
     "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1",
-    "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1"
+    "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1",
+    "https://secure.runescape.com/m=news/community-spotlight-gothosrs?oldschool=1",
+    "https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -4393,7 +4578,9 @@
     "677391786182706067",
     "t1797091223",
     "677391786182706855",
-    "t1797149294"
+    "t1797149294",
+    "694280806181372068",
+    "t1797404410"
    ],
    "since": 1796554793
   },
@@ -4448,7 +4635,10 @@
    "since": 1796554793
   },
   "repo/steam/3241660": {
-   "seen": [],
+   "seen": [
+    "708917504969277657",
+    "t1797427341"
+   ],
    "since": 1796554793
   },
   "rimworld/steam/294100": {
@@ -4552,7 +4742,8 @@
     "https://secure.runescape.com/m=news/rs-plugins---behind-the-scenes-december",
     "https://secure.runescape.com/m=news/what-happens-at-the-end-of-the-free-membership-trial",
     "https://secure.runescape.com/m=news/enchanted-bolts-rebalance--cosmetic-gifting-",
-    "https://secure.runescape.com/m=news/the-runescape-linux-launcher-beta-is-here"
+    "https://secure.runescape.com/m=news/the-runescape-linux-launcher-beta-is-here",
+    "https://secure.runescape.com/m=news/grandmaster-clue-scrolls-launch-january-2027"
    ],
    "since": 1796554793
   },
@@ -4755,7 +4946,9 @@
     "737064457493022665",
     "t1797282078",
     "737064457493022951",
-    "t1797373091"
+    "t1797373091",
+    "675140507765047313",
+    "t1797384397"
    ],
    "since": 1796554793
   },
@@ -4785,7 +4978,9 @@
     "671762173709517573",
     "t1796943024",
     "671762173709518451",
-    "t1797031761"
+    "t1797031761",
+    "672888707941925016",
+    "t1797385215"
    ],
    "since": 1796554793
   },
@@ -4824,7 +5019,9 @@
     "703286737531568695",
     "t1796291959",
     "704413270998515760",
-    "t1796896841"
+    "t1796896841",
+    "684147707010351330",
+    "t1797411561"
    ],
    "since": 1796554793
   },
@@ -4885,7 +5082,9 @@
     "654873763323578327",
     "t1797294863",
     "654873763323578541",
-    "t1797361377"
+    "t1797361377",
+    "690903106461892832",
+    "t1797411240"
    ],
    "since": 1796554793
   },
@@ -4894,7 +5093,9 @@
     "671761540138928395",
     "t1796727815",
     "706665159038337554",
-    "t1796914929"
+    "t1796914929",
+    "706665159038339268",
+    "t1797433232"
    ],
    "since": 1796554793
   },
@@ -5009,7 +5210,11 @@
     "681895385810077641",
     "t1797352288",
     "681895385810077565",
-    "t1797344480"
+    "t1797344480",
+    "714547004504539305",
+    "t1797429786",
+    "681895385810077196",
+    "t1797412960"
    ],
    "since": 1796554793
   },
@@ -5031,7 +5236,8 @@
     "https://www.warframe.com/en/news/tennogen-tau-available-now",
     "https://www.warframe.com/en/news/hoku-props-goes-all-in-on-this-brysko-cosplay",
     "https://www.warframe.com/en/shop/prime/legends",
-    "https://www.warframe.com/en/news/warframe-tau-official-soundtrack"
+    "https://www.warframe.com/en/news/warframe-tau-official-soundtrack",
+    "https://www.warframe.com/en/news/print-your-own-brysko-sculpture-from-musingtian"
    ],
    "since": 1796554793
   },
@@ -5099,7 +5305,9 @@
     "687522235410286371",
     "t1796734851",
     "694278903563289747",
-    "t1797259599"
+    "t1797259599",
+    "687522235410284600",
+    "t1797415221"
    ],
    "since": 1796554793
   },
@@ -5143,7 +5351,8 @@
     "24315749:Hotfixes: December 7, 2026",
     "24315749:Hotfixes: December 8, 2026",
     "24315749:Hotfixes: December 9, 2026",
-    "24315749:Hotfixes: December 11, 2026"
+    "24315749:Hotfixes: December 11, 2026",
+    "24315749:Hotfixes: December 15, 2026"
    ],
    "since": 1796554793
   },
