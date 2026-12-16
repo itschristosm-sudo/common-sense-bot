@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "bb194db9f0d051f7",
+    "hash": "3f4572ac0d034527",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "ecc6efebc4e641a9",
+    "hash": "5b9c5ee02a4686e0",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "20b8e059be8185b6",
+    "hash": "3051fd1a7b05a83e",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "5c9bdf4cb49abe51",
+    "hash": "572d3f446c4049d0",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "36a61db72765e392",
+    "hash": "553e24cd1f2ce49d",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "8c16383c19341c23",
+    "hash": "8fe25cc63e28c512",
     "message": "1579143003765866628"
    }
   }
@@ -205,10 +205,10 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "maintenance",
-    "title": "[Notice] Maintenance | Dec 15 (PST) / Dec 16 (CET)",
-    "ts": 1797334245,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381572957671518"
+    "kind": "news",
+    "title": "Account Sanctions | December 15",
+    "ts": 1797364614,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645813006438445"
    },
    "titles": [
     [
@@ -238,6 +238,14 @@
     [
      "notice maintenance dec 15 pst dec 16 cet",
      1797339554
+    ],
+    [
+     "notice party recruitment protection system added",
+     1797402559
+    ],
+    [
+     "account sanctions december 15",
+     1797402559
     ]
    ]
   },
@@ -545,15 +553,19 @@
   },
   "ck3": {
    "latest": {
-    "kind": "news",
-    "title": "Crusader Kings III and AI Use",
-    "ts": 1796908820,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580712855332847640"
+    "kind": "patch",
+    "title": "Update 1.21.2",
+    "ts": 1797340466,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582645791158313042"
    },
    "titles": [
     [
      "crusader kings iii and ai use",
      1796941701
+    ],
+    [
+     "update 1 21 2",
+     1797402559
     ]
    ]
   },
@@ -856,23 +868,27 @@
   "enshrouded": {
    "latest": {
     "kind": "hotfix",
-    "title": "Changelog for Hotfix #8: v1.0.2.4",
-    "ts": 1796811224,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580244316574584873"
+    "title": "Changelog for Hotfix #9: v1.0.2.5",
+    "ts": 1797344642,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582645798691147923"
    },
    "titles": [
     [
      "changelog for hotfix 8 v1 0 2 4",
      1796829995
+    ],
+    [
+     "changelog for hotfix 9 v1 0 2 5",
+     1797402559
     ]
    ]
   },
   "ets2": {
    "latest": {
     "kind": "event",
-    "title": "Tokens of Winterland Event 2026",
-    "ts": 1797264049,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582069630636400822"
+    "title": "Legacy Paint Jobs Pack DLC Release",
+    "ts": 1797358207,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582645828911104151"
    },
    "titles": [
     [
@@ -882,6 +898,10 @@
     [
      "tokens of winterland event 2026",
      1797265182
+    ],
+    [
+     "legacy paint jobs pack dlc release",
+     1797402559
     ]
    ]
   },
@@ -1111,10 +1131,10 @@
   },
   "football-manager": {
    "latest": {
-    "kind": "major",
-    "title": "FM27 27.2.0 Update Out Now",
-    "ts": 1796818738,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580244322647941161"
+    "kind": "patch",
+    "title": "FM27 Update 27.2.1 Changelist",
+    "ts": 1797344085,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582645797399302207"
    },
    "titles": [
     [
@@ -1124,6 +1144,10 @@
     [
      "fm27 27 2 0 update out now",
      1796829995
+    ],
+    [
+     "fm27 update 27 2 1 changelist",
+     1797402559
     ]
    ]
   },
@@ -1335,10 +1359,10 @@
   },
   "helldivers-2": {
    "latest": {
-    "kind": "patch",
-    "title": "Wings of Annihilation: 8.0.1",
-    "ts": 1796907643,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712847384641631"
+    "kind": "news",
+    "title": "Citizens, Emeria needs your help to fly the Flame of Freedom!",
+    "ts": 1797339617,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645789929242780"
    },
    "titles": [
     [
@@ -1352,6 +1376,10 @@
     [
      "wings of annihilation 8 0 1",
      1796941701
+    ],
+    [
+     "citizens emeria needs your help to fly the flame of freedom",
+     1797402559
     ]
    ]
   },
@@ -1471,10 +1499,10 @@
   },
   "killing-floor-3": {
    "latest": {
-    "kind": "hotfix",
-    "title": "KF 3 Cold Rage - Hotfix 3",
-    "ts": 1796920517,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913775329153195"
+    "kind": "maintenance",
+    "title": "[PSA] Killing Floor 3 Scheduled Maintenance December 16th",
+    "ts": 1797365964,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645831243272354"
    },
    "titles": [
     [
@@ -1488,6 +1516,10 @@
     [
      "kf 3 cold rage hotfix 3",
      1796989610
+    ],
+    [
+     "psa killing floor 3 scheduled maintenance december 16th",
+     1797402559
     ]
    ]
   },
@@ -1539,15 +1571,19 @@
   },
   "lost-ark": {
    "latest": {
-    "kind": "news",
-    "title": "Lost Ark Part 2: Changes to Gear, Growth, and Other Systems",
-    "ts": 1796397420,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1579142746764222615"
+    "kind": "patch",
+    "title": "Crit the Halls - December Update",
+    "ts": 1797354470,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645819322929337"
    },
    "titles": [
     [
      "lost ark part 2 changes to gear growth and other systems",
      1796554820
+    ],
+    [
+     "crit the halls december update",
+     1797402559
     ]
    ]
   },
@@ -1565,12 +1601,26 @@
     ]
    ]
   },
+  "manor-lords": {
+   "latest": {
+    "kind": "patch",
+    "title": "Update Preview",
+    "ts": 1797347372,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582645801929277461"
+   },
+   "titles": [
+    [
+     "update preview",
+     1797402559
+    ]
+   ]
+  },
   "marathon": {
    "latest": {
-    "kind": "news",
-    "title": "From Symbiosis to Evolved",
-    "ts": 1797010394,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430172136120322"
+    "kind": "patch",
+    "title": "Marathon Update 1.3.0.1",
+    "ts": 1797357604,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645825769574534"
    },
    "titles": [
     [
@@ -1600,6 +1650,10 @@
     [
      "from symbiosis to evolved",
      1797112733
+    ],
+    [
+     "marathon update 1 3 0 1",
+     1797402559
     ]
    ]
   },
@@ -1667,10 +1721,10 @@
   },
   "minecraft": {
    "latest": {
-    "kind": "news",
-    "title": "Minecraft Realms",
-    "ts": 1796947200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1581185311986155541"
+    "kind": "hotfix",
+    "title": "Minecraft: Bedrock Edition 26.71 Hotfix Changelog",
+    "ts": 1797248617,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582645785860907089"
    },
    "titles": [
     [
@@ -1684,6 +1738,10 @@
     [
      "minecraft realms",
      1797054354
+    ],
+    [
+     "minecraft bedrock edition 26 71 hotfix changelog",
+     1797402559
     ]
    ]
   },
@@ -1918,10 +1976,16 @@
   "r6-siege": {
    "latest": {
     "kind": "patch",
-    "title": "Operation Vital Signal Is Live",
-    "ts": 1796140833,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164523045191721"
-   }
+    "title": "Freeze For All Is Back",
+    "ts": 1797346856,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645799882592348"
+   },
+   "titles": [
+    [
+     "freeze for all is back",
+     1797402559
+    ]
+   ]
   },
   "ready-or-not": {
    "latest": {
@@ -1998,9 +2062,9 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
-    "ts": 1797271205,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582381536727269388"
+    "title": "Experiments: Break Down Results by Player Segments",
+    "ts": 1797357610,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582645814709190710"
    },
    "titles": [
     [
@@ -2090,15 +2154,45 @@
     [
      "pre roll ads a new way to earn on roblox",
      1797339554
+    ],
+    [
+     "game notifications scheduled sends and new analytics",
+     1797402559
+    ],
+    [
+     "studio beta export large scenes to obj with the revamped exporter",
+     1797402559
+    ],
+    [
+     "experiments break down results by player segments",
+     1797402559
+    ]
+   ]
+  },
+  "rocket-league": {
+   "latest": {
+    "kind": "patch",
+    "title": "Rocket League S25 Patch Notes v2.80",
+    "ts": 1797353796,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582645806790348893"
+   },
+   "titles": [
+    [
+     "rocket league season 25 celebrates the legends",
+     1797402559
+    ],
+    [
+     "rocket league s25 patch notes v2 80",
+     1797402559
     ]
    ]
   },
   "rs3": {
    "latest": {
-    "kind": "patch",
-    "title": "Enchanted Bolts Rebalance & Cosmetic Gifting",
-    "ts": 1797206400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069590521942189"
+    "kind": "news",
+    "title": "The RuneScape Linux Launcher Beta is here!",
+    "ts": 1797292800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645786876059694"
    },
    "titles": [
     [
@@ -2116,6 +2210,10 @@
     [
      "enchanted bolts rebalance cosmetic gifting",
      1797265182
+    ],
+    [
+     "the runescape linux launcher beta is here",
+     1797402559
     ]
    ]
   },
@@ -2129,11 +2227,17 @@
   },
   "satisfactory": {
    "latest": {
-    "kind": "patch",
-    "title": "FICS*MAS 2026 available now!",
-    "ts": 1796149298,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579164702108422207"
-   }
+    "kind": "hotfix",
+    "title": "FICSMAS Hotfix v1.2.5.3",
+    "ts": 1797355494,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582645821768470695"
+   },
+   "titles": [
+    [
+     "ficsmas hotfix v1 2 5 3",
+     1797402559
+    ]
+   ]
   },
   "schedule-1": {
    "latest": {
@@ -2213,10 +2317,10 @@
   },
   "skate": {
    "latest": {
-    "kind": "event",
-    "title": "Winter at SUMR Camp (Dec 15 - Jan 5)",
-    "ts": 1797267651,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582381527327711274"
+    "kind": "news",
+    "title": "The Weekly Grind - Dec 15, 2026",
+    "ts": 1797374753,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582645836909781044"
    },
    "titles": [
     [
@@ -2234,6 +2338,10 @@
     [
      "0 33 2 patch notes",
      1797339554
+    ],
+    [
+     "the weekly grind dec 15 2026",
+     1797402559
     ]
    ]
   },
@@ -2254,10 +2362,16 @@
   "smite-2": {
    "latest": {
     "kind": "patch",
-    "title": "The Vigilant Update",
-    "ts": 1796143081,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579164642192789525"
-   }
+    "title": "Protector of the Dead Update",
+    "ts": 1797341221,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582645796552319107"
+   },
+   "titles": [
+    [
+     "protector of the dead update",
+     1797402559
+    ]
+   ]
   },
   "space-marine-2": {
    "latest": {
@@ -2322,9 +2436,9 @@
   "swtor": {
    "latest": {
     "kind": "patch",
-    "title": "Game Update 8.0 \"Masters of the Force\" Patch Notes",
-    "ts": 1797282078,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381542200840273"
+    "title": "Game Update 8.0 “Masters of the Force” is now live!",
+    "ts": 1797373091,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645835944960082"
    },
    "titles": [
     [
@@ -2334,6 +2448,10 @@
     [
      "game update 8 0 masters of the force patch notes",
      1797339554
+    ],
+    [
+     "game update 8 0 masters of the force is now live",
+     1797402559
     ]
    ]
   },
@@ -2354,22 +2472,36 @@
   "tft": {
    "latest": {
     "kind": "news",
-    "title": "TFT Set 19 - Prismatic Tour | Teamfight Tactics",
-    "ts": 1796230800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1579142800115638585"
-   }
+    "title": "TFT Patch 19.2 Rundown",
+    "ts": 1797361200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582645829787852944"
+   },
+   "titles": [
+    [
+     "tft patch 19 2 rundown",
+     1797402559
+    ],
+    [
+     "teamfight tactics patch 19 2",
+     1797402559
+    ]
+   ]
   },
   "the-crew-motorfest": {
    "latest": {
     "kind": "patch",
-    "title": "This Week in The Crew - December 8th",
-    "ts": 1796749203,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1580049666593259551"
+    "title": "This Week in The Crew - December 15th",
+    "ts": 1797354001,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582645812230492161"
    },
    "titles": [
     [
      "this week in the crew december 8th",
      1796783595
+    ],
+    [
+     "this week in the crew december 15th",
+     1797402559
     ]
    ]
   },
@@ -2445,10 +2577,10 @@
   },
   "throne-and-liberty": {
    "latest": {
-    "kind": "patch",
-    "title": "Update 4.25.0",
-    "ts": 1797294863,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381554401935400"
+    "kind": "maintenance",
+    "title": "Tuesday, December 15 PT Scheduled Maintenance",
+    "ts": 1797361377,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645830563799213"
    },
    "titles": [
     [
@@ -2478,6 +2610,10 @@
     [
      "update 4 25 0",
      1797339554
+    ],
+    [
+     "tuesday december 15 pt scheduled maintenance",
+     1797402559
     ]
    ]
   },
@@ -2568,9 +2704,9 @@
   "warframe": {
    "latest": {
     "kind": "hotfix",
-    "title": "Tau: Hotfix 45.0.1",
-    "ts": 1796941701,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580712809941958771"
+    "title": "Tau: Hotfix 45.0.2 + 2.1",
+    "ts": 1797402559,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645784879566859"
    },
    "titles": [
     [
@@ -2596,6 +2732,10 @@
     [
      "prime legends",
      1796989610
+    ],
+    [
+     "tau hotfix 45 0 2 2 1",
+     1797402559
     ]
    ]
   },
@@ -2656,9 +2796,9 @@
   "world-of-warships": {
    "latest": {
     "kind": "news",
-    "title": "Weekend Highlights | 15.11 #2",
-    "ts": 1797080907,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1581430201567543419"
+    "title": "Don't forget to join Secret Santa!",
+    "ts": 1797352331,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645805368475739"
    },
    "titles": [
     [
@@ -2676,15 +2816,19 @@
     [
      "weekend highlights 15 11 2",
      1797112733
+    ],
+    [
+     "don t forget to join secret santa",
+     1797402559
     ]
    ]
   },
   "wow": {
    "latest": {
     "kind": "news",
-    "title": "Eclipse and the Road Ahead for The Worldsoul Saga",
-    "ts": 1797271200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381532381708340"
+    "title": "The Festive Feast of Winter Veil Fun Has Begun!",
+    "ts": 1797357600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645825069391923"
    },
    "titles": [
     [
@@ -2730,6 +2874,10 @@
     [
      "eclipse and the road ahead for the worldsoul saga",
      1797339554
+    ],
+    [
+     "the festive feast of winter veil fun has begun",
+     1797402559
     ]
    ]
   },
@@ -2808,7 +2956,11 @@
     "670636273800579329",
     "t1797304868",
     "670636273800579383",
-    "t1797334245"
+    "t1797334245",
+    "670636273800579307",
+    "t1797354002",
+    "670636273800579320",
+    "t1797364614"
    ],
    "since": 1796554793
   },
@@ -2956,7 +3108,9 @@
     "680768739393669377",
     "t1796659379",
     "680768739393669412",
-    "t1796745698"
+    "t1796745698",
+    "737064457493022901",
+    "t1797351883"
    ],
    "since": 1796554793
   },
@@ -3050,7 +3204,9 @@
     "699909037811040609",
     "t1796299794",
     "562549970963530217",
-    "t1796908820"
+    "t1796908820",
+    "562549970963531729",
+    "t1797340466"
    ],
    "since": 1796554793
   },
@@ -3327,7 +3483,9 @@
     "694279538276827673",
     "t1796292681",
     "687524796634759180",
-    "t1796811224"
+    "t1796811224",
+    "687524885344290761",
+    "t1797344642"
    ],
    "since": 1796554793
   },
@@ -3340,7 +3498,9 @@
     "711168036880516141",
     "t1796400017",
     "681895385810077237",
-    "t1797264049"
+    "t1797264049",
+    "681895385810077590",
+    "t1797358207"
    ],
    "since": 1796554793
   },
@@ -3491,7 +3651,9 @@
     "681894639300511878",
     "t1796644971",
     "681894639300513017",
-    "t1796818738"
+    "t1796818738",
+    "739316257306707914",
+    "t1797344085"
    ],
    "since": 1796554793
   },
@@ -3561,7 +3723,9 @@
     "677391039676288251",
     "t1796731254",
     "674013973523202885",
-    "t1796994093"
+    "t1796994093",
+    "674013973523204155",
+    "t1797350595"
    ],
    "since": 1796554793
   },
@@ -3696,7 +3860,9 @@
     "708916237065783406",
     "t1796735151",
     "668384473988989583",
-    "t1796907643"
+    "t1796907643",
+    "668384473988991193",
+    "t1797339617"
    ],
    "since": 1796554793
   },
@@ -3784,7 +3950,10 @@
    "since": 1796554793
   },
   "kcd2/steam/1771300": {
-   "seen": [],
+   "seen": [
+    "649244263790413494",
+    "t1797347383"
+   ],
    "since": 1796554793
   },
   "killing-floor-3/steam/1430190": {
@@ -3796,7 +3965,9 @@
     "719049969795858772",
     "t1796829998",
     "719049969795859689",
-    "t1796920517"
+    "t1796920517",
+    "719049969795862781",
+    "t1797365964"
    ],
    "since": 1796554793
   },
@@ -3850,7 +4021,9 @@
   "lost-ark/steam/1599340": {
    "seen": [
     "676265139769444133",
-    "t1796397420"
+    "t1796397420",
+    "672888073616362285",
+    "t1797354470"
    ],
    "since": 1796554793
   },
@@ -3866,7 +4039,10 @@
    "since": 1796554793
   },
   "manor-lords/steam/1363080": {
-   "seen": [],
+   "seen": [
+    "654873763323578422",
+    "t1797347372"
+   ],
    "since": 1796554793
   },
   "marathon/steam/3065800": {
@@ -3886,7 +4062,9 @@
     "710042136972624565",
     "t1796752808",
     "669510373894784024",
-    "t1797010394"
+    "t1797010394",
+    "669510373894784933",
+    "t1797357604"
    ],
    "since": 1796554793
   },
@@ -3939,7 +4117,8 @@
     "48915928859789",
     "48913133328013",
     "50315932701837",
-    "51002078163085"
+    "51002078163085",
+    "51139845580557"
    ],
    "since": 1796554793
   },
@@ -4223,7 +4402,9 @@
     "678516939583128103",
     "t1796287978",
     "678515671123887649",
-    "t1796140833"
+    "t1796140833",
+    "684147185623762521",
+    "t1797346856"
    ],
    "since": 1796554793
   },
@@ -4329,7 +4510,11 @@
     "devforum.roblox.com-topic-5027794",
     "devforum.roblox.com-topic-5027988",
     "devforum.roblox.com-topic-5027517",
-    "devforum.roblox.com-topic-5032249"
+    "devforum.roblox.com-topic-5032249",
+    "devforum.roblox.com-topic-5034023",
+    "devforum.roblox.com-topic-5033731",
+    "devforum.roblox.com-topic-5033771",
+    "devforum.roblox.com-topic-5033807"
    ],
    "since": 1796554793
   },
@@ -4341,7 +4526,12 @@
    "since": 1796554793
   },
   "rocket-league/steam/252950": {
-   "seen": [],
+   "seen": [
+    "676265773337938260",
+    "t1797353603",
+    "676265773337938262",
+    "t1797353796"
+   ],
    "since": 1796554793
   },
   "rs3/feed/eb8f9f3ac1": {
@@ -4361,7 +4551,8 @@
     "https://secure.runescape.com/m=news/the-week-ahead-christmas-village-is-back",
     "https://secure.runescape.com/m=news/rs-plugins---behind-the-scenes-december",
     "https://secure.runescape.com/m=news/what-happens-at-the-end-of-the-free-membership-trial",
-    "https://secure.runescape.com/m=news/enchanted-bolts-rebalance--cosmetic-gifting-"
+    "https://secure.runescape.com/m=news/enchanted-bolts-rebalance--cosmetic-gifting-",
+    "https://secure.runescape.com/m=news/the-runescape-linux-launcher-beta-is-here"
    ],
    "since": 1796554793
   },
@@ -4375,7 +4566,9 @@
   "satisfactory/steam/526870": {
    "seen": [
     "679642204775386018",
-    "t1796149298"
+    "t1796149298",
+    "688650672310061611",
+    "t1797355494"
    ],
    "since": 1796554793
   },
@@ -4427,7 +4620,11 @@
     "t1797054717",
     "701035659504124936",
     "t1797267651",
-    "701035659504124941"
+    "701035659504124941",
+    "701035659504126146",
+    "t1797373963",
+    "701035659504126150",
+    "t1797374753"
    ],
    "since": 1796554793
   },
@@ -4443,7 +4640,9 @@
   "smite-2/steam/2437170": {
    "seen": [
     "693153003656447833",
-    "t1796143081"
+    "t1796143081",
+    "714546370169538539",
+    "t1797341221"
    ],
    "since": 1796554793
   },
@@ -4554,7 +4753,9 @@
     "708916870625886218",
     "t1796776938",
     "737064457493022665",
-    "t1797282078"
+    "t1797282078",
+    "737064457493022951",
+    "t1797373091"
    ],
    "since": 1796554793
   },
@@ -4601,7 +4802,9 @@
     "58a2d340-b3c7-41bf-be04-19bc5cef7ad3.en-us",
     "2447dfe3-9097-410d-ab35-1c0658f62f3f.en-us",
     "patchNote.445108a9-b3c4-419b-84dd-5a1d343aaf31.en-us",
-    "7c5cd1fe-e182-46d4-a624-a663dd86d660.en-us"
+    "7c5cd1fe-e182-46d4-a624-a663dd86d660.en-us",
+    "b4c0b719-9f33-4777-ad24-a467a8517e3d.en-us",
+    "970ee39b-fa1a-42f6-aa85-ca2bee521d5f.en-us"
    ],
    "since": 1796554793
   },
@@ -4610,7 +4813,9 @@
     "706662533824512053",
     "t1796144435",
     "562547437198115267",
-    "t1796749203"
+    "t1796749203",
+    "562547437198115269",
+    "t1797354001"
    ],
    "since": 1796554793
   },
@@ -4678,7 +4883,9 @@
     "697657871557460095",
     "t1796844237",
     "654873763323578327",
-    "t1797294863"
+    "t1797294863",
+    "654873763323578541",
+    "t1797361377"
    ],
    "since": 1796554793
   },
@@ -4796,7 +5003,13 @@
     "681895385810077187",
     "t1797260478",
     "681895385810077567",
-    "t1797333349"
+    "t1797333349",
+    "681895385810077643",
+    "t1797359036",
+    "681895385810077641",
+    "t1797352288",
+    "681895385810077565",
+    "t1797344480"
    ],
    "since": 1796554793
   },
@@ -4817,7 +5030,8 @@
     "https://www.warframe.com/en/news/tau-bundles-available-now",
     "https://www.warframe.com/en/news/tennogen-tau-available-now",
     "https://www.warframe.com/en/news/hoku-props-goes-all-in-on-this-brysko-cosplay",
-    "https://www.warframe.com/en/shop/prime/legends"
+    "https://www.warframe.com/en/shop/prime/legends",
+    "https://www.warframe.com/en/news/warframe-tau-official-soundtrack"
    ],
    "since": 1796554793
   },
@@ -4838,7 +5052,8 @@
     "39-0-0:update 39 isleweaver",
     "44-1-4:iceblade of narin the icebind hotfix 44 1 4 1",
     "45-0-0:update 45 tau",
-    "45-0-1:tau hotfix 45 0 1"
+    "45-0-1:tau hotfix 45 0 1",
+    "45-0-2:tau hotfix 45 0 2 2 1"
    ],
    "since": 1796554793
   },
@@ -4905,7 +5120,9 @@
     "698783771464302674",
     "t1796915253",
     "561424071056687668",
-    "t1797080907"
+    "t1797080907",
+    "561424071056689302",
+    "t1797352331"
    ],
    "since": 1796554793
   },
@@ -4950,7 +5167,8 @@
     "24320506:World of Warcraft: Forever Raids Now Live!",
     "24315649:Watch the WoW: Forever Podcast – Design Philosophy and More",
     "24319212:WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly",
-    "24317870:Eclipse and the Road Ahead for The Worldsoul Saga"
+    "24317870:Eclipse and the Road Ahead for The Worldsoul Saga",
+    "24315750:The Festive Feast of Winter Veil Fun Has Begun!"
    ],
    "since": 1796554793
   },
