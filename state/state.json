@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "9b31d441f5738c80",
+    "hash": "21d92ad10e28bd3d",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "acf1e9797da09f5a",
+    "hash": "2f5f6f61ce73af88",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "ff0aadbe2fc3d0df",
+    "hash": "bf66535f9479c58f",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "f61267a28a37e1c2",
+    "hash": "295b558a7d62bdda",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "bf04a670506019dc",
+    "hash": "f981a04126f4bc8a",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "4a0a4021a5ceb6a5",
+    "hash": "64d9ea51505472be",
     "message": "1579143003765866628"
    }
   }
@@ -542,14 +542,18 @@
   "black-desert": {
    "latest": {
     "kind": "patch",
-    "title": "[December 10] Join the Calpheon Ball Watch Party for Exclusive Rewards!!",
-    "ts": 1796935450,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1580913805024698502"
+    "title": "[December 17] Agent Awakening Has Appeared. Pass His Trials and Claim Rewards!",
+    "ts": 1797535744,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229666045460481"
    },
    "titles": [
     [
      "december 10 join the calpheon ball watch party for exclusive rewards",
      1796989610
+    ],
+    [
+     "december 17 agent awakening has appeared pass his trials and claim rewards",
+     1797541752
     ]
    ]
   },
@@ -582,10 +586,16 @@
   "borderlands-4": {
    "latest": {
     "kind": "news",
-    "title": "THIS MONTH ON KAIROS",
-    "ts": 1796066300,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164498097479931"
-   }
+    "title": "The Mercenary Day Slay Ride is here!",
+    "ts": 1797526849,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229612924608665"
+   },
+   "titles": [
+    [
+     "the mercenary day slay ride is here",
+     1797541752
+    ]
+   ]
   },
   "brawlhalla": {
    "latest": {
@@ -913,10 +923,10 @@
   },
   "diablo-4": {
    "latest": {
-    "kind": "hotfix",
-    "title": "HOTFIX 1 - December 16, 2026 - 3.3.1",
-    "ts": 1797456037,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582903421256863816"
+    "kind": "news",
+    "title": "Brave the Midwinter Blight",
+    "ts": 1797530400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229620252319776"
    },
    "titles": [
     [
@@ -926,6 +936,10 @@
     [
      "hotfix 1 december 16 2026 3 3 1",
      1797463978
+    ],
+    [
+     "brave the midwinter blight",
+     1797541752
     ]
    ]
   },
@@ -971,15 +985,19 @@
   },
   "dst": {
    "latest": {
-    "kind": "news",
-    "title": "Winter's Feast Arrives Next Week!",
-    "ts": 1797013435,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1581430181824831641"
+    "kind": "major",
+    "title": "It's Time For Winter's Feast!",
+    "ts": 1797529930,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583229616577839105"
    },
    "titles": [
     [
      "winter s feast arrives next week",
      1797112733
+    ],
+    [
+     "it s time for winter s feast",
+     1797541752
     ]
    ]
   },
@@ -1257,10 +1275,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "news",
-    "title": "Watch the Latest Episode of Duty Commenced!",
-    "ts": 1797494400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583068490850373737"
+    "kind": "event",
+    "title": "Save 60% on the Complete Edition and Dawntrail for a Limited Time!",
+    "ts": 1797530400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229627453804546"
    },
    "titles": [
     [
@@ -1330,6 +1348,10 @@
     [
      "watch the latest episode of duty commenced",
      1797503335
+    ],
+    [
+     "save 60 on the complete edition and dawntrail for a limited time",
+     1797541752
     ]
    ]
   },
@@ -1439,10 +1461,10 @@
   },
   "gray-zone-warfare": {
    "latest": {
-    "kind": "patch",
-    "title": "Jingle Shells Patch 0.5.3.0 Now Live - Changelog",
-    "ts": 1797416332,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812592802631744"
+    "kind": "news",
+    "title": "Share Your Best GZW Clips & Win Alienware Gaming Gear",
+    "ts": 1797530531,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229645975724114"
    },
    "titles": [
     [
@@ -1460,6 +1482,10 @@
     [
      "jingle shells patch 0 5 3 0 now live changelog",
      1797442313
+    ],
+    [
+     "share your best gzw clips win alienware gaming gear",
+     1797541752
     ]
    ]
   },
@@ -1592,9 +1618,9 @@
   "helldivers-2": {
    "latest": {
     "kind": "news",
-    "title": "Citizens, Emeria needs your help to fly the Flame of Freedom!",
-    "ts": 1797339617,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645789929242780"
+    "title": "Developer Blog: December 2026",
+    "ts": 1797541278,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229680721330307"
    },
    "titles": [
     [
@@ -1612,6 +1638,10 @@
     [
      "citizens emeria needs your help to fly the flame of freedom",
      1797402559
+    ],
+    [
+     "developer blog december 2026",
+     1797541752
     ]
    ]
   },
@@ -1741,6 +1771,20 @@
     ]
    ]
   },
+  "kcd2": {
+   "latest": {
+    "kind": "news",
+    "title": "Kingdom Come: Deliverance II X The Blood of the Dawnwalker",
+    "ts": 1797532256,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229652103725168"
+   },
+   "titles": [
+    [
+     "kingdom come deliverance ii x the blood of the dawnwalker",
+     1797541752
+    ]
+   ]
+  },
   "killing-floor-3": {
    "latest": {
     "kind": "maintenance",
@@ -1783,10 +1827,10 @@
   },
   "lineage-2": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Maintenance | Dec. 15",
-    "ts": 1797290407,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381547984658545"
+    "kind": "event",
+    "title": "Lineage II Origin Launches January 26, 2027",
+    "ts": 1797541061,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229673326772226"
    },
    "titles": [
     [
@@ -1796,20 +1840,28 @@
     [
      "maintenance dec 15",
      1797339554
+    ],
+    [
+     "lineage ii origin launches january 26 2027",
+     1797541752
     ]
    ]
   },
   "lol": {
    "latest": {
-    "kind": "patch",
-    "title": "League of Legends Patch 26.24 Notes",
-    "ts": 1796756400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580049688374157504"
+    "kind": "news",
+    "title": "Your League 2026 Year-in-Review is Here",
+    "ts": 1797531300,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583229649104797797"
    },
    "titles": [
     [
      "league of legends patch 26 24 notes",
      1796783595
+    ],
+    [
+     "your league 2026 year in review is here",
+     1797541752
     ]
    ]
   },
@@ -1973,10 +2025,10 @@
   },
   "minecraft": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Minecraft: Bedrock Edition 26.71 Hotfix Changelog",
-    "ts": 1797248617,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582645785860907089"
+    "kind": "news",
+    "title": "Farm It",
+    "ts": 1797465600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1583229603877748808"
    },
    "titles": [
     [
@@ -1994,6 +2046,10 @@
     [
      "minecraft bedrock edition 26 71 hotfix changelog",
      1797402559
+    ],
+    [
+     "farm it",
+     1797541752
     ]
    ]
   },
@@ -2167,15 +2223,19 @@
   },
   "phasmophobia": {
    "latest": {
-    "kind": "major",
-    "title": "Phasmophobia v0.21.0.0 - December Update Patch Notes",
-    "ts": 1796731248,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579907401685930035"
+    "kind": "patch",
+    "title": "Phasmophobia v0.21.1.0 - Patch Notes",
+    "ts": 1797539681,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583229668717494273"
    },
    "titles": [
     [
      "phasmophobia v0 21 0 0 december update patch notes",
      1796749662
+    ],
+    [
+     "phasmophobia v0 21 1 0 patch notes",
+     1797541752
     ]
    ]
   },
@@ -2264,14 +2324,18 @@
   "r6-siege": {
    "latest": {
     "kind": "patch",
-    "title": "Freeze For All Is Back",
-    "ts": 1797346856,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645799882592348"
+    "title": "Save up to 90% this holiday season!",
+    "ts": 1797530448,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229639562633278"
    },
    "titles": [
     [
      "freeze for all is back",
      1797402559
+    ],
+    [
+     "save up to 90 this holiday season",
+     1797541752
     ]
    ]
   },
@@ -2565,11 +2629,17 @@
   },
   "rust": {
    "latest": {
-    "kind": "patch",
-    "title": "SKIN DEEP",
-    "ts": 1796323237,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579142857699098797"
-   }
+    "kind": "event",
+    "title": "ROAM ALONe - Rustmas 2026",
+    "ts": 1797531984,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583229649973022894"
+   },
+   "titles": [
+    [
+     "roam alone rustmas 2026",
+     1797541752
+    ]
+   ]
   },
   "satisfactory": {
    "latest": {
@@ -2797,10 +2867,10 @@
   },
   "swtor": {
    "latest": {
-    "kind": "news",
-    "title": "The Best Dressed Contest Winners of 2026!",
-    "ts": 1797517397,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583165372033667133"
+    "kind": "patch",
+    "title": "Game Update 8.0a Patch Notes",
+    "ts": 1797532679,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229659292766241"
    },
    "titles": [
     [
@@ -2826,6 +2896,10 @@
     [
      "the best dressed contest winners of 2026",
      1797526424
+    ],
+    [
+     "game update 8 0a patch notes",
+     1797541752
     ]
    ]
   },
@@ -3049,11 +3123,17 @@
   },
   "valheim": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfix 1.0.32",
-    "ts": 1796050350,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1579164662870573197"
-   }
+    "kind": "news",
+    "title": "Valheim Needs Your Vote!",
+    "ts": 1797530489,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583229642129674271"
+   },
+   "titles": [
+    [
+     "valheim needs your vote",
+     1797541752
+    ]
+   ]
   },
   "valorant": {
    "latest": {
@@ -3123,10 +3203,10 @@
   },
   "warframe": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Tau: Hotfix 45.0.3",
-    "ts": 1797463978,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582903396942221427"
+    "kind": "news",
+    "title": "Android Mouse & Keyboard Support",
+    "ts": 1797526800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229605945417809"
    },
    "titles": [
     [
@@ -3164,15 +3244,19 @@
     [
      "tau hotfix 45 0 3",
      1797463978
+    ],
+    [
+     "android mouse keyboard support",
+     1797541752
     ]
    ]
   },
   "wild-rift": {
    "latest": {
-    "kind": "patch",
-    "title": "Wild Rift Patch 8.0: Treasure Mall Launch",
-    "ts": 1797271200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1582381533594128486"
+    "kind": "news",
+    "title": "Looking Ahead: Wild Rift in 2027",
+    "ts": 1797530400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583229637842968727"
    },
    "titles": [
     [
@@ -3182,6 +3266,10 @@
     [
      "wild rift patch 8 0 treasure mall launch",
      1797339554
+    ],
+    [
+     "looking ahead wild rift in 2027",
+     1797541752
     ]
    ]
   },
@@ -3257,10 +3345,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "news",
-    "title": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
-    "ts": 1797444000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582903404563267756"
+    "kind": "event",
+    "title": "Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out",
+    "ts": 1797530400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229637008298035"
    },
    "titles": [
     [
@@ -3318,6 +3406,10 @@
     [
      "the world of warcraft forever hardcore ruleset goes live february 4",
      1797463978
+    ],
+    [
+     "complete your wow midnight season 2 tasks before time runs out",
+     1797541752
     ]
    ]
   },
@@ -3604,7 +3696,10 @@
    "since": 1796554793
   },
   "bg3/steam/1086940": {
-   "seen": [],
+   "seen": [
+    "392539724814746036",
+    "t1797533596"
+   ],
    "since": 1796554793
   },
   "black-desert/steam/582660": {
@@ -3612,7 +3707,9 @@
     "716797536413680012",
     "t1796324968",
     "706665070811152539",
-    "t1796935450"
+    "t1796935450",
+    "661629802033184769",
+    "t1797535744"
    ],
    "since": 1796554793
   },
@@ -3641,7 +3738,13 @@
     "705537902631717618",
     "t1796066300",
     "693154271938478187",
-    "t1796922047"
+    "t1796922047",
+    "717924704224018583",
+    "t1797530474",
+    "717924704224018995",
+    "t1797528670",
+    "717924704224018971",
+    "t1797526849"
    ],
    "since": 1796554793
   },
@@ -3686,7 +3789,11 @@
     "672886805331184405",
     "t1796061860",
     "711168758665708207",
-    "t1797012110"
+    "t1797012110",
+    "762960796751757716",
+    "t1797530536",
+    "708917504969277598",
+    "t1797530535"
    ],
    "since": 1796554793
   },
@@ -3714,7 +3821,9 @@
     "697658505892462798",
     "t1797487456",
     "562550611789217928",
-    "t1797507389"
+    "t1797507389",
+    "697658505892462766",
+    "t1797530536"
    ],
    "since": 1796554793
   },
@@ -3799,7 +3908,9 @@
     "713419836693152337",
     "t1796306756",
     "712294570355853252",
-    "t1797254597"
+    "t1797254597",
+    "680770007290872385",
+    "t1797530756"
    ],
    "since": 1796554793
   },
@@ -3878,7 +3989,8 @@
     "us.forums.blizzard.com-post-2271527",
     "us.forums.blizzard.com-post-2299476",
     "us.forums.blizzard.com-post-2299479",
-    "us.forums.blizzard.com-post-2304456"
+    "us.forums.blizzard.com-post-2304456",
+    "us.forums.blizzard.com-post-2304918"
    ],
    "since": 1796554793
   },
@@ -3895,7 +4007,8 @@
     "24301509:Diablo’s Next Era Revealed at BlizzCon 2026: Opening Ceremonies Recap",
     "24297203:Diablo V is Coming Spring 2029",
     "24295394:Celebrate 30 Years of Diablo in Season of Hell's Legacy",
-    "24293056:Your Preview Guide to Diablo at BlizzCon 2026"
+    "24293056:Your Preview Guide to Diablo at BlizzCon 2026",
+    "24322563:Brave the Midwinter Blight"
    ],
    "since": 1796554793
   },
@@ -3952,7 +4065,9 @@
     "710041502255942674",
     "t1796150748",
     "669510373894783647",
-    "t1797013435"
+    "t1797013435",
+    "698784405808742929",
+    "t1797529930"
    ],
    "since": 1796554793
   },
@@ -4152,7 +4267,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/d92fc76755400f37d9c955a40711231c3bd208b5",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/97533ece4125f0194f18ce2692541f808a461f73",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/662d519124b3bfeba526bedaf6c2a4919a762aa1",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e7bcf025860a60696723d28b74f6de2f0bbf4a22"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e7bcf025860a60696723d28b74f6de2f0bbf4a22",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/a6679b8ce441624e57421a2f6ddcc1b8b22acf5d"
    ],
    "since": 1796554793
   },
@@ -4225,7 +4341,9 @@
     "676265773337937985",
     "t1797278728",
     "702160837624726117",
-    "t1797521423"
+    "t1797521423",
+    "364392227660628387",
+    "t1797541434"
    ],
    "since": 1796554793
   },
@@ -4267,7 +4385,11 @@
     "674013973523204155",
     "t1797350595",
     "706665705156640959",
-    "t1797416332"
+    "t1797416332",
+    "385784326414926166",
+    "t1797534057",
+    "385784326414926235",
+    "t1797530531"
    ],
    "since": 1796554793
   },
@@ -4406,7 +4528,9 @@
     "668384473988989583",
     "t1796907643",
     "668384473988991193",
-    "t1797339617"
+    "t1797339617",
+    "435323919973482938",
+    "t1797541278"
    ],
    "since": 1796554793
   },
@@ -4434,7 +4558,9 @@
     "719049969795859608",
     "t1796911673",
     "719049969795862563",
-    "t1797429959"
+    "t1797429959",
+    "719049969795859596",
+    "t1797531071"
    ],
    "since": 1796554793
   },
@@ -4502,7 +4628,9 @@
   "kcd2/steam/1771300": {
    "seen": [
     "649244263790413494",
-    "t1797347383"
+    "t1797347383",
+    "649244263790413770",
+    "t1797532256"
    ],
    "since": 1796554793
   },
@@ -4546,7 +4674,9 @@
     "6abc3c99feeef62e675666fb",
     "6ab304dc1b97ab3603294779",
     "6b173e64ccd0cf6c5c70de74",
-    "6b2079a7407f90483185f29e"
+    "6b2079a7407f90483185f29e",
+    "6b244bd346520b3a68d6b86d",
+    "6b244cc5e8880d69a9324097"
    ],
    "since": 1796554793
   },
@@ -4564,7 +4694,8 @@
     "patchNote.753a7647-9b4f-4f59-a46c-04ab7e396846.en-us",
     "e8c9c3b4-248c-40d2-a9db-706ef608d439.en-us",
     "patchNote.6c2279e8-d509-4c6e-b333-2ec6a19c9eb3.en-us",
-    "f5337a07-3d2b-4987-bb1f-10ca1af9c5c6.en-us"
+    "f5337a07-3d2b-4987-bb1f-10ca1af9c5c6.en-us",
+    "article.948af9bd-2049-492d-a0d7-30fe5b4efcc5.en-us"
    ],
    "since": 1796554793
   },
@@ -4691,12 +4822,17 @@
     "aa44585aa5999900c6a678f221a145b930b5cf5106cbf43e91a9718ad97971e5",
     "b456b9804ffc7e0236e5ff65ea2a0fc36043270ac6ad6e7e660f4e0958dc8dba",
     "5a2ccd8dec3da8834cfce0f79b0bd7ef3bd2c56e4c98ab54a0a804115feb416d",
-    "54293ab67f14b61be6096dfb6a705102f8f8832629e6b38150cffdffc47d0c80"
+    "54293ab67f14b61be6096dfb6a705102f8f8832629e6b38150cffdffc47d0c80",
+    "0578bd7dec4a0aa149de9bf5f7d3a275c2f20c80c9cd5523f5df2a0039cadd98",
+    "79db3e46fa2a7b80ffb45138cf00811dde98ff2d37c3f9faf7f54752ed0ce3cf"
    ],
    "since": 1796554793
   },
   "mk1/steam/1971870": {
-   "seen": [],
+   "seen": [
+    "693154906269286945",
+    "t1797530603"
+   ],
    "since": 1796554793
   },
   "msfs-2024/steam/2537590": {
@@ -4827,7 +4963,11 @@
     "674013973523202364",
     "t1796925677",
     "674013973523203753",
-    "t1797303864"
+    "t1797303864",
+    "385784326414925938",
+    "t1797530954",
+    "385784326414925913",
+    "t1797530435"
    ],
    "since": 1796554793
   },
@@ -4844,11 +4984,16 @@
     "719048701512780930",
     "t1796137398",
     "719049336226317374",
-    "t1796731248"
+    "t1796731248",
+    "759583093144158648",
+    "t1797539681"
    ],
    "since": 1796554793
   },
   "poe/feed/3f2f2d4f33": {
+   "error": "HTTP 403 for https://www.pathofexile.com/news/rss",
+   "failing_since": "2026-12-17T21:08Z",
+   "fails": 1,
    "seen": [
     "https://www.pathofexile.com/forum/view-thread/4016748",
     "https://www.pathofexile.com/forum/view-thread/4016267",
@@ -4866,6 +5011,9 @@
    "since": 1796554793
   },
   "poe/scrape/2c80988e49": {
+   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/patch-notes",
+   "failing_since": "2026-12-17T21:08Z",
+   "fails": 1,
    "seen": [
     "4021247",
     "4019056",
@@ -4885,6 +5033,9 @@
    "since": 1796554793
   },
   "poe2/scrape/5bd61696a0": {
+   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2211",
+   "failing_since": "2026-12-17T21:08Z",
+   "fails": 1,
    "seen": [
     "4022314",
     "4022238",
@@ -4903,6 +5054,9 @@
    "since": 1796554793
   },
   "poe2/scrape/aaa5de6a40": {
+   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2212",
+   "failing_since": "2026-12-17T21:08Z",
+   "fails": 1,
    "seen": [
     "4016665",
     "4013657",
@@ -4976,7 +5130,9 @@
     "678515671123887649",
     "t1796140833",
     "684147185623762521",
-    "t1797346856"
+    "t1797346856",
+    "684147185623762518",
+    "t1797530448"
    ],
    "since": 1796554793
   },
@@ -5036,7 +5192,9 @@
   "risk-of-rain-2/steam/632360": {
    "seen": [
     "680768104678034190",
-    "t1796058445"
+    "t1796058445",
+    "448834719639929211",
+    "t1797534434"
    ],
    "since": 1796554793
   },
@@ -5047,7 +5205,9 @@
     "717924069889016062",
     "t1796888946",
     "717924069889016697",
-    "t1796989184"
+    "t1796989184",
+    "717924069889018095",
+    "t1797530563"
    ],
    "since": 1796554793
   },
@@ -5145,7 +5305,9 @@
   "rust/steam/252490": {
    "seen": [
     "672887440046817635",
-    "t1796323237"
+    "t1796323237",
+    "762960796751757701",
+    "t1797531984"
    ],
    "since": 1796554793
   },
@@ -5255,7 +5417,9 @@
   "stalker-2/steam/1643320": {
    "seen": [
     "681894639300510995",
-    "t1796392971"
+    "t1796392971",
+    "475856316619817357",
+    "t1797530838"
    ],
    "since": 1796554793
   },
@@ -5336,7 +5500,9 @@
     "670635005516450958",
     "t1796314719",
     "670635640232086881",
-    "t1796918753"
+    "t1796918753",
+    "686398872497422361",
+    "t1797530520"
    ],
    "since": 1796554793
   },
@@ -5355,14 +5521,18 @@
     "675140507765047893",
     "t1797452870",
     "448834719639929157",
-    "t1797517397"
+    "t1797517397",
+    "448834719639929228",
+    "t1797532679"
    ],
    "since": 1796554793
   },
   "tarkov/steam/3932890": {
    "seen": [
     "677391786182705901",
-    "t1796994205"
+    "t1796994205",
+    "759583093144158545",
+    "t1797530867"
    ],
    "since": 1796554793
   },
@@ -5524,7 +5694,9 @@
   "valheim/steam/892970": {
    "seen": [
     "694278903563291153",
-    "t1796050350"
+    "t1796050350",
+    "562550611789218107",
+    "t1797530489"
    ],
    "since": 1796554793
   },
@@ -5661,7 +5833,8 @@
     "https://www.warframe.com/en/news/hoku-props-goes-all-in-on-this-brysko-cosplay",
     "https://www.warframe.com/en/shop/prime/legends",
     "https://www.warframe.com/en/news/warframe-tau-official-soundtrack",
-    "https://www.warframe.com/en/news/print-your-own-brysko-sculpture-from-musingtian"
+    "https://www.warframe.com/en/news/print-your-own-brysko-sculpture-from-musingtian",
+    "https://forums.warframe.com/topic/1492024-warframe-android-faq-now-available-on-google-play-galaxy-store/"
    ],
    "since": 1796554793
   },
@@ -5710,7 +5883,8 @@
     "6668d9bb-b064-4b3f-965d-497dd490f285.en-us",
     "b9bcd2c8-d7cf-495c-9b2b-132da9441b48.en-us",
     "9b488456-fd6d-44ac-bd8e-a7ca18b3fcba.en-us",
-    "a50e759e-5f7d-4fe1-92ae-8aa70f878a27.en-us"
+    "a50e759e-5f7d-4fe1-92ae-8aa70f878a27.en-us",
+    "36bb17b3-b624-419e-a3fe-6b1f1b7ca731.en-us"
    ],
    "since": 1796554793
   },
@@ -5805,7 +5979,9 @@
     "24319212:WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly",
     "24317870:Eclipse and the Road Ahead for The Worldsoul Saga",
     "24315750:The Festive Feast of Winter Veil Fun Has Begun!",
-    "24319210:The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4"
+    "24319210:The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
+    "24315650:WoW Holiday Savings Await: Get Up to 50% off Midnight™ and More Through January 5",
+    "24315651:Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out"
    ],
    "since": 1796554793
   },
