@@ -141,11 +141,11 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "df7c5317e5296b02",
+    "hash": "6328d9e3149f51a2",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "c25d2d0b2b07ef1a",
+    "hash": "289b9245f2519012",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "a0f44f68cbeb7dac",
+    "hash": "88191867c33e99de",
     "message": "1579143003765866628"
    }
   }
@@ -205,10 +205,10 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "patch",
-    "title": "Season 2 Known Issues [Updated Dec 16, 5:30 PST]",
-    "ts": 1797430732,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812562968285288"
+    "kind": "maintenance",
+    "title": "[Notice] Temporary Maintenance | Dec 16 (PST) / Dec 17 (CET)",
+    "ts": 1797473757,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582963017207779393"
    },
    "titles": [
     [
@@ -278,6 +278,22 @@
     [
      "notice patch notes december 16",
      1797463978
+    ],
+    [
+     "event blessings upon atreia",
+     1797478193
+    ],
+    [
+     "event winter festival in atreia",
+     1797478193
+    ],
+    [
+     "event record of second journey",
+     1797478193
+    ],
+    [
+     "notice temporary maintenance dec 16 pst dec 17 cet",
+     1797478193
     ]
    ]
   },
@@ -1918,9 +1934,9 @@
   "once-human": {
    "latest": {
     "kind": "patch",
-    "title": "Version 3.2.3 Update Announcement (December 16 PT)",
-    "ts": 1797411648,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582812561408262217"
+    "title": "Meta Hotline Vol. 15",
+    "ts": 1797472841,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582963019548336169"
    },
    "titles": [
     [
@@ -1950,6 +1966,10 @@
     [
      "version 3 2 3 update announcement december 16 pt",
      1797442313
+    ],
+    [
+     "meta hotline vol 15",
+     1797478193
     ]
    ]
   },
@@ -2226,9 +2246,9 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
-    "ts": 1797462460,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582903420350758936"
+    "title": "[Beta] Game Server APIs for Team Test and Team Create",
+    "ts": 1797469520,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582963018772259061"
    },
    "titles": [
     [
@@ -2346,6 +2366,22 @@
     [
      "studio updates better studio performance and new mcp capabilities",
      1797463978
+    ],
+    [
+     "beta new ad goal for longer play sessions playtest with real players",
+     1797478193
+    ],
+    [
+     "run more than one team test for a place",
+     1797478193
+    ],
+    [
+     "new open cloud apis for automating your game workflows",
+     1797478193
+    ],
+    [
+     "beta game server apis for team test and team create",
+     1797478193
     ]
    ]
   },
@@ -3210,7 +3246,15 @@
     "670636273800579444",
     "t1797408770",
     "670636273800579553",
-    "t1797408827"
+    "t1797408827",
+    "670636273800579405",
+    "t1797408057",
+    "670636273800579411",
+    "t1797408080",
+    "670636273800579415",
+    "t1797408229",
+    "692029006368735523",
+    "t1797473757"
    ],
    "since": 1796554793
   },
@@ -4484,7 +4528,9 @@
     "680770007290872006",
     "t1797406837",
     "680770007290872020",
-    "t1797411648"
+    "t1797411648",
+    "680770007290872022",
+    "t1797472841"
    ],
    "since": 1796554793
   },
@@ -4814,7 +4860,11 @@
     "devforum.roblox.com-topic-5035493",
     "devforum.roblox.com-topic-5035614",
     "devforum.roblox.com-topic-5035650",
-    "devforum.roblox.com-topic-5035671"
+    "devforum.roblox.com-topic-5035671",
+    "devforum.roblox.com-topic-5035700",
+    "devforum.roblox.com-topic-5035727",
+    "devforum.roblox.com-topic-5035761",
+    "devforum.roblox.com-topic-5035788"
    ],
    "since": 1796554793
   },
@@ -4988,6 +5038,9 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
+   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
+   "failing_since": "2026-12-17T03:29Z",
+   "fails": 1,
    "seen": [
     "21429",
     "21351",
