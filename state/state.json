@@ -141,27 +141,27 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "b20f1835964b408f",
+    "hash": "9b31d441f5738c80",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "cd979e8f7ebe1b2d",
+    "hash": "acf1e9797da09f5a",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "66ab9dfd9f1bb0cc",
+    "hash": "ff0aadbe2fc3d0df",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "c064ff0a6486db63",
+    "hash": "f61267a28a37e1c2",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "7f284fc3ef205649",
+    "hash": "bf04a670506019dc",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "f6817b0fada6675a",
+    "hash": "4a0a4021a5ceb6a5",
     "message": "1579143003765866628"
    }
   }
@@ -310,6 +310,14 @@
     [
      "notice eu server performance december 16",
      1797503335
+    ],
+    [
+     "notice december 16 wed new skin products",
+     1797526424
+    ],
+    [
+     "notice 2026 holiday new year celebration coupon",
+     1797526424
     ]
    ]
   },
@@ -621,11 +629,17 @@
   },
   "cities-skylines-2": {
    "latest": {
-    "kind": "event",
-    "title": "Park Adventures is Out Now - Let the Fun Begin!",
-    "ts": 1796221835,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1579142945775423571"
-   }
+    "kind": "news",
+    "title": "City Corner #17 - 2026 in Review",
+    "ts": 1797508812,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1583165348990025821"
+   },
+   "titles": [
+    [
+     "city corner 17 2026 in review",
+     1797526424
+    ]
+   ]
   },
   "civ-7": {
    "latest": {
@@ -662,9 +676,9 @@
   "crimson-desert": {
    "latest": {
     "kind": "patch",
-    "title": "Patch Notes Version 2.07.02",
-    "ts": 1797487456,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583068478984814699"
+    "title": "Patch Notes Version 2.07.03",
+    "ts": 1797507389,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583165337225142273"
    },
    "titles": [
     [
@@ -682,6 +696,10 @@
     [
      "patch notes version 2 07 02",
      1797503335
+    ],
+    [
+     "patch notes version 2 07 03",
+     1797526424
     ]
    ]
   },
@@ -772,9 +790,9 @@
   "dawn-of-war-4": {
    "latest": {
     "kind": "patch",
-    "title": "Warhammer 40,000: Dawn of War IV – Patch 1",
-    "ts": 1796920008,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580913774418854030"
+    "title": "Warhammer 40,000: Dawn of War IV – Patch 2",
+    "ts": 1797524067,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583165380002717789"
    },
    "titles": [
     [
@@ -788,6 +806,10 @@
     [
      "warhammer 40 000 dawn of war iv patch 1",
      1796989610
+    ],
+    [
+     "warhammer 40 000 dawn of war iv patch 2",
+     1797526424
     ]
    ]
   },
@@ -808,9 +830,9 @@
   "dead-by-daylight": {
    "latest": {
     "kind": "patch",
-    "title": "Live Balance Update | December 10, 2026",
-    "ts": 1796918619,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580913767917682743"
+    "title": "Live Balance Update | December 17, 2026",
+    "ts": 1797519766,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583165375179399350"
    },
    "titles": [
     [
@@ -820,6 +842,10 @@
     [
      "live balance update december 10 2026",
      1796989610
+    ],
+    [
+     "live balance update december 17 2026",
+     1797526424
     ]
    ]
   },
@@ -839,10 +865,10 @@
   },
   "deep-rock": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Patch Notes: HOTFIX S07.01",
-    "ts": 1796908304,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580712843798511723"
+    "kind": "event",
+    "title": "Yuletide 2026 is now live!",
+    "ts": 1797509071,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583165342010572943"
    },
    "titles": [
     [
@@ -852,15 +878,23 @@
     [
      "patch notes hotfix s07 01",
      1796941701
+    ],
+    [
+     "patch notes hotfix s07 02",
+     1797526424
+    ],
+    [
+     "yuletide 2026 is now live",
+     1797526424
     ]
    ]
   },
   "delta-force": {
    "latest": {
-    "kind": "news",
-    "title": "Delta Force | Season Aurora Streamer Rumble",
-    "ts": 1797494460,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583068498014380113"
+    "kind": "patch",
+    "title": "Winter rewards keep coming! AZ3 - Supercritical opens for a limited time.",
+    "ts": 1797505208,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583165331940315210"
    },
    "titles": [
     [
@@ -870,6 +904,10 @@
     [
      "delta force season aurora streamer rumble",
      1797503335
+    ],
+    [
+     "winter rewards keep coming az3 supercritical opens for a limited time",
+     1797526424
     ]
    ]
   },
@@ -969,10 +1007,10 @@
   },
   "enlisted": {
    "latest": {
-    "kind": "major",
-    "title": "Update \"Operation Husky\"",
-    "ts": 1797250037,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582069609886912676"
+    "kind": "maintenance",
+    "title": "Maintenance (December 18th, 2026)",
+    "ts": 1797525229,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583165382498455767"
    },
    "titles": [
     [
@@ -986,6 +1024,10 @@
     [
      "update operation husky",
      1797265182
+    ],
+    [
+     "maintenance december 18th 2026",
+     1797526424
     ]
    ]
   },
@@ -1076,9 +1118,9 @@
   "eve": {
    "latest": {
     "kind": "news",
-    "title": "Winter Nexus: Don't Miss the Big SP Haul",
-    "ts": 1797206400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069584976937061"
+    "title": "EVE Vanguard Founder Packs in the NES",
+    "ts": 1797465900,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583165321597030424"
    },
    "titles": [
     [
@@ -1108,6 +1150,14 @@
     [
      "winter nexus don t miss the big sp haul",
      1797265182
+    ],
+    [
+     "get free omega with mct",
+     1797526424
+    ],
+    [
+     "eve vanguard founder packs in the nes",
+     1797526424
     ]
    ]
   },
@@ -1285,10 +1335,10 @@
   },
   "football-manager": {
    "latest": {
-    "kind": "patch",
-    "title": "FM27 Update 27.2.1 Changelist",
-    "ts": 1797344085,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582645797399302207"
+    "kind": "news",
+    "title": "The FM Matchday Programme - Edition #1",
+    "ts": 1797509532,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1583165352274169967"
    },
    "titles": [
     [
@@ -1302,6 +1352,10 @@
     [
      "fm27 update 27 2 1 changelist",
      1797402559
+    ],
+    [
+     "the fm matchday programme edition 1",
+     1797526424
     ]
    ]
   },
@@ -1325,10 +1379,10 @@
   },
   "forza-horizon-6": {
    "latest": {
-    "kind": "news",
-    "title": "2026 Forza Year in Review",
-    "ts": 1797278728,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582381541353590845"
+    "kind": "event",
+    "title": "The Toyota 4Runner TRD Pro is Coming to Town!",
+    "ts": 1797521423,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1583165377452445717"
    },
    "titles": [
     [
@@ -1346,6 +1400,10 @@
     [
      "2026 forza year in review",
      1797339554
+    ],
+    [
+     "the toyota 4runner trd pro is coming to town",
+     1797526424
     ]
    ]
   },
@@ -1607,10 +1665,10 @@
   },
   "hunt-showdown": {
    "latest": {
-    "kind": "patch",
-    "title": "2.10.1 Patch Notes",
-    "ts": 1797335025,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381607493570672"
+    "kind": "hotfix",
+    "title": "2.10.1.1 hotfix",
+    "ts": 1797509712,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583165354245496893"
    },
    "titles": [
     [
@@ -1636,6 +1694,10 @@
     [
      "2 10 1 patch notes",
      1797339554
+    ],
+    [
+     "2 10 1 1 hotfix",
+     1797526424
     ]
    ]
   },
@@ -2023,10 +2085,10 @@
   },
   "osrs": {
    "latest": {
-    "kind": "patch",
-    "title": "Christmas 2026 & Native Mobile GE Notifications",
-    "ts": 1797379200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812538721271931"
+    "kind": "news",
+    "title": "Membership Weekend: New and Returning Players",
+    "ts": 1797465600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583165328807166238"
    },
    "titles": [
     [
@@ -2044,6 +2106,14 @@
     [
      "christmas 2026 native mobile ge notifications",
      1797442313
+    ],
+    [
+     "membership weekend new and returning players",
+     1797526424
+    ],
+    [
+     "dungeons of gielinor rewards and bosses",
+     1797526424
     ]
    ]
   },
@@ -2531,10 +2601,10 @@
   },
   "sea-of-thieves": {
    "latest": {
-    "kind": "event",
-    "title": "Stride into the Spotlight in Sea of Thieves Season 22",
-    "ts": 1797250807,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582069611275489473"
+    "kind": "hotfix",
+    "title": "Sea of Thieves Release Notes – Hotfix 3.10.0.1",
+    "ts": 1797513828,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583165364974391457"
    },
    "titles": [
     [
@@ -2548,6 +2618,10 @@
     [
      "stride into the spotlight in sea of thieves season 22",
      1797265182
+    ],
+    [
+     "sea of thieves release notes hotfix 3 10 0 1",
+     1797526424
     ]
    ]
   },
@@ -2687,10 +2761,10 @@
   },
   "stellaris": {
    "latest": {
-    "kind": "patch",
-    "title": "Stellaris 4.6.2 Patch Released (9281)",
-    "ts": 1796814403,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1580244321439981569"
+    "kind": "news",
+    "title": "Stellaris Dev Diary #445 - 2026 in Review",
+    "ts": 1797508812,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583165345123012649"
    },
    "titles": [
     [
@@ -2700,6 +2774,10 @@
     [
      "stellaris 4 6 2 patch released 9281",
      1796829995
+    ],
+    [
+     "stellaris dev diary 445 2026 in review",
+     1797526424
     ]
    ]
   },
@@ -2720,9 +2798,9 @@
   "swtor": {
    "latest": {
     "kind": "news",
-    "title": "Ryloth Comes to SWTOR With Brand New Dynamic Encounters",
-    "ts": 1797452870,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582903414499709041"
+    "title": "The Best Dressed Contest Winners of 2026!",
+    "ts": 1797517397,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583165372033667133"
    },
    "titles": [
     [
@@ -2744,6 +2822,10 @@
     [
      "ryloth comes to swtor with brand new dynamic encounters",
      1797463978
+    ],
+    [
+     "the best dressed contest winners of 2026",
+     1797526424
     ]
    ]
   },
@@ -2951,6 +3033,20 @@
     ]
    ]
   },
+  "v-rising": {
+   "latest": {
+    "kind": "news",
+    "title": "Dev Update #34: In the Shadows",
+    "ts": 1797510853,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583165357466845305"
+   },
+   "titles": [
+    [
+     "dev update 34 in the shadows",
+     1797526424
+    ]
+   ]
+  },
   "valheim": {
    "latest": {
     "kind": "hotfix",
@@ -2993,10 +3089,10 @@
   },
   "war-thunder": {
    "latest": {
-    "kind": "major",
-    "title": "Meet the “Spectre 35” Major Update!",
-    "ts": 1797412960,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812581217964255"
+    "kind": "patch",
+    "title": "Update 2.63.0.15",
+    "ts": 1797516148,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583165368078438491"
    },
    "titles": [
     [
@@ -3018,6 +3114,10 @@
     [
      "meet the spectre 35 major update",
      1797442313
+    ],
+    [
+     "update 2 63 0 15",
+     1797526424
     ]
    ]
   },
@@ -3333,7 +3433,11 @@
     "t1797408014",
     "670636273800579419",
     "478108116433502235",
-    "t1797478778"
+    "t1797478778",
+    "670636273800579592",
+    "t1797402608",
+    "670636273800579324",
+    "t1797404409"
    ],
    "since": 1796554793
   },
@@ -3370,7 +3474,9 @@
     "716798261583677461",
     "t1797336177",
     "716798261583677528",
-    "t1797501607"
+    "t1797501607",
+    "704413905342955997",
+    "t1797503770"
    ],
    "since": 1796554793
   },
@@ -3569,7 +3675,9 @@
     "704412002724874879",
     "t1796221835",
     "704412002724873322",
-    "t1796221818"
+    "t1796221818",
+    "430820323235987559",
+    "t1797508812"
    ],
    "since": 1796554793
   },
@@ -3604,7 +3712,9 @@
     "687524885344289361",
     "t1796978593",
     "697658505892462798",
-    "t1797487456"
+    "t1797487456",
+    "562550611789217928",
+    "t1797507389"
    ],
    "since": 1796554793
   },
@@ -3678,7 +3788,9 @@
     "696531338090514875",
     "t1796659221",
     "689776572217950998",
-    "t1796920008"
+    "t1796920008",
+    "592949910321496477",
+    "t1797524067"
    ],
    "since": 1796554793
   },
@@ -3698,7 +3810,9 @@
     "692027738464192952",
     "t1796745646",
     "716798261583675971",
-    "t1796918619"
+    "t1796918619",
+    "716798261583677551",
+    "t1797519766"
    ],
    "since": 1796554793
   },
@@ -3718,7 +3832,11 @@
     "716798261583675599",
     "t1796904024",
     "716798261583675944",
-    "t1796908304"
+    "t1796908304",
+    "392539724814745728",
+    "t1797507495",
+    "392539724814745736",
+    "t1797509071"
    ],
    "since": 1796554793
   },
@@ -3731,7 +3849,9 @@
     "672888073616361682",
     "t1797242388",
     "670637001287925907",
-    "t1797494460"
+    "t1797494460",
+    "670637001287925920",
+    "t1797505208"
    ],
    "since": 1796554793
   },
@@ -3868,7 +3988,13 @@
     "735938557586179491",
     "t1797253764",
     "697656603284867554",
-    "t1797250037"
+    "t1797250037",
+    "701036205622427946",
+    "t1797512812",
+    "381280725229371460",
+    "t1797507119",
+    "381280725229371742",
+    "t1797525229"
    ],
    "since": 1796554793
   },
@@ -3933,7 +4059,9 @@
     "34S4f9UkPwHAC5NO4SUs0q",
     "2a5T85N4zSZ3luX73iz98T",
     "1w8kzijRJ7E6h6PkHl4qc6",
-    "2up6Qj0nBvFnfrApNSVcuH"
+    "2up6Qj0nBvFnfrApNSVcuH",
+    "6cHjgt5ZW7TMvw5nRokJNj",
+    "2W72BsPNmm5KqaDT75n8sp"
    ],
    "since": 1796554793
   },
@@ -3996,7 +4124,9 @@
     "562549970963530258",
     "t1796915940",
     "562549970963531371",
-    "t1797232876"
+    "t1797232876",
+    "296838234821886187",
+    "t1797506618"
    ],
    "since": 1796554793
   },
@@ -4056,7 +4186,9 @@
     "681894639300513017",
     "t1796818738",
     "739316257306707914",
-    "t1797344085"
+    "t1797344085",
+    "475856316619817279",
+    "t1797509532"
    ],
    "since": 1796554793
   },
@@ -4091,7 +4223,9 @@
     "676265773337935964",
     "t1797257385",
     "676265773337937985",
-    "t1797278728"
+    "t1797278728",
+    "702160837624726117",
+    "t1797521423"
    ],
    "since": 1796554793
   },
@@ -4328,7 +4462,9 @@
     "678517573151621194",
     "t1796830637",
     "678517573151623187",
-    "t1797335025"
+    "t1797335025",
+    "760708993051000945",
+    "t1797509712"
    ],
    "since": 1796554793
   },
@@ -4647,7 +4783,9 @@
     "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1",
     "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1",
     "https://secure.runescape.com/m=news/community-spotlight-gothosrs?oldschool=1",
-    "https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1"
+    "https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1",
+    "https://secure.runescape.com/m=news/membership-weekend-new-and-returning-players?oldschool=1",
+    "https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -5034,7 +5172,9 @@
     "668384473988989197",
     "t1796910317",
     "668384473988990809",
-    "t1797250807"
+    "t1797250807",
+    "719050604122472971",
+    "t1797513828"
    ],
    "since": 1796554793
   },
@@ -5185,7 +5325,9 @@
     "687524138834726235",
     "t1796731262",
     "687524138834726266",
-    "t1796814403"
+    "t1796814403",
+    "676266407665598799",
+    "t1797508812"
    ],
    "since": 1796554793
   },
@@ -5211,7 +5353,9 @@
     "675140507765047313",
     "t1797384397",
     "675140507765047893",
-    "t1797452870"
+    "t1797452870",
+    "448834719639929157",
+    "t1797517397"
    ],
    "since": 1796554793
   },
@@ -5371,7 +5515,10 @@
    "since": 1796554793
   },
   "v-rising/steam/1604030": {
-   "seen": [],
+   "seen": [
+    "710043404876120307",
+    "t1797510853"
+   ],
    "since": 1796554793
   },
   "valheim/steam/892970": {
@@ -5485,7 +5632,13 @@
     "714547004504539305",
     "t1797429786",
     "681895385810077196",
-    "t1797412960"
+    "t1797412960",
+    "767464395378786388",
+    "t1797516058",
+    "767464395378786390",
+    "t1797505774",
+    "767464395378786627",
+    "t1797516148"
    ],
    "since": 1796554793
   },
@@ -5602,7 +5755,9 @@
     "561424071056687668",
     "t1797080907",
     "561424071056689302",
-    "t1797352331"
+    "t1797352331",
+    "295712334915043675",
+    "t1797518818"
    ],
    "since": 1796554793
   },
