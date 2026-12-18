@@ -141,7 +141,7 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "21d92ad10e28bd3d",
+    "hash": "ac5d051e1880d64c",
     "message": "1579143006848688211"
    },
    "rpg": {
@@ -149,7 +149,7 @@
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "bf66535f9479c58f",
+    "hash": "9b973f245a56bf89",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -3203,10 +3203,10 @@
   },
   "warframe": {
    "latest": {
-    "kind": "news",
-    "title": "Android Mouse & Keyboard Support",
-    "ts": 1797526800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229605945417809"
+    "kind": "hotfix",
+    "title": "Tau: Hotfix 45.0.4",
+    "ts": 1797555478,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583287175896764557"
    },
    "titles": [
     [
@@ -3248,6 +3248,10 @@
     [
      "android mouse keyboard support",
      1797541752
+    ],
+    [
+     "tau hotfix 45 0 4",
+     1797555478
     ]
    ]
   },
@@ -3529,7 +3533,9 @@
     "670636273800579592",
     "t1797402608",
     "670636273800579324",
-    "t1797404409"
+    "t1797404409",
+    "478108116433502225",
+    "t1797545892"
    ],
    "since": 1796554793
   },
@@ -3760,7 +3766,9 @@
     "717923436320522893",
     "t1796310893",
     "717923436320522602",
-    "t1796238762"
+    "t1796238762",
+    "662755701940027873",
+    "t1797547433"
    ],
    "since": 1796554793
   },
@@ -4654,7 +4662,9 @@
     "703286102818032608",
     "t1796162707",
     "703286737531571515",
-    "t1796756888"
+    "t1796756888",
+    "204514440888975457",
+    "t1797547710"
    ],
    "since": 1796554793
   },
@@ -4991,9 +5001,6 @@
    "since": 1796554793
   },
   "poe/feed/3f2f2d4f33": {
-   "error": "HTTP 403 for https://www.pathofexile.com/news/rss",
-   "failing_since": "2026-12-17T21:08Z",
-   "fails": 1,
    "seen": [
     "https://www.pathofexile.com/forum/view-thread/4016748",
     "https://www.pathofexile.com/forum/view-thread/4016267",
@@ -5011,9 +5018,6 @@
    "since": 1796554793
   },
   "poe/scrape/2c80988e49": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/patch-notes",
-   "failing_since": "2026-12-17T21:08Z",
-   "fails": 1,
    "seen": [
     "4021247",
     "4019056",
@@ -5033,9 +5037,6 @@
    "since": 1796554793
   },
   "poe2/scrape/5bd61696a0": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2211",
-   "failing_since": "2026-12-17T21:08Z",
-   "fails": 1,
    "seen": [
     "4022314",
     "4022238",
@@ -5054,9 +5055,6 @@
    "since": 1796554793
   },
   "poe2/scrape/aaa5de6a40": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2212",
-   "failing_since": "2026-12-17T21:08Z",
-   "fails": 1,
    "seen": [
     "4016665",
     "4013657",
@@ -5857,7 +5855,8 @@
     "45-0-0:update 45 tau",
     "45-0-1:tau hotfix 45 0 1",
     "45-0-2:tau hotfix 45 0 2 2 1",
-    "45-0-3:tau hotfix 45 0 3"
+    "45-0-3:tau hotfix 45 0 3",
+    "45-0-4:tau hotfix 45 0 4"
    ],
    "since": 1796554793
   },
