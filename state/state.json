@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "2f5f6f61ce73af88",
+    "hash": "42b4999d972496b8",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "9b973f245a56bf89",
+    "hash": "511e4d82530bef20",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -157,11 +157,11 @@
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "f981a04126f4bc8a",
+    "hash": "be2693f869228d02",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "64d9ea51505472be",
+    "hash": "0e7d19e34d94a6a4",
     "message": "1579143003765866628"
    }
   }
@@ -1994,9 +1994,9 @@
   "mecha-break": {
    "latest": {
     "kind": "patch",
-    "title": "Dev Update | A Look Ahead at Season 7",
-    "ts": 1796713210,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579907358564425870"
+    "title": "Mecha BREAK Season 6 Settlement Announcement",
+    "ts": 1797566404,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583370569968124026"
    },
    "titles": [
     [
@@ -2006,6 +2006,10 @@
     [
      "dev update a look ahead at season 7",
      1796749662
+    ],
+    [
+     "mecha break season 6 settlement announcement",
+     1797575359
     ]
    ]
   },
@@ -2978,9 +2982,9 @@
   "the-first-descendant": {
    "latest": {
     "kind": "hotfix",
-    "title": "The First Descendant Hotfix 1.4.12b",
-    "ts": 1797502289,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583068503383212075"
+    "title": "The First Descendant Hotfix 1.4.12c",
+    "ts": 1797563022,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583370561315414188"
    },
    "titles": [
     [
@@ -3014,6 +3018,10 @@
     [
      "the first descendant hotfix 1 4 12b",
      1797503335
+    ],
+    [
+     "the first descendant hotfix 1 4 12c",
+     1797575359
     ]
    ]
   },
@@ -4788,7 +4796,9 @@
     "708916237065782156",
     "t1796616004",
     "708916237065784534",
-    "t1796713210"
+    "t1796713210",
+    "435323919973482574",
+    "t1797566404"
    ],
    "since": 1796554793
   },
@@ -5625,7 +5635,11 @@
     "234913738898014284",
     "t1797494573",
     "234913738898014318",
-    "t1797502289"
+    "t1797502289",
+    "234913738898014735",
+    "t1797570027",
+    "234913738898014741",
+    "t1797563022"
    ],
    "since": 1796554793
   },
