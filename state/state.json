@@ -145,23 +145,23 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "2ce515a2ee39faf8",
+    "hash": "b15ab8fea7321a0b",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "27099ead6c579737",
+    "hash": "74451d010860e9f8",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "b579c061c4b3085a",
+    "hash": "10e1bc4b58143f23",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "be2693f869228d02",
+    "hash": "db0d3fd10c464028",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "35c4a566b4ec2a55",
+    "hash": "ca3adece7a9f376d",
     "message": "1579143003765866628"
    }
   }
@@ -170,9 +170,9 @@
   "7-days-to-die": {
    "latest": {
     "kind": "patch",
-    "title": "V3.5.0 Stable",
-    "ts": 1796839444,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580463194915348531"
+    "title": "Developer Update: Creator Playtest Feedback & Next Steps",
+    "ts": 1797616959,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583549782469902488"
    },
    "titles": [
     [
@@ -182,6 +182,10 @@
     [
      "v3 5 0 stable",
      1796882185
+    ],
+    [
+     "developer update creator playtest feedback next steps",
+     1797618078
     ]
    ]
   },
@@ -524,9 +528,9 @@
   "battlefield-6": {
    "latest": {
     "kind": "news",
-    "title": "Battlefield 6 - Anticheat Metrics - October",
-    "ts": 1797436833,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812611140128870"
+    "title": "Battlefield 6 - Community Update - Happy Holidays and Happy 2027!",
+    "ts": 1797609600,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583549761737457955"
    },
    "titles": [
     [
@@ -540,6 +544,10 @@
     [
      "battlefield 6 anticheat metrics october",
      1797442313
+    ],
+    [
+     "battlefield 6 community update happy holidays and happy 2027",
+     1797618078
     ]
    ]
   },
@@ -658,14 +666,18 @@
   "civ-7": {
    "latest": {
     "kind": "news",
-    "title": "Save the date: Watch your favorite Civ Creators stream for charity on Dec 19!",
-    "ts": 1797012110,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1581430180822388777"
+    "title": "This Month in Civ: December Update and News Recap",
+    "ts": 1797606518,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583549752107335721"
    },
    "titles": [
     [
      "save the date watch your favorite civ creators stream for charity on dec 19",
      1797112733
+    ],
+    [
+     "this month in civ december update and news recap",
+     1797618078
     ]
    ]
   },
@@ -804,9 +816,9 @@
   "dawn-of-war-4": {
    "latest": {
     "kind": "patch",
-    "title": "Warhammer 40,000: Dawn of War IV – Patch 2",
-    "ts": 1797524067,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583165380002717789"
+    "title": "Dawn of War IV – Development Update",
+    "ts": 1797610416,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583549770440515626"
    },
    "titles": [
     [
@@ -824,6 +836,10 @@
     [
      "warhammer 40 000 dawn of war iv patch 2",
      1797526424
+    ],
+    [
+     "dawn of war iv development update",
+     1797618078
     ]
    ]
   },
@@ -954,9 +970,9 @@
   "diablo-immortal": {
    "latest": {
     "kind": "news",
-    "title": "5.2 New Legendary Gear, Set Items, and Class Balance",
-    "ts": 1797256825,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582069618078650592"
+    "title": "[BUG] Locked Items able to be Salvaged",
+    "ts": 1797611704,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583549774945325190"
    },
    "titles": [
     [
@@ -970,6 +986,10 @@
     [
      "5 2 new legendary gear set items and class balance",
      1797265182
+    ],
+    [
+     "bug locked items able to be salvaged",
+     1797618078
     ]
    ]
   },
@@ -1217,10 +1237,10 @@
   },
   "fallout-76": {
    "latest": {
-    "kind": "event",
-    "title": "Watch the Fallout Season 3 Sneak Peek Trailer",
-    "ts": 1796955501,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581185327840755814"
+    "kind": "news",
+    "title": "Letter From the Directors – 2026 Recap",
+    "ts": 1797610341,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583549767915544618"
    },
    "titles": [
     [
@@ -1238,6 +1258,10 @@
     [
      "watch the fallout season 3 sneak peek trailer",
      1797054354
+    ],
+    [
+     "letter from the directors 2026 recap",
+     1797618078
     ]
    ]
   },
@@ -1261,10 +1285,10 @@
   },
   "fc-27": {
    "latest": {
-    "kind": "news",
-    "title": "Be merry and multiply (your XP)",
-    "ts": 1797232876,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582069597857652928"
+    "kind": "event",
+    "title": "Build for the winter",
+    "ts": 1797617063,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1583549764597846252"
    },
    "titles": [
     [
@@ -1278,6 +1302,14 @@
     [
      "be merry and multiply your xp",
      1797265182
+    ],
+    [
+     "fc 27 roadmap what s coming in season 4 season 5 and beyond",
+     1797618078
+    ],
+    [
+     "build for the winter",
+     1797618078
     ]
    ]
   },
@@ -1477,10 +1509,10 @@
   },
   "gray-zone-warfare": {
    "latest": {
-    "kind": "news",
-    "title": "Share Your Best GZW Clips & Win Alienware Gaming Gear",
-    "ts": 1797530531,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229645975724114"
+    "kind": "event",
+    "title": "What is Gray Zone Warfare in 2027? | Gameplay Trailer",
+    "ts": 1797611333,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583549772235804843"
    },
    "titles": [
     [
@@ -1502,6 +1534,10 @@
     [
      "share your best gzw clips win alienware gaming gear",
      1797541752
+    ],
+    [
+     "what is gray zone warfare in 2027 gameplay trailer",
+     1797618078
     ]
    ]
   },
@@ -2194,6 +2230,10 @@
     [
      "dungeons of gielinor rewards and bosses",
      1797526424
+    ],
+    [
+     "christmas 2026 and native mobile ge notifications",
+     1797618078
     ]
    ]
   },
@@ -2242,6 +2282,20 @@
     [
      "palworld side by side is out now",
      1797339554
+    ]
+   ]
+  },
+  "peak": {
+   "latest": {
+    "kind": "patch",
+    "title": "PEAK Patch 3.2.0: Bookworm badge, clipping fixes and controller tweaks!",
+    "ts": 1797602393,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583549747988533382"
+   },
+   "titles": [
+    [
+     "peak patch 3 2 0 bookworm badge clipping fixes and controller tweaks",
+     1797618078
     ]
    ]
   },
@@ -2433,16 +2487,12 @@
   },
   "rob-run": {
    "latest": {
-    "kind": "news",
-    "title": "We made the finals!",
-    "ts": 1797594884,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583473286170546319"
+    "kind": "patch",
+    "title": "Update",
+    "ts": 1797601061,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583549745979195463"
    },
    "titles": [
-    [
-     "update",
-     1796941701
-    ],
     [
      "hotfix",
      1797054354
@@ -2450,6 +2500,10 @@
     [
      "we made the finals",
      1797599848
+    ],
+    [
+     "update",
+     1797618078
     ]
    ]
   },
@@ -3356,9 +3410,9 @@
   "world-of-warships": {
    "latest": {
     "kind": "news",
-    "title": "Don't forget to join Secret Santa!",
-    "ts": 1797352331,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582645805368475739"
+    "title": "Happy Shipmas! Premium Account, Tech Tree Discounts, & More",
+    "ts": 1797608741,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583549754464403639"
    },
    "titles": [
     [
@@ -3380,15 +3434,19 @@
     [
      "don t forget to join secret santa",
      1797402559
+    ],
+    [
+     "happy shipmas premium account tech tree discounts more",
+     1797618078
     ]
    ]
   },
   "wow": {
    "latest": {
     "kind": "event",
-    "title": "Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out",
-    "ts": 1797530400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229637008298035"
+    "title": "WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in Wo…",
+    "ts": 1797616800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583549781085519974"
    },
    "titles": [
     [
@@ -3450,6 +3508,10 @@
     [
      "complete your wow midnight season 2 tasks before time runs out",
      1797541752
+    ],
+    [
+     "wow forever hardcore ruleset goes live february 4 midnight season 2 wrap up eclipse update and more in wow weekly",
+     1797618078
     ]
    ]
   },
@@ -3484,7 +3546,9 @@
     "689775938650508619",
     "t1796759037",
     "715672270074282079",
-    "t1796839444"
+    "t1796839444",
+    "553543412010189339",
+    "t1797616959"
    ],
    "since": 1796554793
   },
@@ -3737,7 +3801,9 @@
     "737064457493022901",
     "t1797351883",
     "737064457493022806",
-    "t1797436833"
+    "t1797436833",
+    "448834719639929214",
+    "t1797609600"
    ],
    "since": 1796554793
   },
@@ -3808,7 +3874,9 @@
     "717923436320522602",
     "t1796238762",
     "662755701940027873",
-    "t1797547433"
+    "t1797547433",
+    "672888707941925417",
+    "t1797613236"
    ],
    "since": 1796554793
   },
@@ -3841,7 +3909,9 @@
     "762960796751757716",
     "t1797530536",
     "708917504969277598",
-    "t1797530535"
+    "t1797530535",
+    "762960796751757718",
+    "t1797606518"
    ],
    "since": 1796554793
   },
@@ -3947,7 +4017,9 @@
     "689776572217950998",
     "t1796920008",
     "592949910321496477",
-    "t1797524067"
+    "t1797524067",
+    "592949910321496756",
+    "t1797610416"
    ],
    "since": 1796554793
   },
@@ -4076,7 +4148,8 @@
     "us.forums.blizzard.com-topic-15882",
     "us.forums.blizzard.com-topic-15818",
     "us.forums.blizzard.com-topic-15807",
-    "us.forums.blizzard.com-topic-16313"
+    "us.forums.blizzard.com-topic-16313",
+    "us.forums.blizzard.com-topic-16393"
    ],
    "since": 1796554793
   },
@@ -4170,7 +4243,9 @@
     "687524796634759180",
     "t1796811224",
     "687524885344290761",
-    "t1797344642"
+    "t1797344642",
+    "562550611789218347",
+    "t1797607132"
    ],
    "since": 1796554793
   },
@@ -4205,7 +4280,9 @@
     "729183157176239966",
     "t1797272026",
     "671762808035082497",
-    "t1797438245"
+    "t1797438245",
+    "661629802033185338",
+    "t1797608339"
    ],
    "since": 1796554793
   },
@@ -4263,7 +4340,9 @@
     "668384473988989590",
     "t1796910432",
     "668384473988989743",
-    "t1796955501"
+    "t1796955501",
+    "435323919973482996",
+    "t1797610341"
    ],
    "since": 1796554793
   },
@@ -4291,7 +4370,11 @@
     "562549970963531371",
     "t1797232876",
     "296838234821886187",
-    "t1797506618"
+    "t1797506618",
+    "296838234821886440",
+    "t1797609619",
+    "296838234821886436",
+    "t1797617063"
    ],
    "since": 1796554793
   },
@@ -4441,7 +4524,9 @@
     "385784326414926166",
     "t1797534057",
     "385784326414926235",
-    "t1797530531"
+    "t1797530531",
+    "385784326414926393",
+    "t1797611333"
    ],
    "since": 1796554793
   },
@@ -4778,7 +4863,9 @@
   "manor-lords/steam/1363080": {
    "seen": [
     "654873763323578422",
-    "t1797347372"
+    "t1797347372",
+    "683020539207355790",
+    "t1797611402"
    ],
    "since": 1796554793
   },
@@ -4982,7 +5069,8 @@
     "https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1",
     "https://secure.runescape.com/m=news/membership-weekend-new-and-returning-players?oldschool=1",
     "https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
-    "https://secure.runescape.com/m=news/christmas-2026-amp-native-mobile-ge-notifications?oldschool=1"
+    "https://secure.runescape.com/m=news/christmas-2026-amp-native-mobile-ge-notifications?oldschool=1",
+    "https://secure.runescape.com/m=news/christmas-2026-and-native-mobile-ge-notifications?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -5033,7 +5121,10 @@
    "since": 1796554793
   },
   "peak/steam/3527290": {
-   "seen": [],
+   "seen": [
+    "711168758665709741",
+    "t1797602393"
+   ],
    "since": 1796554793
   },
   "phantom-blade-zero/steam/4115450": {
@@ -5140,7 +5231,9 @@
     "711168758665708862",
     "t1797020326",
     "711168758665709393",
-    "t1797259313"
+    "t1797259313",
+    "762960796751757924",
+    "t1797617077"
    ],
    "since": 1796554793
   },
@@ -5261,7 +5354,9 @@
     "717924069889018095",
     "t1797530563",
     "398169224348959285",
-    "t1797594884"
+    "t1797594884",
+    "398169224348959297",
+    "t1797601061"
    ],
    "since": 1796554793
   },
@@ -5495,9 +5590,6 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
-   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
-   "failing_since": "2026-12-18T13:17Z",
-   "fails": 1,
    "seen": [
     "21429",
     "21351",
@@ -5881,7 +5973,9 @@
     "767464395378786837",
     "t1797586348",
     "767464395378786851",
-    "t1797597140"
+    "t1797597140",
+    "767464395378786817",
+    "t1797602469"
    ],
    "since": 1796554793
   },
@@ -6003,7 +6097,9 @@
     "561424071056689302",
     "t1797352331",
     "295712334915043675",
-    "t1797518818"
+    "t1797518818",
+    "295712334915043906",
+    "t1797608741"
    ],
    "since": 1796554793
   },
@@ -6053,7 +6149,8 @@
     "24315750:The Festive Feast of Winter Veil Fun Has Begun!",
     "24319210:The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
     "24315650:WoW Holiday Savings Await: Get Up to 50% off Midnight™ and More Through January 5",
-    "24315651:Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out"
+    "24315651:Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out",
+    "24319213:WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in WoW Weekly"
    ],
    "since": 1796554793
   },
