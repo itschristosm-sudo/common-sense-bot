@@ -141,19 +141,19 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "ac5d051e1880d64c",
+    "hash": "89d426dd04cd07f1",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "42b4999d972496b8",
+    "hash": "2ce515a2ee39faf8",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "511e4d82530bef20",
+    "hash": "27099ead6c579737",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "295b558a7d62bdda",
+    "hash": "b579c061c4b3085a",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "0e7d19e34d94a6a4",
+    "hash": "35c4a566b4ec2a55",
     "message": "1579143003765866628"
    }
   }
@@ -474,14 +474,18 @@
   "arena-breakout": {
    "latest": {
     "kind": "event",
-    "title": "Dev Log: The Test Server Is live!",
-    "ts": 1796382387,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579142641294246050"
+    "title": "Dev Log: Inside the S8 Closed Beta",
+    "ts": 1797596227,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583473289408548915"
    },
    "titles": [
     [
      "dev log the test server is live",
      1796554820
+    ],
+    [
+     "dev log inside the s8 closed beta",
+     1797599848
     ]
    ]
   },
@@ -825,15 +829,19 @@
   },
   "dayz": {
    "latest": {
-    "kind": "event",
-    "title": "DayZ Christmas 2026",
-    "ts": 1797254597,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582069616954318962"
+    "kind": "news",
+    "title": "DayZ Badlands | Post-Release Dev Blog (Week 00) | The Music of Nasdara",
+    "ts": 1797592830,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583473283876130908"
    },
    "titles": [
     [
      "dayz christmas 2026",
      1797265182
+    ],
+    [
+     "dayz badlands post release dev blog week 00 the music of nasdara",
+     1797599848
     ]
    ]
   },
@@ -1275,10 +1283,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "event",
-    "title": "Save 60% on the Complete Edition and Dawntrail for a Limited Time!",
-    "ts": 1797530400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229627453804546"
+    "kind": "patch",
+    "title": "Companion App Updated (Dec. 18)",
+    "ts": 1797589500,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583473274866770063"
    },
    "titles": [
     [
@@ -1352,6 +1360,14 @@
     [
      "save 60 on the complete edition and dawntrail for a limited time",
      1797541752
+    ],
+    [
+     "companion app emergency maintenance dec 18",
+     1797599848
+    ],
+    [
+     "companion app updated dec 18",
+     1797599848
     ]
    ]
   },
@@ -2096,9 +2112,9 @@
   "once-human": {
    "latest": {
     "kind": "patch",
-    "title": "3.2.3 Bug Fixes (December 17)",
-    "ts": 1797495941,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583068491362341029"
+    "title": "3.2.3 Bug Fixes (December 18)",
+    "ts": 1797587218,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583473277630939269"
    },
    "titles": [
     [
@@ -2140,6 +2156,10 @@
     [
      "3 2 3 bug fixes december 17",
      1797503335
+    ],
+    [
+     "3 2 3 bug fixes december 18",
+     1797599848
     ]
    ]
   },
@@ -2413,10 +2433,10 @@
   },
   "rob-run": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfix",
-    "ts": 1796989184,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1581185362204557453"
+    "kind": "news",
+    "title": "We made the finals!",
+    "ts": 1797594884,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583473286170546319"
    },
    "titles": [
     [
@@ -2426,6 +2446,10 @@
     [
      "hotfix",
      1797054354
+    ],
+    [
+     "we made the finals",
+     1797599848
     ]
    ]
   },
@@ -3178,9 +3202,9 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.63.0.15",
-    "ts": 1797516148,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583165368078438491"
+    "title": "Update 2.63.0.21",
+    "ts": 1797597140,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583473295997800509"
    },
    "titles": [
     [
@@ -3206,6 +3230,10 @@
     [
      "update 2 63 0 15",
      1797526424
+    ],
+    [
+     "update 2 63 0 21",
+     1797599848
     ]
    ]
   },
@@ -3582,7 +3610,9 @@
     "716798261583677528",
     "t1797501607",
     "704413905342955997",
-    "t1797503770"
+    "t1797503770",
+    "704413905342956003",
+    "t1797588726"
    ],
    "since": 1796554793
   },
@@ -3654,7 +3684,9 @@
     "706664437252097164",
     "t1796382387",
     "694280171836932157",
-    "t1796823302"
+    "t1796823302",
+    "618845604788830769",
+    "t1797596227"
    ],
    "since": 1796554793
   },
@@ -3926,7 +3958,9 @@
     "712294570355853252",
     "t1797254597",
     "680770007290872385",
-    "t1797530756"
+    "t1797530756",
+    "233787838991172079",
+    "t1797592830"
    ],
    "since": 1796554793
   },
@@ -4307,7 +4341,9 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/0fbf294ef964b39ad28fdcecbe89a79e89ea5a4e",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/0e1a292353cd47cdbeac4f9ef26b06d10ca45fdd",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/a355ca071d6a7faaa52a1d35decd306b7c427494",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b91aee555c59ca6274eee22e3275f1135d936cd1"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b91aee555c59ca6274eee22e3275f1135d936cd1",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/575d3817adcc7cc00e99cb20caf4c937b4a8b935",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/e136efd7d402e9ffaf9b6965c217bfed2cde6b2b"
    ],
    "since": 1796554793
   },
@@ -4646,7 +4682,9 @@
     "649244263790413494",
     "t1797347383",
     "649244263790413770",
-    "t1797532256"
+    "t1797532256",
+    "649244263790413475",
+    "t1797597499"
    ],
    "since": 1796554793
   },
@@ -4917,7 +4955,9 @@
     "233787838991171669",
     "t1797491688",
     "233787838991171678",
-    "t1797495941"
+    "t1797495941",
+    "233787838991172061",
+    "t1797587218"
    ],
    "since": 1796554793
   },
@@ -4941,7 +4981,8 @@
     "https://secure.runescape.com/m=news/community-spotlight-gothosrs?oldschool=1",
     "https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1",
     "https://secure.runescape.com/m=news/membership-weekend-new-and-returning-players?oldschool=1",
-    "https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1"
+    "https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+    "https://secure.runescape.com/m=news/christmas-2026-amp-native-mobile-ge-notifications?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -4996,7 +5037,10 @@
    "since": 1796554793
   },
   "phantom-blade-zero/steam/4115450": {
-   "seen": [],
+   "seen": [
+    "295712334915043834",
+    "t1797589081"
+   ],
    "since": 1796554793
   },
   "phasmophobia/steam/739630": {
@@ -5215,7 +5259,9 @@
     "717924069889016697",
     "t1796989184",
     "717924069889018095",
-    "t1797530563"
+    "t1797530563",
+    "398169224348959285",
+    "t1797594884"
    ],
    "since": 1796554793
   },
@@ -5449,6 +5495,9 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
+   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
+   "failing_since": "2026-12-18T13:17Z",
+   "fails": 1,
    "seen": [
     "21429",
     "21351",
@@ -5540,7 +5589,9 @@
     "677391786182705901",
     "t1796994205",
     "759583093144158545",
-    "t1797530867"
+    "t1797530867",
+    "759583093144158780",
+    "t1797599173"
    ],
    "since": 1796554793
   },
@@ -5692,7 +5743,9 @@
     "706665159038337554",
     "t1796914929",
     "706665159038339268",
-    "t1797433232"
+    "t1797433232",
+    "732561499267006665",
+    "t1797587974"
    ],
    "since": 1796554793
   },
@@ -5822,7 +5875,13 @@
     "767464395378786390",
     "t1797505774",
     "767464395378786627",
-    "t1797516148"
+    "t1797516148",
+    "767464395378786676",
+    "t1797591929",
+    "767464395378786837",
+    "t1797586348",
+    "767464395378786851",
+    "t1797597140"
    ],
    "since": 1796554793
   },
