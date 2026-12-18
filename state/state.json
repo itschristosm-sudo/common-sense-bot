@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "b15ab8fea7321a0b",
+    "hash": "a690c1209b7ca041",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "74451d010860e9f8",
+    "hash": "91078601d507da99",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "ca3adece7a9f376d",
+    "hash": "c021419c79db9c51",
     "message": "1579143003765866628"
    }
   }
@@ -191,10 +191,10 @@
   },
   "abiotic-factor": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfix v.1.6.0.33428",
-    "ts": 1796852331,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1580463213076549743"
+    "kind": "news",
+    "title": "Peer Review #23",
+    "ts": 1797627974,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583610826235846776"
    },
    "titles": [
     [
@@ -204,15 +204,19 @@
     [
      "hotfix v 1 6 0 33428",
      1796882185
+    ],
+    [
+     "peer review 23",
+     1797632640
     ]
    ]
   },
   "aion-2": {
    "latest": {
     "kind": "news",
-    "title": "[Notice] EU Server Performance | December 16",
-    "ts": 1797478778,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583068473519509548"
+    "title": "[Notice] December 23 (Wed) Update Preview",
+    "ts": 1797624013,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583610820783247533"
    },
    "titles": [
     [
@@ -322,6 +326,10 @@
     [
      "notice 2026 holiday new year celebration coupon",
      1797526424
+    ],
+    [
+     "notice december 23 wed update preview",
+     1797632640
     ]
    ]
   },
@@ -598,14 +606,18 @@
   "borderlands-4": {
    "latest": {
     "kind": "news",
-    "title": "The Mercenary Day Slay Ride is here!",
-    "ts": 1797526849,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229612924608665"
+    "title": "THIS MONTH ON KAIROS",
+    "ts": 1797627967,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583610823513874523"
    },
    "titles": [
     [
      "the mercenary day slay ride is here",
      1797541752
+    ],
+    [
+     "this month on kairos",
+     1797632640
     ]
    ]
   },
@@ -3444,9 +3456,9 @@
   "wow": {
    "latest": {
     "kind": "event",
-    "title": "WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in Wo…",
+    "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly",
     "ts": 1797616800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583549781085519974"
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583610814676475966"
    },
    "titles": [
     [
@@ -3512,6 +3524,10 @@
     [
      "wow forever hardcore ruleset goes live february 4 midnight season 2 wrap up eclipse update and more in wow weekly",
      1797618078
+    ],
+    [
+     "wow forever hardcore ruleset midnight season 2 eclipse update and more in wow weekly",
+     1797632640
     ]
    ]
   },
@@ -3557,7 +3573,9 @@
     "705538537345255421",
     "t1796666532",
     "705538537345256127",
-    "t1796852331"
+    "t1796852331",
+    "693154271938480029",
+    "t1797627974"
    ],
    "since": 1796554793
   },
@@ -3635,7 +3653,9 @@
     "670636273800579324",
     "t1797404409",
     "478108116433502225",
-    "t1797545892"
+    "t1797545892",
+    "478108116433502848",
+    "t1797624013"
    ],
    "since": 1796554793
   },
@@ -3856,7 +3876,9 @@
     "717924704224018995",
     "t1797528670",
     "717924704224018971",
-    "t1797526849"
+    "t1797526849",
+    "431946223142830699",
+    "t1797627967"
    ],
    "since": 1796554793
   },
@@ -4641,7 +4663,8 @@
     "24315645",
     "24316976",
     "24304163",
-    "24309582"
+    "24309582",
+    "24317871"
    ],
    "since": 1796554793
   },
@@ -6150,7 +6173,8 @@
     "24319210:The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
     "24315650:WoW Holiday Savings Await: Get Up to 50% off Midnight™ and More Through January 5",
     "24315651:Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out",
-    "24319213:WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in WoW Weekly"
+    "24319213:WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in WoW Weekly",
+    "24319213:WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly"
    ],
    "since": 1796554793
   },
