@@ -153,11 +153,11 @@
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "10e1bc4b58143f23",
+    "hash": "b9b3a4fefbaea30a",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "db0d3fd10c464028",
+    "hash": "51ec846287f0fe8e",
     "message": "1579143002285285513"
    },
    "survival": {
@@ -682,9 +682,9 @@
   "civ-7": {
    "latest": {
     "kind": "news",
-    "title": "This Month in Civ: December Update and News Recap",
-    "ts": 1797606518,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583549752107335721"
+    "title": "Watch Civ creators stream for charity during CivGive, happening now!",
+    "ts": 1797692428,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583911260892958782"
    },
    "titles": [
     [
@@ -694,6 +694,10 @@
     [
      "this month in civ december update and news recap",
      1797618078
+    ],
+    [
+     "watch civ creators stream for charity during civgive happening now",
+     1797704271
     ]
    ]
   },
@@ -1469,10 +1473,10 @@
   },
   "forza-horizon-6": {
    "latest": {
-    "kind": "event",
-    "title": "The Toyota 4Runner TRD Pro is Coming to Town!",
-    "ts": 1797521423,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1583165377452445717"
+    "kind": "news",
+    "title": "Forza Dev Talk: Discover Okinawa, New Customization Features and More",
+    "ts": 1797703256,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1583911266496290937"
    },
    "titles": [
     [
@@ -1494,6 +1498,10 @@
     [
      "the toyota 4runner trd pro is coming to town",
      1797526424
+    ],
+    [
+     "forza dev talk discover okinawa new customization features and more",
+     1797704271
     ]
    ]
   },
@@ -3979,7 +3987,9 @@
     "708917504969277598",
     "t1797530535",
     "762960796751757718",
-    "t1797606518"
+    "t1797606518",
+    "762960796751757759",
+    "t1797692428"
    ],
    "since": 1796554793
   },
@@ -4335,7 +4345,9 @@
     "681895385810077237",
     "t1797264049",
     "681895385810077590",
-    "t1797358207"
+    "t1797358207",
+    "767464395378786871",
+    "t1797696052"
    ],
    "since": 1796554793
   },
@@ -4548,7 +4560,9 @@
     "702160837624726117",
     "t1797521423",
     "364392227660628387",
-    "t1797541434"
+    "t1797541434",
+    "364392227660628558",
+    "t1797703256"
    ],
    "since": 1796554793
   },
@@ -5665,9 +5679,6 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
-   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
-   "failing_since": "2026-12-19T14:02Z",
-   "fails": 1,
    "seen": [
     "21429",
     "21351",
