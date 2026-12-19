@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "c34ccf9d78706f56",
+    "hash": "75f8a15e98bf4015",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "91078601d507da99",
+    "hash": "2f3b2cd44cc59f88",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -2145,11 +2145,17 @@
   },
   "naraka": {
    "latest": {
-    "kind": "patch",
-    "title": "NARAKA： BLADEPOINT Update – December 3rd, 2026",
-    "ts": 1796225195,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1579164555005792520"
-   }
+    "kind": "major",
+    "title": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
+    "ts": 1797674423,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583846898698289288"
+   },
+   "titles": [
+    [
+     "claim 8 crates to open up to 3 cosmetics naraka fest 2026",
+     1797688926
+    ]
+   ]
   },
   "nba-2k27": {
    "latest": {
@@ -3452,9 +3458,9 @@
   "world-of-warships": {
    "latest": {
     "kind": "news",
-    "title": "Happy Shipmas! Premium Account, Tech Tree Discounts, & More",
-    "ts": 1797608741,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583549754464403639"
+    "title": "Weekend Highlights | 15.11 #3",
+    "ts": 1797678034,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583846907157946400"
    },
    "titles": [
     [
@@ -3480,6 +3486,10 @@
     [
      "happy shipmas premium account tech tree discounts more",
      1797618078
+    ],
+    [
+     "weekend highlights 15 11 3",
+     1797688926
     ]
    ]
   },
@@ -3563,15 +3573,19 @@
   },
   "wuthering-waves": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Wuthering Waves Version 4.0 Update Maintenance Notice",
-    "ts": 1797300000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381567160877238"
+    "kind": "patch",
+    "title": "Wuthering Waves Update Content | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Planned for Release on…",
+    "ts": 1797674400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583846896542163087"
    },
    "titles": [
     [
      "wuthering waves version 4 0 update maintenance notice",
      1797339554
+    ],
+    [
+     "wuthering waves update content version 4 0 homebound into twilight scars and all planned for release on december 22nd ut",
+     1797688926
     ]
    ]
   },
@@ -5053,7 +5067,9 @@
     "715671636505791962",
     "t1796736124",
     "683021172777945118",
-    "t1797334731"
+    "t1797334731",
+    "202262643144131170",
+    "t1797674423"
    ],
    "since": 1796554793
   },
@@ -5649,6 +5665,9 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
+   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
+   "failing_since": "2026-12-19T14:02Z",
+   "fails": 1,
    "seen": [
     "21429",
     "21351",
@@ -6163,7 +6182,9 @@
     "295712334915043675",
     "t1797518818",
     "295712334915043906",
-    "t1797608741"
+    "t1797608741",
+    "295712334915043872",
+    "t1797678034"
    ],
    "since": 1796554793
   },
@@ -6234,7 +6255,8 @@
     "5023",
     "4973",
     "4819",
-    "5930"
+    "5930",
+    "6015"
    ],
    "since": 1796554793
   },
