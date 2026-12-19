@@ -141,11 +141,11 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "89d426dd04cd07f1",
+    "hash": "556f0cfedab61bcc",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "a690c1209b7ca041",
+    "hash": "c34ccf9d78706f56",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -2522,9 +2522,9 @@
   "roblox": {
    "latest": {
     "kind": "news",
-    "title": "[Beta] Game Server APIs for Team Test and Team Create",
-    "ts": 1797469520,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1582963018772259061"
+    "title": "Weekly Recap: December 14 – 18, 2026",
+    "ts": 1797634103,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1583659811529031773"
    },
    "titles": [
     [
@@ -2666,6 +2666,14 @@
     [
      "early access improved navigation better pathfinding for npcs of every size",
      1797503335
+    ],
+    [
+     "early access program headless roblox studio mcp",
+     1797644321
+    ],
+    [
+     "weekly recap december 14 18 2026",
+     1797644321
     ]
    ]
   },
@@ -2920,6 +2928,20 @@
     [
      "squad hotfix 10 7 1 release notes",
      1797463978
+    ]
+   ]
+  },
+  "star-citizen": {
+   "latest": {
+    "kind": "patch",
+    "title": "Star Citizen Alpha 5.0",
+    "ts": 1797644321,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583659810073739276"
+   },
+   "titles": [
+    [
+     "star citizen alpha 5 0",
+     1797644321
     ]
    ]
   },
@@ -5431,7 +5453,9 @@
     "devforum.roblox.com-topic-5035761",
     "devforum.roblox.com-topic-5035788",
     "devforum.roblox.com-topic-5035325",
-    "devforum.roblox.com-topic-5035446"
+    "devforum.roblox.com-topic-5035446",
+    "devforum.roblox.com-topic-5038555",
+    "devforum.roblox.com-topic-5038569"
    ],
    "since": 1796554793
   },
@@ -5625,7 +5649,8 @@
     "20934",
     "20899",
     "20852",
-    "20777"
+    "20777",
+    "21486"
    ],
    "since": 1796554793
   },
@@ -6174,7 +6199,8 @@
     "24315650:WoW Holiday Savings Await: Get Up to 50% off Midnight™ and More Through January 5",
     "24315651:Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out",
     "24319213:WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in WoW Weekly",
-    "24319213:WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly"
+    "24319213:WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly",
+    "24315290:WoW Holiday Build-a-Bundle: Pick Your Ride, Pick Your Pals"
    ],
    "since": 1796554793
   },
