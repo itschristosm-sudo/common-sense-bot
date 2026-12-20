@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "75f8a15e98bf4015",
+    "hash": "e692eba8a0887360",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "2f3b2cd44cc59f88",
+    "hash": "b72111be4285f23b",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -905,15 +905,19 @@
   },
   "deadlock": {
    "latest": {
-    "kind": "patch",
-    "title": "Holiday Greetings from NYC",
-    "ts": 1796934201,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1580913798569787554"
+    "kind": "hotfix",
+    "title": "Street Brawl Hotfix - 12-19-2026",
+    "ts": 1797742073,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584090345371734169"
    },
    "titles": [
     [
      "holiday greetings from nyc",
      1796989610
+    ],
+    [
+     "street brawl hotfix 12 19 2026",
+     1797746969
     ]
    ]
   },
@@ -1339,10 +1343,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "patch",
-    "title": "Companion App Updated (Dec. 18)",
-    "ts": 1797589500,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583473274866770063"
+    "kind": "maintenance",
+    "title": "Account Management System Maintenance (Dec. 21)",
+    "ts": 1797742800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584090349431689280"
    },
    "titles": [
     [
@@ -1424,6 +1428,10 @@
     [
      "companion app updated dec 18",
      1797599848
+    ],
+    [
+     "account management system maintenance dec 21",
+     1797746969
     ]
    ]
   },
@@ -4132,7 +4140,9 @@
     "680768104678034212",
     "t1796052223",
     "708916870625886389",
-    "t1796934201"
+    "t1796934201",
+    "448834719639929802",
+    "t1797742073"
    ],
    "since": 1796554793
   },
@@ -4508,7 +4518,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/a355ca071d6a7faaa52a1d35decd306b7c427494",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b91aee555c59ca6274eee22e3275f1135d936cd1",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/575d3817adcc7cc00e99cb20caf4c937b4a8b935",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/e136efd7d402e9ffaf9b6965c217bfed2cde6b2b"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/e136efd7d402e9ffaf9b6965c217bfed2cde6b2b",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/2ef0fba41f8caf096c41076364ea37e060fb1266"
    ],
    "since": 1796554793
   },
