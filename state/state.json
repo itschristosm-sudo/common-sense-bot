@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "e692eba8a0887360",
+    "hash": "f5a5c592d13a7248",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -3013,10 +3013,10 @@
   },
   "swtor": {
    "latest": {
-    "kind": "patch",
-    "title": "Game Update 8.0a Patch Notes",
-    "ts": 1797532679,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229659292766241"
+    "kind": "news",
+    "title": "A Letter from Keith Kanneg, celebrating SWTOR’s 15th Anniverary",
+    "ts": 1797785939,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584264729470439547"
    },
    "titles": [
     [
@@ -3046,6 +3046,10 @@
     [
      "game update 8 0a patch notes",
      1797541752
+    ],
+    [
+     "a letter from keith kanneg celebrating swtor s 15th anniverary",
+     1797788545
     ]
    ]
   },
@@ -5773,7 +5777,9 @@
     "448834719639929157",
     "t1797517397",
     "448834719639929228",
-    "t1797532679"
+    "t1797532679",
+    "448834719639930022",
+    "t1797785939"
    ],
    "since": 1796554793
   },
@@ -6162,7 +6168,9 @@
   "witcher-3/steam/292030": {
    "seen": [
     "737064457493021251",
-    "t1796952277"
+    "t1796952277",
+    "448834719639929615",
+    "t1797775256"
    ],
    "since": 1796554793
   },
