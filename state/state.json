@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "f1925eec985a8270",
+    "hash": "69792c70df03c10e",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -335,10 +335,10 @@
   },
   "aion-classic": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Weekly Maintenance – December 15, 2026",
-    "ts": 1796925512,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381526061162679"
+    "kind": "news",
+    "title": "Shop Closure and Refund Notice",
+    "ts": 1797373915,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584718998464106668"
    },
    "titles": [
     [
@@ -348,6 +348,10 @@
     [
      "weekly maintenance december 15 2026",
      1797339554
+    ],
+    [
+     "shop closure and refund notice",
+     1797896850
     ]
    ]
   },
@@ -1377,10 +1381,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "news",
-    "title": "Letter from the Producer LIVE Part XCIV Digest Released",
-    "ts": 1797840000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584619027739709491"
+    "kind": "event",
+    "title": "Save 60% on the Complete Edition and Dawntrail for a Limited Time (New Sales Added!)",
+    "ts": 1797876000,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584719020836389056"
    },
    "titles": [
     [
@@ -1470,6 +1474,10 @@
     [
      "letter from the producer live part xciv digest released",
      1797873013
+    ],
+    [
+     "save 60 on the complete edition and dawntrail for a limited time new sales added",
+     1797896850
     ]
    ]
   },
@@ -1971,10 +1979,10 @@
   },
   "lineage-2": {
    "latest": {
-    "kind": "event",
-    "title": "Lineage II Origin Launches January 26, 2027",
-    "ts": 1797541061,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229673326772226"
+    "kind": "maintenance",
+    "title": "Maintenance | Dec. 22",
+    "ts": 1797896409,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584719040876650507"
    },
    "titles": [
     [
@@ -1988,6 +1996,10 @@
     [
      "lineage ii origin launches january 26 2027",
      1797541752
+    ],
+    [
+     "maintenance dec 22",
+     1797896850
     ]
    ]
   },
@@ -2011,10 +2023,10 @@
   },
   "lost-ark": {
    "latest": {
-    "kind": "patch",
-    "title": "Crit the Halls - December Update",
-    "ts": 1797354470,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582645819322929337"
+    "kind": "news",
+    "title": "Lost Ark Transition: Key Dates and What to Expect",
+    "ts": 1797880966,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584719032769319005"
    },
    "titles": [
     [
@@ -2024,6 +2036,10 @@
     [
      "crit the halls december update",
      1797402559
+    ],
+    [
+     "lost ark transition key dates and what to expect",
+     1797896850
     ]
    ]
   },
@@ -3836,7 +3852,10 @@
     "6acd70d9e6bf57144768a900",
     "6b1731e7b1ebb5562b9445e9",
     "6b1ae8489ce50b2224f3e4ee",
-    "6b1aea5a2bec3fc7050754dc"
+    "6b1aea5a2bec3fc7050754dc",
+    "6b1b001b5cb0d2caf9a67340",
+    "6b1aef2b0356aac619b9193a",
+    "6b21bfdc0356aac619b91967"
    ],
    "since": 1796554793
   },
@@ -4459,7 +4478,9 @@
     "676266407665598651",
     "t1797415220",
     "676266407665599092",
-    "t1797458541"
+    "t1797458541",
+    "272068436871349837",
+    "t1797880579"
    ],
    "since": 1796554793
   },
@@ -4612,7 +4633,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/662d519124b3bfeba526bedaf6c2a4919a762aa1",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e7bcf025860a60696723d28b74f6de2f0bbf4a22",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/a6679b8ce441624e57421a2f6ddcc1b8b22acf5d",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/3a27623bf16489d755ff91f62b9c52eec428e301"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/3a27623bf16489d755ff91f62b9c52eec428e301",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/b73c579428236720ec6b5ef6ce4014c735fdc170"
    ],
    "since": 1796554793
   },
@@ -5037,7 +5059,8 @@
     "6b173e64ccd0cf6c5c70de74",
     "6b2079a7407f90483185f29e",
     "6b244bd346520b3a68d6b86d",
-    "6b244cc5e8880d69a9324097"
+    "6b244cc5e8880d69a9324097",
+    "6b29b8d93973ff5137cd5223"
    ],
    "since": 1796554793
   },
@@ -5065,7 +5088,9 @@
     "676265139769444133",
     "t1796397420",
     "672888073616362285",
-    "t1797354470"
+    "t1797354470",
+    "670637001287927670",
+    "t1797880966"
    ],
    "since": 1796554793
   },
@@ -5375,6 +5400,9 @@
    "since": 1796554793
   },
   "poe/feed/3f2f2d4f33": {
+   "error": "HTTP 403 for https://www.pathofexile.com/news/rss",
+   "failing_since": "2026-12-21T23:47Z",
+   "fails": 1,
    "seen": [
     "https://www.pathofexile.com/forum/view-thread/4016748",
     "https://www.pathofexile.com/forum/view-thread/4016267",
@@ -5392,6 +5420,9 @@
    "since": 1796554793
   },
   "poe/scrape/2c80988e49": {
+   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/patch-notes",
+   "failing_since": "2026-12-21T23:47Z",
+   "fails": 1,
    "seen": [
     "4021247",
     "4019056",
@@ -5411,6 +5442,9 @@
    "since": 1796554793
   },
   "poe2/scrape/5bd61696a0": {
+   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2211",
+   "failing_since": "2026-12-21T23:47Z",
+   "fails": 1,
    "seen": [
     "4022314",
     "4022238",
@@ -5429,6 +5463,9 @@
    "since": 1796554793
   },
   "poe2/scrape/aaa5de6a40": {
+   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2212",
+   "failing_since": "2026-12-21T23:47Z",
+   "fails": 1,
    "seen": [
     "4016665",
     "4013657",
