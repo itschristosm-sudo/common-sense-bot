@@ -141,15 +141,15 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "556f0cfedab61bcc",
+    "hash": "b12dc2f34fde0d22",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "b5aabdb9612bec86",
+    "hash": "f1925eec985a8270",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "6f007f7d6ca5d3ca",
+    "hash": "f24d7a71a49ae901",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "09e82742294e107a",
+    "hash": "17ba404890ca9088",
     "message": "1579143003765866628"
    }
   }
@@ -540,9 +540,9 @@
   "battlefield-6": {
    "latest": {
     "kind": "news",
-    "title": "Battlefield 6 - Community Update - Happy Holidays and Happy 2027!",
-    "ts": 1797609600,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583549761737457955"
+    "title": "Battlefield 6 - Anticheat Metrics - November",
+    "ts": 1797869042,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584619070928588881"
    },
    "titles": [
     [
@@ -560,6 +560,10 @@
     [
      "battlefield 6 community update happy holidays and happy 2027",
      1797618078
+    ],
+    [
+     "battlefield 6 anticheat metrics november",
+     1797873013
     ]
    ]
   },
@@ -1059,10 +1063,10 @@
   },
   "dune-awakening": {
    "latest": {
-    "kind": "patch",
-    "title": "Dune: Awakening - 1.6.05.0 Patch Notes",
-    "ts": 1797427338,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812594006270004"
+    "kind": "news",
+    "title": "Announcing our next major feature: Companions",
+    "ts": 1797865903,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584619035113427037"
    },
    "titles": [
     [
@@ -1076,15 +1080,23 @@
     [
      "dune awakening 1 6 05 0 patch notes",
      1797442313
+    ],
+    [
+     "dune awakening 1 6 05 1 hotfix",
+     1797873013
+    ],
+    [
+     "announcing our next major feature companions",
+     1797873013
     ]
    ]
   },
   "enlisted": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Maintenance (December 18th, 2026)",
-    "ts": 1797525229,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583165382498455767"
+    "kind": "major",
+    "title": "Welcome to the Frontline",
+    "ts": 1797862785,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584619048514232522"
    },
    "titles": [
     [
@@ -1102,15 +1114,19 @@
     [
      "maintenance december 18th 2026",
      1797526424
+    ],
+    [
+     "welcome to the frontline",
+     1797873013
     ]
    ]
   },
   "enshrouded": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Changelog for Hotfix #9: v1.0.2.5",
-    "ts": 1797344642,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1582645798691147923"
+    "kind": "news",
+    "title": "New Drops - Become the rug in front of the fireplace",
+    "ts": 1797861609,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1584619046136189089"
    },
    "titles": [
     [
@@ -1120,6 +1136,10 @@
     [
      "changelog for hotfix 9 v1 0 2 5",
      1797402559
+    ],
+    [
+     "new drops become the rug in front of the fireplace",
+     1797873013
     ]
    ]
   },
@@ -1263,6 +1283,20 @@
     ]
    ]
   },
+  "factorio": {
+   "latest": {
+    "kind": "patch",
+    "title": "Version 2.1.28 set as stable",
+    "ts": 1797860718,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1584619041325187133"
+   },
+   "titles": [
+    [
+     "version 2 1 28 set as stable",
+     1797873013
+    ]
+   ]
+  },
   "fallout-76": {
    "latest": {
     "kind": "news",
@@ -1343,10 +1377,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Account Management System Maintenance (Dec. 21)",
-    "ts": 1797742800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584090349431689280"
+    "kind": "news",
+    "title": "Letter from the Producer LIVE Part XCIV Digest Released",
+    "ts": 1797840000,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584619027739709491"
    },
    "titles": [
     [
@@ -1432,6 +1466,10 @@
     [
      "account management system maintenance dec 21",
      1797746969
+    ],
+    [
+     "letter from the producer live part xciv digest released",
+     1797873013
     ]
    ]
   },
@@ -1660,14 +1698,18 @@
   "hades-2": {
    "latest": {
     "kind": "news",
-    "title": "See the Hades Art Exhibition!",
-    "ts": 1797296825,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381560798253259"
+    "title": "Happy Holidays from Supergiant!",
+    "ts": 1797870835,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584619075265364060"
    },
    "titles": [
     [
      "see the hades art exhibition",
      1797339554
+    ],
+    [
+     "happy holidays from supergiant",
+     1797873013
     ]
    ]
   },
@@ -2266,9 +2308,9 @@
   "osrs": {
    "latest": {
     "kind": "news",
-    "title": "Membership Weekend: New and Returning Players",
-    "ts": 1797465600,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583165328807166238"
+    "title": "Thank You For 2026 and Merry Christmas!",
+    "ts": 1797811200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584619011508015256"
    },
    "titles": [
     [
@@ -2298,6 +2340,10 @@
     [
      "christmas 2026 and native mobile ge notifications",
      1797618078
+    ],
+    [
+     "thank you for 2026 and merry christmas",
+     1797873013
     ]
    ]
   },
@@ -2753,10 +2799,10 @@
   },
   "rs3": {
    "latest": {
-    "kind": "event",
-    "title": "Grandmaster Clue Scrolls Launch January 2027",
-    "ts": 1797379200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812545314726091"
+    "kind": "news",
+    "title": "2026 in Review. A Year Like No Other!",
+    "ts": 1797811200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584619018210508873"
    },
    "titles": [
     [
@@ -2782,6 +2828,10 @@
     [
      "grandmaster clue scrolls launch january 2027",
      1797442313
+    ],
+    [
+     "2026 in review a year like no other",
+     1797873013
     ]
    ]
   },
@@ -2984,6 +3034,20 @@
     [
      "squad hotfix 10 7 1 release notes",
      1797463978
+    ]
+   ]
+  },
+  "stalker-2": {
+   "latest": {
+    "kind": "patch",
+    "title": "Stalkers! Patch 2.1.5 is ready to be downloaded.",
+    "ts": 1797865802,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584619056969818207"
+   },
+   "titles": [
+    [
+     "stalkers patch 2 1 5 is ready to be downloaded",
+     1797873013
     ]
    ]
   },
@@ -3289,15 +3353,19 @@
   },
   "v-rising": {
    "latest": {
-    "kind": "news",
-    "title": "Dev Update #34: In the Shadows",
-    "ts": 1797510853,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583165357466845305"
+    "kind": "hotfix",
+    "title": "V Rising 1.1 Hot Fix 13",
+    "ts": 1797846402,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1584619039085568152"
    },
    "titles": [
     [
      "dev update 34 in the shadows",
      1797526424
+    ],
+    [
+     "v rising 1 1 hot fix 13",
+     1797873013
     ]
    ]
   },
@@ -3387,10 +3455,10 @@
   },
   "warframe": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Tau: Hotfix 45.0.4",
-    "ts": 1797555478,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583287175896764557"
+    "kind": "news",
+    "title": "Meet the Cast of Warframe: Tau",
+    "ts": 1797868860,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584619064548925461"
    },
    "titles": [
     [
@@ -3436,6 +3504,10 @@
     [
      "tau hotfix 45 0 4",
      1797555478
+    ],
+    [
+     "meet the cast of warframe tau",
+     1797873013
     ]
    ]
   },
@@ -3763,7 +3835,8 @@
     "6ad66a1bd430490e63f614e1",
     "6acd70d9e6bf57144768a900",
     "6b1731e7b1ebb5562b9445e9",
-    "6b1ae8489ce50b2224f3e4ee"
+    "6b1ae8489ce50b2224f3e4ee",
+    "6b1aea5a2bec3fc7050754dc"
    ],
    "since": 1796554793
   },
@@ -3915,7 +3988,9 @@
     "737064457493022806",
     "t1797436833",
     "448834719639929214",
-    "t1797609600"
+    "t1797609600",
+    "737064457493022810",
+    "t1797869042"
    ],
    "since": 1796554793
   },
@@ -4202,7 +4277,9 @@
     "670637001287925907",
     "t1797494460",
     "670637001287925920",
-    "t1797505208"
+    "t1797505208",
+    "670637001287927237",
+    "t1797844824"
    ],
    "since": 1796554793
   },
@@ -4323,7 +4400,11 @@
     "713420470262694136",
     "t1796903070",
     "681895907197714594",
-    "t1797427338"
+    "t1797427338",
+    "234913738898015525",
+    "t1797843932",
+    "234913738898015591",
+    "t1797865903"
    ],
    "since": 1796554793
   },
@@ -4352,7 +4433,9 @@
     "381280725229371460",
     "t1797507119",
     "381280725229371742",
-    "t1797525229"
+    "t1797525229",
+    "381280725229372735",
+    "t1797862785"
    ],
    "since": 1796554793
   },
@@ -4365,7 +4448,9 @@
     "687524885344290761",
     "t1797344642",
     "562550611789218347",
-    "t1797607132"
+    "t1797607132",
+    "562550611789218309",
+    "t1797861609"
    ],
    "since": 1796554793
   },
@@ -4444,7 +4529,10 @@
    "since": 1796554793
   },
   "factorio/steam/427520": {
-   "seen": [],
+   "seen": [
+    "553543412010190442",
+    "t1797860718"
+   ],
    "since": 1796554793
   },
   "fall-guys/json/c3ee76570c": {
@@ -4523,7 +4611,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/97533ece4125f0194f18ce2692541f808a461f73",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/662d519124b3bfeba526bedaf6c2a4919a762aa1",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/e7bcf025860a60696723d28b74f6de2f0bbf4a22",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/a6679b8ce441624e57421a2f6ddcc1b8b22acf5d"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/a6679b8ce441624e57421a2f6ddcc1b8b22acf5d",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/3a27623bf16489d755ff91f62b9c52eec428e301"
    ],
    "since": 1796554793
   },
@@ -4603,7 +4692,9 @@
     "364392227660628387",
     "t1797541434",
     "364392227660628558",
-    "t1797703256"
+    "t1797703256",
+    "364392227660628399",
+    "t1797868815"
    ],
    "since": 1796554793
   },
@@ -4737,7 +4828,9 @@
   "hades-2/steam/1145350": {
    "seen": [
     "676265773337938028",
-    "t1797296825"
+    "t1797296825",
+    "711169304784011855",
+    "t1797870835"
    ],
    "since": 1796554793
   },
@@ -5203,7 +5296,8 @@
     "https://secure.runescape.com/m=news/membership-weekend-new-and-returning-players?oldschool=1",
     "https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
     "https://secure.runescape.com/m=news/christmas-2026-amp-native-mobile-ge-notifications?oldschool=1",
-    "https://secure.runescape.com/m=news/christmas-2026-and-native-mobile-ge-notifications?oldschool=1"
+    "https://secure.runescape.com/m=news/christmas-2026-and-native-mobile-ge-notifications?oldschool=1",
+    "https://secure.runescape.com/m=news/thank-you-for-2026-and-merry-christmas?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -5584,7 +5678,8 @@
     "https://secure.runescape.com/m=news/what-happens-at-the-end-of-the-free-membership-trial",
     "https://secure.runescape.com/m=news/enchanted-bolts-rebalance--cosmetic-gifting-",
     "https://secure.runescape.com/m=news/the-runescape-linux-launcher-beta-is-here",
-    "https://secure.runescape.com/m=news/grandmaster-clue-scrolls-launch-january-2027"
+    "https://secure.runescape.com/m=news/grandmaster-clue-scrolls-launch-january-2027",
+    "https://secure.runescape.com/m=news/2026-in-review-a-year-like-no-other"
    ],
    "since": 1796554793
   },
@@ -5705,7 +5800,9 @@
     "681894639300510995",
     "t1796392971",
     "475856316619817357",
-    "t1797530838"
+    "t1797530838",
+    "475856316619818236",
+    "t1797865802"
    ],
    "since": 1796554793
   },
@@ -5984,7 +6081,9 @@
   "v-rising/steam/1604030": {
    "seen": [
     "710043404876120307",
-    "t1797510853"
+    "t1797510853",
+    "777597495540712776",
+    "t1797846402"
    ],
    "since": 1796554793
   },
@@ -6143,7 +6242,8 @@
     "https://www.warframe.com/en/shop/prime/legends",
     "https://www.warframe.com/en/news/warframe-tau-official-soundtrack",
     "https://www.warframe.com/en/news/print-your-own-brysko-sculpture-from-musingtian",
-    "https://forums.warframe.com/topic/1492024-warframe-android-faq-now-available-on-google-play-galaxy-store/"
+    "https://forums.warframe.com/topic/1492024-warframe-android-faq-now-available-on-google-play-galaxy-store/",
+    "https://www.warframe.com/en/news/meet-the-cast-of-warframe-tau"
    ],
    "since": 1796554793
   },
