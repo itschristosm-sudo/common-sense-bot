@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "69792c70df03c10e",
+    "hash": "5f9b19a869db8164",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -3629,10 +3629,10 @@
   },
   "wow": {
    "latest": {
-    "kind": "event",
-    "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly",
-    "ts": 1797616800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583610814676475966"
+    "kind": "hotfix",
+    "title": "Hotfixes: December 21, 2026",
+    "ts": 1797901759,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584821586589122692"
    },
    "titles": [
     [
@@ -3702,15 +3702,19 @@
     [
      "wow forever hardcore ruleset midnight season 2 eclipse update and more in wow weekly",
      1797632640
+    ],
+    [
+     "hotfixes december 21 2026",
+     1797921310
     ]
    ]
   },
   "wuthering-waves": {
    "latest": {
     "kind": "patch",
-    "title": "Wuthering Waves Update Content | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Planned for Release on…",
-    "ts": 1797674400,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583846896542163087"
+    "title": "Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All",
+    "ts": 1797904800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584821592482119691"
    },
    "titles": [
     [
@@ -3720,6 +3724,10 @@
     [
      "wuthering waves update content version 4 0 homebound into twilight scars and all planned for release on december 22nd ut",
      1797688926
+    ],
+    [
+     "patch notes for version 4 0 homebound into twilight scars and all",
+     1797921310
     ]
    ]
   },
@@ -5400,9 +5408,6 @@
    "since": 1796554793
   },
   "poe/feed/3f2f2d4f33": {
-   "error": "HTTP 403 for https://www.pathofexile.com/news/rss",
-   "failing_since": "2026-12-21T23:47Z",
-   "fails": 1,
    "seen": [
     "https://www.pathofexile.com/forum/view-thread/4016748",
     "https://www.pathofexile.com/forum/view-thread/4016267",
@@ -5420,9 +5425,6 @@
    "since": 1796554793
   },
   "poe/scrape/2c80988e49": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/patch-notes",
-   "failing_since": "2026-12-21T23:47Z",
-   "fails": 1,
    "seen": [
     "4021247",
     "4019056",
@@ -5442,9 +5444,6 @@
    "since": 1796554793
   },
   "poe2/scrape/5bd61696a0": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2211",
-   "failing_since": "2026-12-21T23:47Z",
-   "fails": 1,
    "seen": [
     "4022314",
     "4022238",
@@ -5463,9 +5462,6 @@
    "since": 1796554793
   },
   "poe2/scrape/aaa5de6a40": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2212",
-   "failing_since": "2026-12-21T23:47Z",
-   "fails": 1,
    "seen": [
     "4016665",
     "4013657",
@@ -6406,7 +6402,8 @@
     "24315749:Hotfixes: December 8, 2026",
     "24315749:Hotfixes: December 9, 2026",
     "24315749:Hotfixes: December 11, 2026",
-    "24315749:Hotfixes: December 15, 2026"
+    "24315749:Hotfixes: December 15, 2026",
+    "24315749:Hotfixes: December 21, 2026"
    ],
    "since": 1796554793
   },
@@ -6456,7 +6453,8 @@
     "4973",
     "4819",
     "5930",
-    "6015"
+    "6015",
+    "6037"
    ],
    "since": 1796554793
   },
