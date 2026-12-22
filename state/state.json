@@ -145,23 +145,23 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "5f9b19a869db8164",
+    "hash": "568aa810feeb99c2",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "f24d7a71a49ae901",
+    "hash": "3345b8f2c2e8911f",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "b9b3a4fefbaea30a",
+    "hash": "4eb8f282a6e82134",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "51ec846287f0fe8e",
+    "hash": "fe023c8776c32df2",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "17ba404890ca9088",
+    "hash": "ea641858e916d026",
     "message": "1579143003765866628"
    }
   }
@@ -213,10 +213,10 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "news",
-    "title": "[Notice] December 23 (Wed) Update Preview",
-    "ts": 1797624013,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583610820783247533"
+    "kind": "maintenance",
+    "title": "[Notice] Maintenance | Dec 22 (PST) / Dec 23 (CET)",
+    "ts": 1797945282,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584942441763577987"
    },
    "titles": [
     [
@@ -330,6 +330,10 @@
     [
      "notice december 23 wed update preview",
      1797632640
+    ],
+    [
+     "notice maintenance dec 22 pst dec 23 cet",
+     1797950121
     ]
    ]
   },
@@ -472,9 +476,9 @@
   "arc-raiders": {
    "latest": {
     "kind": "patch",
-    "title": "Store Update 2.10.0",
-    "ts": 1797329008,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381591425065102"
+    "title": "Store Update 2.11.0",
+    "ts": 1797933692,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584942436189474961"
    },
    "titles": [
     [
@@ -484,6 +488,10 @@
     [
      "store update 2 10 0",
      1797339554
+    ],
+    [
+     "store update 2 11 0",
+     1797950121
     ]
    ]
   },
@@ -3078,6 +3086,10 @@
     [
      "star citizen alpha 5 0",
      1797644321
+    ],
+    [
+     "resolved live deployment",
+     1797950121
     ]
    ]
   },
@@ -3233,10 +3245,10 @@
   },
   "the-first-descendant": {
    "latest": {
-    "kind": "hotfix",
-    "title": "The First Descendant Hotfix 1.4.12c",
-    "ts": 1797563022,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583370561315414188"
+    "kind": "event",
+    "title": "(In-game) 12.24 (Thu) Event Info",
+    "ts": 1797922801,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584942429113557084"
    },
    "titles": [
     [
@@ -3274,6 +3286,10 @@
     [
      "the first descendant hotfix 1 4 12c",
      1797575359
+    ],
+    [
+     "in game 12 24 thu event info",
+     1797950121
     ]
    ]
   },
@@ -3841,7 +3857,9 @@
     "478108116433502225",
     "t1797545892",
     "478108116433502848",
-    "t1797624013"
+    "t1797624013",
+    "478108116433504138",
+    "t1797945282"
    ],
    "since": 1796554793
   },
@@ -3949,7 +3967,9 @@
     "719049336226319887",
     "t1796724112",
     "677391786182705226",
-    "t1797329008"
+    "t1797329008",
+    "677391786182705228",
+    "t1797933692"
    ],
    "since": 1796554793
   },
@@ -4436,7 +4456,10 @@
    "since": 1796554793
   },
   "elden-ring/steam/1245620": {
-   "seen": [],
+   "seen": [
+    "553543412010190804",
+    "t1797949365"
+   ],
    "since": 1796554793
   },
   "enlisted/steam/2051620": {
@@ -4539,7 +4562,8 @@
     "1w8kzijRJ7E6h6PkHl4qc6",
     "2up6Qj0nBvFnfrApNSVcuH",
     "6cHjgt5ZW7TMvw5nRokJNj",
-    "2W72BsPNmm5KqaDT75n8sp"
+    "2W72BsPNmm5KqaDT75n8sp",
+    "4WzR3AGzMNIpMuEXFduOly"
    ],
    "since": 1796554793
   },
@@ -5255,7 +5279,9 @@
     "202262643144131170",
     "t1797674423",
     "202262643144131643",
-    "t1797822078"
+    "t1797822078",
+    "202262643144132327",
+    "t1797941310"
    ],
    "since": 1796554793
   },
@@ -5578,7 +5604,9 @@
     "692028372031635525",
     "t1796922061",
     "692028372031635517",
-    "t1797012016"
+    "t1797012016",
+    "668382571964400208",
+    "t1795101072"
    ],
    "since": 1796554793
   },
@@ -5852,7 +5880,8 @@
     "https://status.robertsspaceindustries.com/issues/2026-07-15_live-deployment/",
     "https://status.robertsspaceindustries.com/issues/2026-06-05_live-service-maintenance/",
     "https://status.robertsspaceindustries.com/issues/2026-06-03_rsi-platform-maintenance/",
-    "https://status.robertsspaceindustries.com/issues/2026-06-02_rsi-platoform-maintenance/"
+    "https://status.robertsspaceindustries.com/issues/2026-06-02_rsi-platoform-maintenance/",
+    "https://status.robertsspaceindustries.com/issues/2026-12-19_live-deployment/"
    ],
    "since": 1796554793
   },
@@ -6052,7 +6081,9 @@
     "234913738898014735",
     "t1797570027",
     "234913738898014741",
-    "t1797563022"
+    "t1797563022",
+    "234913738898015912",
+    "t1797922801"
    ],
    "since": 1796554793
   },
