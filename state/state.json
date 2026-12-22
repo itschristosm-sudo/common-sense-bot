@@ -141,7 +141,7 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "b12dc2f34fde0d22",
+    "hash": "ebedab8c1083efd3",
     "message": "1579143006848688211"
    },
    "rpg": {
@@ -149,19 +149,19 @@
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "3345b8f2c2e8911f",
+    "hash": "1673c00b83a2022e",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "4eb8f282a6e82134",
+    "hash": "e3b61fe3b80ce6bd",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "fe023c8776c32df2",
+    "hash": "112a26c5681135f5",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "ea641858e916d026",
+    "hash": "254e1b9aaa3ef6d6",
     "message": "1579143003765866628"
    }
   }
@@ -851,10 +851,10 @@
   },
   "dawn-of-war-4": {
    "latest": {
-    "kind": "patch",
-    "title": "Dawn of War IV – Development Update",
-    "ts": 1797610416,
-    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1583549770440515626"
+    "kind": "news",
+    "title": "A Message from the KING Art Team",
+    "ts": 1797955229,
+    "url": "https://discord.com/channels/1575478324128383087/1579128648932397206/1585032165463167038"
    },
    "titles": [
     [
@@ -876,6 +876,10 @@
     [
      "dawn of war iv development update",
      1797618078
+    ],
+    [
+     "a message from the king art team",
+     1797971513
     ]
    ]
   },
@@ -899,10 +903,10 @@
   },
   "dead-by-daylight": {
    "latest": {
-    "kind": "patch",
-    "title": "Live Balance Update | December 17, 2026",
-    "ts": 1797519766,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583165375179399350"
+    "kind": "event",
+    "title": "Art Wishes You a Very Bloody Holiday!",
+    "ts": 1797955528,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1585032167585747089"
    },
    "titles": [
     [
@@ -916,6 +920,10 @@
     [
      "live balance update december 17 2026",
      1797526424
+    ],
+    [
+     "art wishes you a very bloody holiday",
+     1797971513
     ]
    ]
   },
@@ -1054,9 +1062,9 @@
   "dst": {
    "latest": {
     "kind": "hotfix",
-    "title": "Hotfix 768736",
-    "ts": 1797645451,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583752505534320700"
+    "title": "Hotfix 768999",
+    "ts": 1797961945,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1585032182538444810"
    },
    "titles": [
     [
@@ -1070,6 +1078,10 @@
     [
      "hotfix 768736",
      1797666421
+    ],
+    [
+     "hotfix 768999",
+     1797971513
     ]
    ]
   },
@@ -1536,9 +1548,9 @@
   "forza-horizon-6": {
    "latest": {
     "kind": "news",
-    "title": "Forza Dev Talk: Discover Okinawa, New Customization Features and More",
-    "ts": 1797703256,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1583911266496290937"
+    "title": "New Discoveries Awaits on Legend Island",
+    "ts": 1797962434,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585032188196429896"
    },
    "titles": [
     [
@@ -1564,6 +1576,10 @@
     [
      "forza dev talk discover okinawa new customization features and more",
      1797704271
+    ],
+    [
+     "new discoveries awaits on legend island",
+     1797971513
     ]
    ]
   },
@@ -1764,9 +1780,9 @@
   "helldivers-2": {
    "latest": {
     "kind": "news",
-    "title": "Developer Blog: December 2026",
-    "ts": 1797541278,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229680721330307"
+    "title": "Season’s Greetings for 2026 and Beyond!",
+    "ts": 1797962177,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585032185092505622"
    },
    "titles": [
     [
@@ -1788,6 +1804,10 @@
     [
      "developer blog december 2026",
      1797541752
+    ],
+    [
+     "season s greetings for 2026 and beyond",
+     1797971513
     ]
    ]
   },
@@ -2539,10 +2559,10 @@
   },
   "r6-siege": {
    "latest": {
-    "kind": "patch",
-    "title": "Save up to 90% this holiday season!",
-    "ts": 1797530448,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583229639562633278"
+    "kind": "news",
+    "title": "Unleash the Doom Slayer with the Tachanka Elite Set",
+    "ts": 1797951626,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585032162367897674"
    },
    "titles": [
     [
@@ -2552,6 +2572,10 @@
     [
      "save up to 90 this holiday season",
      1797541752
+    ],
+    [
+     "unleash the doom slayer with the tachanka elite set",
+     1797971513
     ]
    ]
   },
@@ -3206,9 +3230,9 @@
   "the-crew-motorfest": {
    "latest": {
     "kind": "patch",
-    "title": "This Week in The Crew - December 15th",
-    "ts": 1797354001,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1582645812230492161"
+    "title": "This Week in The Crew - December 22nd",
+    "ts": 1797958832,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585032176607567987"
    },
    "titles": [
     [
@@ -3218,6 +3242,10 @@
     [
      "this week in the crew december 15th",
      1797402559
+    ],
+    [
+     "this week in the crew december 22nd",
+     1797971513
     ]
    ]
   },
@@ -3450,9 +3478,9 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.63.0.21",
-    "ts": 1797597140,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583473295997800509"
+    "title": "Update 2.63.0.32",
+    "ts": 1797951452,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585032153576775720"
    },
    "titles": [
     [
@@ -3482,15 +3510,19 @@
     [
      "update 2 63 0 21",
      1797599848
+    ],
+    [
+     "update 2 63 0 32",
+     1797971513
     ]
    ]
   },
   "warframe": {
    "latest": {
-    "kind": "news",
-    "title": "Meet the Cast of Warframe: Tau",
-    "ts": 1797868860,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584619064548925461"
+    "kind": "event",
+    "title": "Prime Resurgence New Year’s Event 2027",
+    "ts": 1797966060,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585032192671883498"
    },
    "titles": [
     [
@@ -3540,6 +3572,10 @@
     [
      "meet the cast of warframe tau",
      1797873013
+    ],
+    [
+     "prime resurgence new year s event 2027",
+     1797971513
     ]
    ]
   },
@@ -4257,7 +4293,9 @@
     "592949910321496477",
     "t1797524067",
     "592949910321496756",
-    "t1797610416"
+    "t1797610416",
+    "592949910321497663",
+    "t1797955229"
    ],
    "since": 1796554793
   },
@@ -4283,7 +4321,9 @@
     "716798261583675971",
     "t1796918619",
     "716798261583677551",
-    "t1797519766"
+    "t1797519766",
+    "392539724814746221",
+    "t1797955528"
    ],
    "since": 1796554793
   },
@@ -4434,7 +4474,9 @@
     "698784405808742929",
     "t1797529930",
     "373399425881473626",
-    "t1797645451"
+    "t1797645451",
+    "373399425881474969",
+    "t1797961945"
    ],
    "since": 1796554793
   },
@@ -4563,7 +4605,8 @@
     "2up6Qj0nBvFnfrApNSVcuH",
     "6cHjgt5ZW7TMvw5nRokJNj",
     "2W72BsPNmm5KqaDT75n8sp",
-    "4WzR3AGzMNIpMuEXFduOly"
+    "4WzR3AGzMNIpMuEXFduOly",
+    "7e80LFBJuRixB81V19ek4Z"
    ],
    "since": 1796554793
   },
@@ -4748,7 +4791,9 @@
     "364392227660628558",
     "t1797703256",
     "364392227660628399",
-    "t1797868815"
+    "t1797868815",
+    "364392227660628294",
+    "t1797962434"
    ],
    "since": 1796554793
   },
@@ -4940,7 +4985,9 @@
     "668384473988991193",
     "t1797339617",
     "435323919973482938",
-    "t1797541278"
+    "t1797541278",
+    "435323919973484529",
+    "t1797962177"
    ],
    "since": 1796554793
   },
@@ -5565,7 +5612,9 @@
     "684147185623762521",
     "t1797346856",
     "684147185623762518",
-    "t1797530448"
+    "t1797530448",
+    "616593804975145299",
+    "t1797951626"
    ],
    "since": 1796554793
   },
@@ -6037,7 +6086,9 @@
     "562547437198115267",
     "t1796749203",
     "562547437198115269",
-    "t1797354001"
+    "t1797354001",
+    "562547437198116241",
+    "t1797958832"
    ],
    "since": 1796554793
   },
@@ -6282,7 +6333,9 @@
     "767464395378786819",
     "t1797663624",
     "767464395378786998",
-    "t1797662135"
+    "t1797662135",
+    "767464395378788047",
+    "t1797951452"
    ],
    "since": 1796554793
   },
@@ -6307,7 +6360,8 @@
     "https://www.warframe.com/en/news/warframe-tau-official-soundtrack",
     "https://www.warframe.com/en/news/print-your-own-brysko-sculpture-from-musingtian",
     "https://forums.warframe.com/topic/1492024-warframe-android-faq-now-available-on-google-play-galaxy-store/",
-    "https://www.warframe.com/en/news/meet-the-cast-of-warframe-tau"
+    "https://www.warframe.com/en/news/meet-the-cast-of-warframe-tau",
+    "https://www.warframe.com/en/news/prime-resurgence-new-years-event-2027"
    ],
    "since": 1796554793
   },
