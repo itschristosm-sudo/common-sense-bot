@@ -145,15 +145,15 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "568aa810feeb99c2",
+    "hash": "9fad4daeaee16749",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "1673c00b83a2022e",
+    "hash": "6b993086169eb614",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "e3b61fe3b80ce6bd",
+    "hash": "e81e35f711197379",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -929,10 +929,10 @@
   },
   "deadlock": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Street Brawl Hotfix - 12-19-2026",
-    "ts": 1797742073,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584090345371734169"
+    "kind": "patch",
+    "title": "The Broker Arrives for the Holidays...",
+    "ts": 1797976474,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585095445393182792"
    },
    "titles": [
     [
@@ -942,6 +942,10 @@
     [
      "street brawl hotfix 12 19 2026",
      1797746969
+    ],
+    [
+     "the broker arrives for the holidays",
+     1797986603
     ]
    ]
   },
@@ -1861,15 +1865,19 @@
   },
   "hsr": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Version 4.8 Update and Maintenance Notice",
-    "ts": 1797832807,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584467864784601200"
+    "kind": "patch",
+    "title": "Version 4.8 \"Traveler from the Film Reel\" Update Details",
+    "ts": 1797980406,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585095447779741838"
    },
    "titles": [
     [
      "version 4 8 update and maintenance notice",
      1797836974
+    ],
+    [
+     "version 4 8 traveler from the film reel update details",
+     1797986603
     ]
    ]
   },
@@ -3992,7 +4000,9 @@
     "675140507765047307",
     "t1797396166",
     "675140507765047876",
-    "t1797444511"
+    "t1797444511",
+    "448834719639930894",
+    "t1797985499"
    ],
    "since": 1796554793
   },
@@ -4334,7 +4344,9 @@
     "708916870625886389",
     "t1796934201",
     "448834719639929802",
-    "t1797742073"
+    "t1797742073",
+    "675140507765047883",
+    "t1797976474"
    ],
    "since": 1796554793
   },
@@ -5025,7 +5037,8 @@
    "seen": [
     "47394097",
     "47375930",
-    "47893861"
+    "47893861",
+    "47911800"
    ],
    "since": 1796554793
   },
