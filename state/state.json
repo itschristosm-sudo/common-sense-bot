@@ -145,23 +145,23 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "3e3ea923fa9ed38e",
+    "hash": "5a27cbbc5fc88f3e",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "96948ca1037e317a",
+    "hash": "5d0ef6006e5de989",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "4f87a1cd0c398e67",
+    "hash": "db9ab9b995332513",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "3e827dd2792df92b",
+    "hash": "ef85481cfc613d44",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "4b6e39be088b0a49",
+    "hash": "a921a6ab635786ec",
     "message": "1579143003765866628"
    }
   }
@@ -594,9 +594,9 @@
   "black-desert": {
    "latest": {
     "kind": "patch",
-    "title": "[December 17] Agent Awakening Has Appeared. Pass His Trials and Claim Rewards!",
-    "ts": 1797535744,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229666045460481"
+    "title": "[December 24] Soar High this Winter with Gifts, Rewards, and Duskwing!",
+    "ts": 1798144525,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585757987006578749"
    },
    "titles": [
     [
@@ -606,6 +606,10 @@
     [
      "december 17 agent awakening has appeared pass his trials and claim rewards",
      1797541752
+    ],
+    [
+     "december 24 soar high this winter with gifts rewards and duskwing",
+     1798144561
     ]
    ]
   },
@@ -1591,10 +1595,10 @@
   },
   "forza-horizon-6": {
    "latest": {
-    "kind": "news",
-    "title": "New Discoveries Awaits on Legend Island",
-    "ts": 1797962434,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585032188196429896"
+    "kind": "event",
+    "title": "Your Final Guest for this Season: the Porsche Desert Flyer!",
+    "ts": 1798126238,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585757973438013501"
    },
    "titles": [
     [
@@ -1624,6 +1628,10 @@
     [
      "new discoveries awaits on legend island",
      1797971513
+    ],
+    [
+     "your final guest for this season the porsche desert flyer",
+     1798144561
     ]
    ]
   },
@@ -2344,14 +2352,18 @@
   "nba-2k27": {
    "latest": {
     "kind": "event",
-    "title": "Vice City pack is LIVE!",
-    "ts": 1796425147,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1579142931397345374"
+    "title": "Tis The Season in MyTEAM",
+    "ts": 1798128039,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585757980580905021"
    },
    "titles": [
     [
      "vice city pack is live",
      1796554820
+    ],
+    [
+     "tis the season in myteam",
+     1798144561
     ]
    ]
   },
@@ -2424,9 +2436,9 @@
   "osrs": {
    "latest": {
     "kind": "news",
-    "title": "Thank You For 2026 and Merry Christmas!",
-    "ts": 1797811200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584619011508015256"
+    "title": "The Official OSRS Podcast Episode 21 With Mod Ash",
+    "ts": 1798070400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585757970606727200"
    },
    "titles": [
     [
@@ -2460,6 +2472,10 @@
     [
      "thank you for 2026 and merry christmas",
      1797873013
+    ],
+    [
+     "the official osrs podcast episode 21 with mod ash",
+     1798144561
     ]
    ]
   },
@@ -3619,10 +3635,10 @@
   },
   "warframe": {
    "latest": {
-    "kind": "event",
-    "title": "Prime Resurgence New Year’s Event 2027",
-    "ts": 1797966060,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585032192671883498"
+    "kind": "news",
+    "title": "Warframe Over the Holidays",
+    "ts": 1798138800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585757984372432928"
    },
    "titles": [
     [
@@ -3676,6 +3692,10 @@
     [
      "prime resurgence new year s event 2027",
      1797971513
+    ],
+    [
+     "warframe over the holidays",
+     1798144561
     ]
    ]
   },
@@ -4215,7 +4235,9 @@
     "706665070811152539",
     "t1796935450",
     "661629802033184769",
-    "t1797535744"
+    "t1797535744",
+    "661629802033186958",
+    "t1798144525"
    ],
    "since": 1796554793
   },
@@ -4934,7 +4956,9 @@
     "364392227660628399",
     "t1797868815",
     "364392227660628294",
-    "t1797962434"
+    "t1797962434",
+    "702160837624726119",
+    "t1798126238"
    ],
    "since": 1796554793
   },
@@ -5483,7 +5507,9 @@
   "nba-2k27/steam/4356430": {
    "seen": [
     "702160837624727056",
-    "t1796425147"
+    "t1796425147",
+    "364392227660628573",
+    "t1798128039"
    ],
    "since": 1796554793
   },
@@ -5560,7 +5586,8 @@
     "https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
     "https://secure.runescape.com/m=news/christmas-2026-amp-native-mobile-ge-notifications?oldschool=1",
     "https://secure.runescape.com/m=news/christmas-2026-and-native-mobile-ge-notifications?oldschool=1",
-    "https://secure.runescape.com/m=news/thank-you-for-2026-and-merry-christmas?oldschool=1"
+    "https://secure.runescape.com/m=news/thank-you-for-2026-and-merry-christmas?oldschool=1",
+    "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-21-with-mod-ash?oldschool=1"
    ],
    "since": 1796554793
   },
@@ -6548,7 +6575,8 @@
     "https://www.warframe.com/en/news/print-your-own-brysko-sculpture-from-musingtian",
     "https://forums.warframe.com/topic/1492024-warframe-android-faq-now-available-on-google-play-galaxy-store/",
     "https://www.warframe.com/en/news/meet-the-cast-of-warframe-tau",
-    "https://www.warframe.com/en/news/prime-resurgence-new-years-event-2027"
+    "https://www.warframe.com/en/news/prime-resurgence-new-years-event-2027",
+    "https://www.warframe.com/en/news/warframe-over-the-holidays"
    ],
    "since": 1796554793
   },
