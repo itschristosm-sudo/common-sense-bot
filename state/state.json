@@ -141,15 +141,15 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "bfa9f219702da7e0",
+    "hash": "1a507ffc94c7256d",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "e97373e6c7df695c",
+    "hash": "f30dcb96160e5aa7",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "8d42c5907397ee82",
+    "hash": "c522dcf775c72a0a",
     "message": "1579142999479288060"
    },
    "sports": {
