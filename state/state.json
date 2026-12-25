@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "5a27cbbc5fc88f3e",
+    "hash": "e1b0036299347183",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "a921a6ab635786ec",
+    "hash": "2369329c51ff29c1",
     "message": "1579143003765866628"
    }
   }
@@ -214,9 +214,9 @@
   "aion-2": {
    "latest": {
     "kind": "news",
-    "title": "[Notice] Ludra Hunt Title Distribution",
-    "ts": 1798017111,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585308775194034268"
+    "title": "Account Sanctions | December 24 (PST)",
+    "ts": 1798157061,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585820247469068404"
    },
    "titles": [
     [
@@ -346,6 +346,14 @@
     [
      "notice ludra hunt title distribution",
      1798037463
+    ],
+    [
+     "notice update on strengthened rmt enforcement",
+     1798159409
+    ],
+    [
+     "account sanctions december 24 pst",
+     1798159409
     ]
    ]
   },
@@ -528,9 +536,9 @@
   "ark-sa": {
    "latest": {
     "kind": "patch",
-    "title": "Community Crunch 536: Silent Night? Not on the ARK.",
-    "ts": 1797648029,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1583752511758794893"
+    "title": "Season's Greetings and Happy Holidays 2026!",
+    "ts": 1798146976,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1585820243920683095"
    },
    "titles": [
     [
@@ -544,6 +552,10 @@
     [
      "community crunch 536 silent night not on the ark",
      1797666421
+    ],
+    [
+     "season s greetings and happy holidays 2026",
+     1798159409
     ]
    ]
   },
@@ -3006,9 +3018,9 @@
   "schedule-1": {
    "latest": {
     "kind": "patch",
-    "title": "v0.4.8: Localization",
-    "ts": 1798105945,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1585674668298346517"
+    "title": "v0.4.9 Open Beta",
+    "ts": 1798158441,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1585820252267221075"
    },
    "titles": [
     [
@@ -3018,6 +3030,10 @@
     [
      "v0 4 8 localization",
      1798124698
+    ],
+    [
+     "v0 4 9 open beta",
+     1798159409
     ]
    ]
   },
@@ -4031,7 +4047,11 @@
     "478108116433504356",
     "t1798012963",
     "478108116433504391",
-    "t1798017111"
+    "t1798017111",
+    "478108116433504768",
+    "t1798156804",
+    "478108116433504797",
+    "t1798157061"
    ],
    "since": 1796554793
   },
@@ -4171,7 +4191,9 @@
     "712293936786309803",
     "t1796966781",
     "398169224348959381",
-    "t1797648029"
+    "t1797648029",
+    "398169224348961167",
+    "t1798146976"
    ],
    "since": 1796554793
   },
@@ -6004,7 +6026,9 @@
     "714545101887506361",
     "t1796469610",
     "234913738898016249",
-    "t1798105945"
+    "t1798105945",
+    "234913738898016232",
+    "t1798158441"
    ],
    "since": 1796554793
   },
