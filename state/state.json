@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "296fe17a31e683a9",
+    "hash": "e53d5e86be1f1354",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "5d0ef6006e5de989",
+    "hash": "e25766dcf5412f5c",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "2369329c51ff29c1",
+    "hash": "659f15d4bc0042be",
     "message": "1579143003765866628"
    }
   }
@@ -518,9 +518,9 @@
   "arena-breakout": {
    "latest": {
     "kind": "event",
-    "title": "Dev Log: Inside the S8 Closed Beta",
-    "ts": 1797596227,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583473289408548915"
+    "title": "Christmas gift for all! Season 8: Undercurrent Launches January 5!",
+    "ts": 1798202827,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586038672485126195"
    },
    "titles": [
     [
@@ -530,6 +530,10 @@
     [
      "dev log inside the s8 closed beta",
      1797599848
+    ],
+    [
+     "christmas gift for all season 8 undercurrent launches january 5",
+     1798211481
     ]
    ]
   },
@@ -562,14 +566,18 @@
   "arknights-endfield": {
    "latest": {
     "kind": "news",
-    "title": "Arknights: Endfield Steam Points Shop — New Items Available!",
-    "ts": 1797393605,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812556496732394"
+    "title": "Arknights: Endfield [Meeting You in the World o'Shrooms] Development Insights",
+    "ts": 1798189243,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586038658396459009"
    },
    "titles": [
     [
      "arknights endfield steam points shop new items available",
      1797442313
+    ],
+    [
+     "arknights endfield meeting you in the world o shrooms development insights",
+     1798211481
     ]
    ]
   },
@@ -1457,10 +1465,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "maintenance",
-    "title": "[Primal] Hyperion Emergency World Maintenance (Dec. 24)",
-    "ts": 1798167000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585924373401837629"
+    "kind": "news",
+    "title": "Letter from the Producer LIVE Part XCV Set for January 8 & 9",
+    "ts": 1798189200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586038651606012016"
    },
    "titles": [
     [
@@ -1562,6 +1570,14 @@
     [
      "primal hyperion emergency world maintenance dec 24",
      1798184235
+    ],
+    [
+     "heavensturn begins on december 31",
+     1798211481
+    ],
+    [
+     "letter from the producer live part xcv set for january 8 9",
+     1798211481
     ]
    ]
   },
@@ -3614,9 +3630,9 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.63.0.42",
-    "ts": 1798112677,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585674680021418075"
+    "title": "Update 2.63.0.47",
+    "ts": 1798203336,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586038681091707032"
    },
    "titles": [
     [
@@ -3654,6 +3670,10 @@
     [
      "update 2 63 0 42",
      1798124698
+    ],
+    [
+     "update 2 63 0 47",
+     1798211481
     ]
    ]
   },
@@ -3725,15 +3745,19 @@
   },
   "where-winds-meet": {
    "latest": {
-    "kind": "major",
-    "title": "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25",
-    "ts": 1798169356,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585924379286700125"
+    "kind": "patch",
+    "title": "Version 2.5 Optimization and Fixes Announcement (December 25)",
+    "ts": 1798205917,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586038685475012619"
    },
    "titles": [
     [
      "blossoms in bloom version 2 5 2 update overview december 25",
      1798184235
+    ],
+    [
+     "version 2 5 optimization and fixes announcement december 25",
+     1798211481
     ]
    ]
   },
@@ -3806,9 +3830,9 @@
   "world-of-warships": {
    "latest": {
     "kind": "news",
-    "title": "Dry Dock: Akagi",
-    "ts": 1798023628,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585308787550461983"
+    "title": "Developer Diaries: Houston",
+    "ts": 1798196437,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586038664742305837"
    },
    "titles": [
     [
@@ -3842,6 +3866,14 @@
     [
      "dry dock akagi",
      1798037463
+    ],
+    [
+     "santa s stocking stuffers",
+     1798211481
+    ],
+    [
+     "developer diaries houston",
+     1798211481
     ]
    ]
   },
@@ -4202,7 +4234,9 @@
     "618845604788830769",
     "t1797596227",
     "618845604788832461",
-    "t1798010798"
+    "t1798010798",
+    "618845604788833187",
+    "t1798202827"
    ],
    "since": 1796554793
   },
@@ -4242,7 +4276,9 @@
     "n1842212951295714",
     "t1787716874",
     "671762173709518671",
-    "t1797393605"
+    "t1797393605",
+    "662755701940029857",
+    "t1798189243"
    ],
    "since": 1796554793
   },
@@ -4916,7 +4952,9 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/a6679b8ce441624e57421a2f6ddcc1b8b22acf5d",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/3a27623bf16489d755ff91f62b9c52eec428e301",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/b73c579428236720ec6b5ef6ce4014c735fdc170",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ee0cb14d661f45ee70f9ef511246a7a8323189b1"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ee0cb14d661f45ee70f9ef511246a7a8323189b1",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/2e19a89f95756a700ce0de0b714f5fb48f5df7d2",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/cb2c0f8483fb2935ae3e13e2504e74c2e4bfd778"
    ],
    "since": 1796554793
   },
@@ -6598,7 +6636,9 @@
     "767464395378788403",
     "t1798111248",
     "767464395378788527",
-    "t1798112677"
+    "t1798112677",
+    "767464395378788949",
+    "t1798203336"
    ],
    "since": 1796554793
   },
@@ -6658,7 +6698,9 @@
     "684145804398561501",
     "t1795838357",
     "699910305715585350",
-    "t1798169356"
+    "t1798169356",
+    "374525325788320450",
+    "t1798205917"
    ],
    "since": 1796554793
   },
@@ -6734,7 +6776,11 @@
     "295712334915043872",
     "t1797678034",
     "295712334915045234",
-    "t1798023628"
+    "t1798023628",
+    "698783137904197703",
+    "t1798192052",
+    "295712334915045236",
+    "t1798196437"
    ],
    "since": 1796554793
   },
