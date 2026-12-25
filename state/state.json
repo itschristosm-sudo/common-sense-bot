@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "e1b0036299347183",
+    "hash": "296fe17a31e683a9",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -153,7 +153,7 @@
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "db9ab9b995332513",
+    "hash": "94177cf9ab510330",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -1457,10 +1457,10 @@
   },
   "ffxiv": {
    "latest": {
-    "kind": "news",
-    "title": "Sanctuary's Heart Vol. 2: FINAL FANTASY XIV Chill Arrangement Album Available Now!",
-    "ts": 1798009200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585308768034357329"
+    "kind": "maintenance",
+    "title": "[Primal] Hyperion Emergency World Maintenance (Dec. 24)",
+    "ts": 1798167000,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585924373401837629"
    },
    "titles": [
     [
@@ -1558,6 +1558,10 @@
     [
      "sanctuary s heart vol 2 final fantasy xiv chill arrangement album available now",
      1798037463
+    ],
+    [
+     "primal hyperion emergency world maintenance dec 24",
+     1798184235
     ]
    ]
   },
@@ -1742,9 +1746,9 @@
   "guilty-gear-strive": {
    "latest": {
     "kind": "patch",
-    "title": "[Ver.2.04] Known Issues (December 11, 2026)",
-    "ts": 1796975643,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1581185341292023973"
+    "title": "[Ver. 2.05] Patch Notes (December 22, 2026)",
+    "ts": 1798182004,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585924381333262398"
    },
    "titles": [
     [
@@ -1774,6 +1778,10 @@
     [
      "ggst season5 dlc character 3 ragna the bloodedge trailer released",
      1797112733
+    ],
+    [
+     "ver 2 05 patch notes december 22 2026",
+     1798184235
     ]
    ]
   },
@@ -3715,6 +3723,20 @@
     ]
    ]
   },
+  "where-winds-meet": {
+   "latest": {
+    "kind": "major",
+    "title": "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25",
+    "ts": 1798169356,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585924379286700125"
+   },
+   "titles": [
+    [
+     "blossoms in bloom version 2 5 2 update overview december 25",
+     1798184235
+    ]
+   ]
+  },
   "wild-rift": {
    "latest": {
     "kind": "patch",
@@ -4920,7 +4942,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/b91aee555c59ca6274eee22e3275f1135d936cd1",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/575d3817adcc7cc00e99cb20caf4c937b4a8b935",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/e136efd7d402e9ffaf9b6965c217bfed2cde6b2b",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/2ef0fba41f8caf096c41076364ea37e060fb1266"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/2ef0fba41f8caf096c41076364ea37e060fb1266",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/6831870c294b7616a60ffbf5da6f969986255108"
    ],
    "since": 1796554793
   },
@@ -5091,7 +5114,9 @@
     "698783859690438691",
     "t1796957816",
     "698783859690438689",
-    "t1796957903"
+    "t1796957903",
+    "395917426120722835",
+    "t1798182004"
    ],
    "since": 1796554793
   },
@@ -6631,7 +6656,9 @@
   "where-winds-meet/steam/3564740": {
    "seen": [
     "684145804398561501",
-    "t1795838357"
+    "t1795838357",
+    "699910305715585350",
+    "t1798169356"
    ],
    "since": 1796554793
   },
