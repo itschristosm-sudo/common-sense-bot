@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "d0123cd2771d6a7e",
+    "hash": "584e96c1fd76b8e1",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -1296,9 +1296,9 @@
   "eve": {
    "latest": {
     "kind": "news",
-    "title": "Yoiul Festival YC121 SKINs Return",
-    "ts": 1798110000,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585674675835371542"
+    "title": "Your New Year Gift: 20 Free PLEX",
+    "ts": 1798282800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586389688560652360"
    },
    "titles": [
     [
@@ -1340,6 +1340,10 @@
     [
      "yoiul festival yc121 skins return",
      1798124698
+    ],
+    [
+     "your new year gift 20 free plex",
+     1798295175
     ]
    ]
   },
@@ -4866,7 +4870,8 @@
     "4WzR3AGzMNIpMuEXFduOly",
     "7e80LFBJuRixB81V19ek4Z",
     "2LpzWhmuU1r0t7qYgHTlJv",
-    "2z0bao640Nj9AI1XdYvAUH"
+    "2z0bao640Nj9AI1XdYvAUH",
+    "1ddsDUNiOhXrlrQMH0LYkw"
    ],
    "since": 1796554793
   },
