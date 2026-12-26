@@ -6245,6 +6245,9 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
+   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
+   "failing_since": "2026-12-26T22:45Z",
+   "fails": 1,
    "seen": [
     "21429",
     "21351",
