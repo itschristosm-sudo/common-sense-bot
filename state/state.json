@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "bcb7edc00dd09a5c",
+    "hash": "678d30dc0679b24c",
     "message": "1579143003765866628"
    }
   }
@@ -3054,9 +3054,9 @@
   "schedule-1": {
    "latest": {
     "kind": "patch",
-    "title": "v0.4.9 Open Beta",
-    "ts": 1798158441,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1585820252267221075"
+    "title": "v0.4.9: Visual Upgrade",
+    "ts": 1798340091,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1586675753930596425"
    },
    "titles": [
     [
@@ -3070,6 +3070,10 @@
     [
      "v0 4 9 open beta",
      1798159409
+    ],
+    [
+     "v0 4 9 visual upgrade",
+     1798363378
     ]
    ]
   },
@@ -6125,7 +6129,9 @@
     "234913738898016249",
     "t1798105945",
     "234913738898016232",
-    "t1798158441"
+    "t1798158441",
+    "234913738898017130",
+    "t1798340091"
    ],
    "since": 1796554793
   },
@@ -6252,7 +6258,7 @@
   "star-citizen/scrape/e95aa3b015": {
    "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
    "failing_since": "2026-12-26T22:45Z",
-   "fails": 2,
+   "fails": 3,
    "seen": [
     "21429",
     "21351",
