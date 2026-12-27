@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "584e96c1fd76b8e1",
+    "hash": "72edbaaf42c325cd",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "613d9a016e7bb9a8",
+    "hash": "4f64670208e684b9",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -2050,14 +2050,18 @@
   "kcd2": {
    "latest": {
     "kind": "news",
-    "title": "Kingdom Come: Deliverance II X The Blood of the Dawnwalker",
-    "ts": 1797532256,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583229652103725168"
+    "title": "KCD2 win three awards at the Czech Game Awards",
+    "ts": 1798387219,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586784647902134393"
    },
    "titles": [
     [
      "kingdom come deliverance ii x the blood of the dawnwalker",
      1797541752
+    ],
+    [
+     "kcd2 win three awards at the czech game awards",
+     1798389340
     ]
    ]
   },
@@ -3864,9 +3868,9 @@
   "world-of-warships": {
    "latest": {
     "kind": "news",
-    "title": "Developer Diaries: Houston",
-    "ts": 1798196437,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586038664742305837"
+    "title": "Weekend Highlights | 15.11 #4",
+    "ts": 1798380751,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586784645503131740"
    },
    "titles": [
     [
@@ -3908,6 +3912,10 @@
     [
      "developer diaries houston",
      1798211481
+    ],
+    [
+     "weekend highlights 15 11 4",
+     1798389340
     ]
    ]
   },
@@ -5376,7 +5384,9 @@
     "649244263790413770",
     "t1797532256",
     "649244263790413475",
-    "t1797597499"
+    "t1797597499",
+    "649244263790413624",
+    "t1798387219"
    ],
    "since": 1796554793
   },
@@ -6256,9 +6266,6 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
-   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
-   "failing_since": "2026-12-26T22:45Z",
-   "fails": 3,
    "seen": [
     "21429",
     "21351",
@@ -6831,7 +6838,9 @@
     "698783137904197703",
     "t1798192052",
     "295712334915045236",
-    "t1798196437"
+    "t1798196437",
+    "295712334915045238",
+    "t1798380751"
    ],
    "since": 1796554793
   },
