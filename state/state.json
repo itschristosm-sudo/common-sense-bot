@@ -141,7 +141,7 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "34b358da13eddd1e",
+    "hash": "8be94312e35cd8fe",
     "message": "1579143006848688211"
    },
    "rpg": {
@@ -2330,9 +2330,9 @@
   "minecraft": {
    "latest": {
     "kind": "news",
-    "title": "Farm It",
-    "ts": 1797465600,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1583229603877748808"
+    "title": "Snowball Showdown",
+    "ts": 1798243200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1586571546628198522"
    },
    "titles": [
     [
@@ -2354,6 +2354,10 @@
     [
      "farm it",
      1797541752
+    ],
+    [
+     "snowball showdown",
+     1798338533
     ]
    ]
   },
@@ -5579,7 +5583,8 @@
     "5a2ccd8dec3da8834cfce0f79b0bd7ef3bd2c56e4c98ab54a0a804115feb416d",
     "54293ab67f14b61be6096dfb6a705102f8f8832629e6b38150cffdffc47d0c80",
     "0578bd7dec4a0aa149de9bf5f7d3a275c2f20c80c9cd5523f5df2a0039cadd98",
-    "79db3e46fa2a7b80ffb45138cf00811dde98ff2d37c3f9faf7f54752ed0ce3cf"
+    "79db3e46fa2a7b80ffb45138cf00811dde98ff2d37c3f9faf7f54752ed0ce3cf",
+    "6ab88aab58252e66ccff20443bc4954f22f2d27ab80e8be7a9c817148c188152"
    ],
    "since": 1796554793
   },
@@ -6247,7 +6252,7 @@
   "star-citizen/scrape/e95aa3b015": {
    "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
    "failing_since": "2026-12-26T22:45Z",
-   "fails": 1,
+   "fails": 2,
    "seen": [
     "21429",
     "21351",
