@@ -141,15 +141,15 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "8be94312e35cd8fe",
+    "hash": "d0218f23139571ea",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "f15ba353b6e2cf51",
+    "hash": "8a6f47e6b0c008b3",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "6426bf05f0a0af1c",
+    "hash": "162c3aaddebbcbb7",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "916e7bd5497a5da7",
+    "hash": "55aa254d59f62873",
     "message": "1579143003765866628"
    }
   }
@@ -404,9 +404,9 @@
   "among-us": {
    "latest": {
     "kind": "patch",
-    "title": "Bean In Review - 2026 Recap",
-    "ts": 1797022824,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1581430194177187864"
+    "title": "Happy Bean Year 2026!",
+    "ts": 1798480838,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1587182038337982651"
    },
    "titles": [
     [
@@ -416,6 +416,10 @@
     [
      "bean in review 2026 recap",
      1797112733
+    ],
+    [
+     "happy bean year 2026",
+     1798484083
     ]
    ]
   },
@@ -1162,9 +1166,9 @@
   "enlisted": {
    "latest": {
     "kind": "patch",
-    "title": "Update 0.7.7.72",
-    "ts": 1798118562,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585674686711341130"
+    "title": "Update 0.7.7.74",
+    "ts": 1798467985,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587182034122448998"
    },
    "titles": [
     [
@@ -1198,6 +1202,10 @@
     [
      "update 0 7 7 72",
      1798124698
+    ],
+    [
+     "update 0 7 7 74",
+     1798484083
     ]
    ]
   },
@@ -1470,9 +1478,9 @@
   "ffxiv": {
    "latest": {
     "kind": "news",
-    "title": "Letter from the Producer LIVE Part XCV Set for January 8 & 9",
-    "ts": 1798189200,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586038651606012016"
+    "title": "New Optional Items Available!",
+    "ts": 1798444800,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587182027784986699"
    },
    "titles": [
     [
@@ -1582,6 +1590,10 @@
     [
      "letter from the producer live part xcv set for january 8 9",
      1798211481
+    ],
+    [
+     "new optional items available",
+     1798484083
     ]
    ]
   },
@@ -2418,9 +2430,9 @@
   "once-human": {
    "latest": {
     "kind": "patch",
-    "title": "Dev Blog | December Combat Balance Adjustments",
-    "ts": 1798250423,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1586280587658928139"
+    "title": "3.2.3 Bug Fixes (December 28)",
+    "ts": 1798457013,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1587182029919748241"
    },
    "titles": [
     [
@@ -2482,6 +2494,14 @@
     [
      "dev blog december combat balance adjustments",
      1798269163
+    ],
+    [
+     "dev blog custom servers december update coming soon",
+     1798484083
+    ],
+    [
+     "3 2 3 bug fixes december 28",
+     1798484083
     ]
    ]
   },
@@ -4169,7 +4189,8 @@
     "6b1aea5a2bec3fc7050754dc",
     "6b1b001b5cb0d2caf9a67340",
     "6b1aef2b0356aac619b9193a",
-    "6b21bfdc0356aac619b91967"
+    "6b21bfdc0356aac619b91967",
+    "6b1b016e2bf5feddc9647b20"
    ],
    "since": 1796554793
   },
@@ -4205,7 +4226,9 @@
     "671760905424341689",
     "t1796752806",
     "706665159038337030",
-    "t1797022824"
+    "t1797022824",
+    "706665159038337032",
+    "t1798480838"
    ],
    "since": 1796554793
   },
@@ -4640,7 +4663,9 @@
     "670637001287927237",
     "t1797844824",
     "670637001287928240",
-    "t1798027230"
+    "t1798027230",
+    "670637001287929406",
+    "t1798449855"
    ],
    "since": 1796554793
   },
@@ -4807,7 +4832,9 @@
     "381280725229373664",
     "t1798115201",
     "381280725229373625",
-    "t1798118562"
+    "t1798118562",
+    "381280725229374487",
+    "t1798467985"
    ],
    "since": 1796554793
   },
@@ -4997,7 +5024,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/b73c579428236720ec6b5ef6ce4014c735fdc170",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ee0cb14d661f45ee70f9ef511246a7a8323189b1",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/2e19a89f95756a700ce0de0b714f5fb48f5df7d2",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/cb2c0f8483fb2935ae3e13e2504e74c2e4bfd778"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/cb2c0f8483fb2935ae3e13e2504e74c2e4bfd778",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/f234a8ac2092cf174499c631a6adbf645ec07b6b"
    ],
    "since": 1796554793
   },
@@ -5692,7 +5720,11 @@
     "233787838991173822",
     "t1798105600",
     "233787838991173981",
-    "t1798250423"
+    "t1798250423",
+    "233787838991174579",
+    "t1798449014",
+    "233787838991174602",
+    "t1798457013"
    ],
    "since": 1796554793
   },
