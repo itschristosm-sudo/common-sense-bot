@@ -145,23 +145,23 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "ea5a9b85ffaf8fe1",
+    "hash": "e77155a4368fecee",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "2fefb973ae6fa61a",
+    "hash": "36f12be76c8fbf61",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "d5cf00b13690fe0d",
+    "hash": "92a93f5b34f8511f",
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "e8b67e7df7649f06",
+    "hash": "11c7d665b2c60213",
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "55aa254d59f62873",
+    "hash": "108aefd759101339",
     "message": "1579143003765866628"
    }
   }
@@ -213,10 +213,10 @@
   },
   "aion-2": {
    "latest": {
-    "kind": "news",
-    "title": "Account Sanctions | December 24 (PST)",
-    "ts": 1798157061,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585820247469068404"
+    "kind": "maintenance",
+    "title": "[Notice] Maintenance | Dec 29 (PST) / Dec 30 (CET)",
+    "ts": 1798542325,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587529207079243929"
    },
    "titles": [
     [
@@ -354,6 +354,10 @@
     [
      "account sanctions december 24 pst",
      1798159409
+    ],
+    [
+     "notice maintenance dec 29 pst dec 30 cet",
+     1798566854
     ]
    ]
   },
@@ -382,9 +386,9 @@
   "albion": {
    "latest": {
     "kind": "news",
-    "title": "Dev Talk: 2026 in Review",
-    "ts": 1797336177,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582381590372286539"
+    "title": "Last Call for Yuletide Rewards",
+    "ts": 1798538426,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587529192600502455"
    },
    "titles": [
     [
@@ -398,6 +402,10 @@
     [
      "dev talk 2026 in review",
      1797339554
+    ],
+    [
+     "last call for yuletide rewards",
+     1798566854
     ]
    ]
   },
@@ -500,9 +508,9 @@
   "arc-raiders": {
    "latest": {
     "kind": "patch",
-    "title": "Store Update 2.11.0",
-    "ts": 1797933692,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584942436189474961"
+    "title": "Store Update 2.12.0",
+    "ts": 1798538630,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529195133739204"
    },
    "titles": [
     [
@@ -516,6 +524,10 @@
     [
      "store update 2 11 0",
      1797950121
+    ],
+    [
+     "store update 2 12 0",
+     1798566854
     ]
    ]
   },
@@ -570,9 +582,9 @@
   "arknights-endfield": {
    "latest": {
     "kind": "news",
-    "title": "Arknights: Endfield [Meeting You in the World o'Shrooms] Development Insights",
-    "ts": 1798189243,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586038658396459009"
+    "title": "[The Pallid's End] New Version Guide",
+    "ts": 1798549215,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587529221075636225"
    },
    "titles": [
     [
@@ -582,6 +594,10 @@
     [
      "arknights endfield meeting you in the world o shrooms development insights",
      1798211481
+    ],
+    [
+     "the pallid s end new version guide",
+     1798566854
     ]
    ]
   },
@@ -1166,9 +1182,9 @@
   "enlisted": {
    "latest": {
     "kind": "patch",
-    "title": "Update 0.7.7.74",
-    "ts": 1798467985,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587182034122448998"
+    "title": "Update 0.7.7.77",
+    "ts": 1798549999,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529226469245011"
    },
    "titles": [
     [
@@ -1206,6 +1222,10 @@
     [
      "update 0 7 7 74",
      1798484083
+    ],
+    [
+     "update 0 7 7 77",
+     1798566854
     ]
    ]
   },
@@ -2393,10 +2413,10 @@
   },
   "naraka": {
    "latest": {
-    "kind": "major",
-    "title": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
-    "ts": 1797822078,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584467854860746846"
+    "kind": "patch",
+    "title": "NARAKA: BLADEPOINT Update – December 30th, 2026",
+    "ts": 1798558590,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529232848781508"
    },
    "titles": [
     [
@@ -2406,6 +2426,10 @@
     [
      "good news 20gb lighter and download the game to claim devourer treasure x10",
      1797836974
+    ],
+    [
+     "naraka bladepoint update december 30th 2026",
+     1798566854
     ]
    ]
   },
@@ -2814,9 +2838,9 @@
   "rob-run": {
    "latest": {
     "kind": "patch",
-    "title": "Update",
-    "ts": 1797601061,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1583549745979195463"
+    "title": "Small Update",
+    "ts": 1798547861,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587529213211185295"
    },
    "titles": [
     [
@@ -2830,6 +2854,10 @@
     [
      "update",
      1797618078
+    ],
+    [
+     "small update",
+     1798566854
     ]
    ]
   },
@@ -3432,9 +3460,9 @@
   "the-crew-motorfest": {
    "latest": {
     "kind": "patch",
-    "title": "This Week in The Crew - December 22nd",
-    "ts": 1797958832,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585032176607567987"
+    "title": "This Week in The Crew - December 29th",
+    "ts": 1798563648,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1587529242634358816"
    },
    "titles": [
     [
@@ -3448,6 +3476,10 @@
     [
      "this week in the crew december 22nd",
      1797971513
+    ],
+    [
+     "this week in the crew december 29th",
+     1798566854
     ]
    ]
   },
@@ -3551,10 +3583,10 @@
   },
   "throne-and-liberty": {
    "latest": {
-    "kind": "news",
-    "title": "Celebrate the Season: Solstice Celebration Packs Arrive to the Shop",
-    "ts": 1797411240,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1582812569813393419"
+    "kind": "maintenance",
+    "title": "[Maintenance] No Scheduled Maintenance This Week",
+    "ts": 1798541451,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587529199566987328"
    },
    "titles": [
     [
@@ -3592,6 +3624,10 @@
     [
      "celebrate the season solstice celebration packs arrive to the shop",
      1797442313
+    ],
+    [
+     "maintenance no scheduled maintenance this week",
+     1798566854
     ]
    ]
   },
@@ -3688,9 +3724,9 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.63.0.47",
-    "ts": 1798203336,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586038681091707032"
+    "title": "Update 2.63.0.50",
+    "ts": 1798559549,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529240486613045"
    },
    "titles": [
     [
@@ -3732,6 +3768,10 @@
     [
      "update 2 63 0 47",
      1798211481
+    ],
+    [
+     "update 2 63 0 50",
+     1798566854
     ]
    ]
   },
@@ -3888,9 +3928,9 @@
   "world-of-warships": {
    "latest": {
     "kind": "news",
-    "title": "Weekend Highlights | 15.11 #4",
-    "ts": 1798380751,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586784645503131740"
+    "title": "Developer Diaries: Veinticinco de Mayo",
+    "ts": 1798542029,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529203283271702"
    },
    "titles": [
     [
@@ -3936,6 +3976,10 @@
     [
      "weekend highlights 15 11 4",
      1798389340
+    ],
+    [
+     "developer diaries veinticinco de mayo",
+     1798566854
     ]
    ]
   },
@@ -4167,7 +4211,9 @@
     "478108116433504768",
     "t1798156804",
     "478108116433504797",
-    "t1798157061"
+    "t1798157061",
+    "478108116433505684",
+    "t1798542325"
    ],
    "since": 1796554793
   },
@@ -4217,7 +4263,9 @@
     "392539724814747117",
     "t1798020024",
     "392539724814747102",
-    "t1798110024"
+    "t1798110024",
+    "392539724814747458",
+    "t1798538426"
    ],
    "since": 1796554793
   },
@@ -4286,7 +4334,9 @@
     "677391786182705226",
     "t1797329008",
     "677391786182705228",
-    "t1797933692"
+    "t1797933692",
+    "759583093144159774",
+    "t1798538630"
    ],
    "since": 1796554793
   },
@@ -4343,7 +4393,9 @@
     "671762173709518671",
     "t1797393605",
     "662755701940029857",
-    "t1798189243"
+    "t1798189243",
+    "662755701940030713",
+    "t1798549215"
    ],
    "since": 1796554793
   },
@@ -4834,7 +4886,9 @@
     "381280725229373625",
     "t1798118562",
     "381280725229374487",
-    "t1798467985"
+    "t1798467985",
+    "381280725229374665",
+    "t1798549999"
    ],
    "since": 1796554793
   },
@@ -5659,7 +5713,11 @@
     "202262643144131643",
     "t1797822078",
     "202262643144132327",
-    "t1797941310"
+    "t1797941310",
+    "202262643144133776",
+    "t1798554017",
+    "202262643144133783",
+    "t1798558590"
    ],
    "since": 1796554793
   },
@@ -6048,7 +6106,9 @@
     "398169224348959285",
     "t1797594884",
     "398169224348959297",
-    "t1797601061"
+    "t1797601061",
+    "398169224348961953",
+    "t1798547861"
    ],
    "since": 1796554793
   },
@@ -6459,7 +6519,9 @@
     "562547437198115269",
     "t1797354001",
     "562547437198116241",
-    "t1797958832"
+    "t1797958832",
+    "716796267953389656",
+    "t1798563648"
    ],
    "since": 1796554793
   },
@@ -6551,7 +6613,9 @@
     "690903106461892832",
     "t1797411240",
     "654873763323578577",
-    "t1797444043"
+    "t1797444043",
+    "476982216526662689",
+    "t1798541451"
    ],
    "since": 1796554793
   },
@@ -6728,7 +6792,9 @@
     "767464395378788949",
     "t1798203336",
     "767464395378789059",
-    "t1798267226"
+    "t1798267226",
+    "767464395378789467",
+    "t1798559549"
    ],
    "since": 1796554793
   },
@@ -6872,7 +6938,9 @@
     "295712334915045236",
     "t1798196437",
     "295712334915045238",
-    "t1798380751"
+    "t1798380751",
+    "295712334915045245",
+    "t1798542029"
    ],
    "since": 1796554793
   },
