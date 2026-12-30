@@ -141,19 +141,19 @@
  "board": {
   "channels": {
    "other": {
-    "hash": "d0218f23139571ea",
+    "hash": "2411e84c3f66098b",
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "4a09b66750fdbb3c",
+    "hash": "39c744b4e3d6fc71",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "495b4a5d17451c22",
+    "hash": "d2bc1ca54d26d868",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "92a93f5b34f8511f",
+    "hash": "2fda6fb6c79737a7",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -374,6 +374,18 @@
     [
      "event abyss boosting event",
      1798631190
+    ],
+    [
+     "notice reminder claim your holiday gift",
+     1798658747
+    ],
+    [
+     "notice patch notes december 30",
+     1798658747
+    ],
+    [
+     "notice server matchmaking december 30",
+     1798658747
     ]
    ]
   },
@@ -402,9 +414,9 @@
   "albion": {
    "latest": {
     "kind": "news",
-    "title": "Last Call for Yuletide Rewards",
-    "ts": 1798538426,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587529192600502455"
+    "title": "Albion Online Named Best Indie MMO of 2026",
+    "ts": 1798646457,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587914652774568007"
    },
    "titles": [
     [
@@ -422,6 +434,10 @@
     [
      "last call for yuletide rewards",
      1798566854
+    ],
+    [
+     "albion online named best indie mmo of 2026",
+     1798658747
     ]
    ]
   },
@@ -1058,9 +1074,9 @@
   "delta-force": {
    "latest": {
     "kind": "patch",
-    "title": "Winter rewards keep coming! AZ3 - Supercritical opens for a limited time.",
-    "ts": 1797505208,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583165331940315210"
+    "title": "New Year Update | Midnight Fireworks and the Return of Red MandelBricks",
+    "ts": 1798635648,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587914640505970719"
    },
    "titles": [
     [
@@ -1074,6 +1090,10 @@
     [
      "winter rewards keep coming az3 supercritical opens for a limited time",
      1797526424
+    ],
+    [
+     "new year update midnight fireworks and the return of red mandelbricks",
+     1798658747
     ]
    ]
   },
@@ -1296,9 +1316,9 @@
   "ets2": {
    "latest": {
     "kind": "news",
-    "title": "Happy Holidays 2026!",
-    "ts": 1798041644,
-    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1585395769043583088"
+    "title": "UK Rework: Portsmouth",
+    "ts": 1798646459,
+    "url": "https://discord.com/channels/1575478324128383087/1579128383877550181/1587914655278305372"
    },
    "titles": [
     [
@@ -1316,6 +1336,10 @@
     [
      "happy holidays 2026",
      1798058206
+    ],
+    [
+     "uk rework portsmouth",
+     1798658747
     ]
    ]
   },
@@ -2818,9 +2842,9 @@
   "rematch": {
    "latest": {
     "kind": "news",
-    "title": "'Tis The Season: Your Free Gift Is Waiting 🎁",
-    "ts": 1798120834,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585674690133893162"
+    "title": "Thank you for playing with us in 2026!",
+    "ts": 1798650002,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1587914657782304770"
    },
    "titles": [
     [
@@ -2838,6 +2862,10 @@
     [
      "tis the season your free gift is waiting",
      1798124698
+    ],
+    [
+     "thank you for playing with us in 2026",
+     1798658747
     ]
    ]
   },
@@ -3335,15 +3363,19 @@
   },
   "stalker-2": {
    "latest": {
-    "kind": "patch",
-    "title": "Stalkers! Patch 2.1.5 is ready to be downloaded.",
-    "ts": 1797865802,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584619056969818207"
+    "kind": "news",
+    "title": "🎄🎁 Happy New Year & a New Teaser from GSC Game World!",
+    "ts": 1798635668,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587914649595285535"
    },
    "titles": [
     [
      "stalkers patch 2 1 5 is ready to be downloaded",
      1797873013
+    ],
+    [
+     "happy new year a new teaser from gsc game world",
+     1798658747
     ]
    ]
   },
@@ -3942,9 +3974,9 @@
   "world-of-tanks": {
    "latest": {
     "kind": "news",
-    "title": "A Christmas Surprise from Steve Buscemi: The Tornrigg!",
-    "ts": 1797415221,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812586951311634"
+    "title": "WoT Monthly: January",
+    "ts": 1798635635,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587914630490103821"
    },
    "titles": [
     [
@@ -3962,6 +3994,10 @@
     [
      "a christmas surprise from steve buscemi the tornrigg",
      1797442313
+    ],
+    [
+     "wot monthly january",
+     1798658747
     ]
    ]
   },
@@ -4263,7 +4299,13 @@
     "478108116433505886",
     "t1798629587",
     "478108116433505890",
-    "t1798629779"
+    "t1798629779",
+    "478108116433505695",
+    "t1798611943",
+    "478108116433505799",
+    "t1798613325",
+    "478108116433505729",
+    "t1798617160"
    ],
    "since": 1796554793
   },
@@ -4317,7 +4359,9 @@
     "392539724814747458",
     "t1798538426",
     "392539724814747380",
-    "t1798625727"
+    "t1798625727",
+    "392539724814748800",
+    "t1798646457"
    ],
    "since": 1796554793
   },
@@ -4508,7 +4552,9 @@
     "671761540138929440",
     "t1796810451",
     "732561499267008454",
-    "t1797998568"
+    "t1797998568",
+    "732561499267009758",
+    "t1798650001"
    ],
    "since": 1796554793
   },
@@ -4771,7 +4817,9 @@
     "670637001287928240",
     "t1798027230",
     "670637001287929406",
-    "t1798449855"
+    "t1798449855",
+    "670637001287930013",
+    "t1798635648"
    ],
    "since": 1796554793
   },
@@ -4985,7 +5033,9 @@
     "767464395378786871",
     "t1797696052",
     "767464395378786420",
-    "t1798041644"
+    "t1798041644",
+    "767464395378788376",
+    "t1798646459"
    ],
    "since": 1796554793
   },
@@ -6129,7 +6179,9 @@
     "668382571964400208",
     "t1795101072",
     "692028372031635543",
-    "t1798120834"
+    "t1798120834",
+    "394791526213881532",
+    "t1798650002"
    ],
    "since": 1796554793
   },
@@ -6398,7 +6450,9 @@
     "475856316619817357",
     "t1797530838",
     "475856316619818236",
-    "t1797865802"
+    "t1797865802",
+    "475856316619820438",
+    "t1798635668"
    ],
    "since": 1796554793
   },
@@ -6421,9 +6475,6 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
-   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
-   "failing_since": "2026-12-30T11:46Z",
-   "fails": 1,
    "seen": [
     "21429",
     "21351",
@@ -6975,7 +7026,9 @@
     "694278903563289747",
     "t1797259599",
     "687522235410284600",
-    "t1797415221"
+    "t1797415221",
+    "694279538276830557",
+    "t1798635635"
    ],
    "since": 1796554793
   },
