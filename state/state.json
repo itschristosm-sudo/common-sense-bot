@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "4d19cc12e6970565",
+    "hash": "4ba418835400edc8",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "882ae1808de2f0c2",
+    "hash": "495b4a5d17451c22",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -157,7 +157,7 @@
     "message": "1579143005221163131"
    },
    "strategy": {
-    "hash": "11c7d665b2c60213",
+    "hash": "42d8e60390fd1fa7",
     "message": "1579143002285285513"
    },
    "survival": {
@@ -582,9 +582,9 @@
   "arknights-endfield": {
    "latest": {
     "kind": "news",
-    "title": "[The Pallid's End] New Version Guide",
-    "ts": 1798549215,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587529221075636225"
+    "title": "Arknights: Endfield [The Pallid's End] Version DEV Comm",
+    "ts": 1798597816,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587677365620703345"
    },
    "titles": [
     [
@@ -598,6 +598,10 @@
     [
      "the pallid s end new version guide",
      1798566854
+    ],
+    [
+     "arknights endfield the pallid s end version dev comm",
+     1798602178
     ]
    ]
   },
@@ -2144,9 +2148,9 @@
   "lineage-2": {
    "latest": {
     "kind": "maintenance",
-    "title": "Maintenance | Dec. 22",
-    "ts": 1797896409,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1584719040876650507"
+    "title": "Maintenance | Dec. 29 (Completed)",
+    "ts": 1798589380,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587677353637716123"
    },
    "titles": [
     [
@@ -2164,6 +2168,10 @@
     [
      "maintenance dec 22",
      1797896850
+    ],
+    [
+     "maintenance dec 29 completed",
+     1798602178
     ]
    ]
   },
@@ -2417,10 +2425,10 @@
   },
   "naraka": {
    "latest": {
-    "kind": "patch",
-    "title": "NARAKA: BLADEPOINT Update – December 30th, 2026",
-    "ts": 1798558590,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529232848781508"
+    "kind": "major",
+    "title": "ALPENGLOW SEASON IS LIVE NOW! CHECK WHAT’S NEW THIS TIME",
+    "ts": 1798600351,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587677370247159918"
    },
    "titles": [
     [
@@ -2434,6 +2442,10 @@
     [
      "naraka bladepoint update december 30th 2026",
      1798566854
+    ],
+    [
+     "alpenglow season is live now check what s new this time",
+     1798602178
     ]
    ]
   },
@@ -3515,10 +3527,10 @@
   },
   "the-first-descendant": {
    "latest": {
-    "kind": "event",
-    "title": "(In-game) 12.24 (Thu) Event Info",
-    "ts": 1797922801,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1584942429113557084"
+    "kind": "hotfix",
+    "title": "The First Descendant Hotfix 1.4.12d",
+    "ts": 1798596244,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587677360356986981"
    },
    "titles": [
     [
@@ -3560,6 +3572,10 @@
     [
      "in game 12 24 thu event info",
      1797950121
+    ],
+    [
+     "the first descendant hotfix 1 4 12d",
+     1798602178
     ]
    ]
   },
@@ -4399,7 +4415,9 @@
     "662755701940029857",
     "t1798189243",
     "662755701940030713",
-    "t1798549215"
+    "t1798549215",
+    "662755701940030691",
+    "t1798597816"
    ],
    "since": 1796554793
   },
@@ -5523,7 +5541,8 @@
     "6b2079a7407f90483185f29e",
     "6b244bd346520b3a68d6b86d",
     "6b244cc5e8880d69a9324097",
-    "6b29b8d93973ff5137cd5223"
+    "6b29b8d93973ff5137cd5223",
+    "6b344bc44f7301fce2724b75"
    ],
    "since": 1796554793
   },
@@ -5723,7 +5742,9 @@
     "202262643144133776",
     "t1798554017",
     "202262643144133783",
-    "t1798558590"
+    "t1798558590",
+    "693154906269286571",
+    "t1798600351"
    ],
    "since": 1796554793
   },
@@ -5894,9 +5915,6 @@
    "since": 1796554793
   },
   "poe/feed/3f2f2d4f33": {
-   "error": "HTTP 403 for https://www.pathofexile.com/news/rss",
-   "failing_since": "2026-12-29T23:27Z",
-   "fails": 1,
    "seen": [
     "https://www.pathofexile.com/forum/view-thread/4016748",
     "https://www.pathofexile.com/forum/view-thread/4016267",
@@ -5914,9 +5932,6 @@
    "since": 1796554793
   },
   "poe/scrape/2c80988e49": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/patch-notes",
-   "failing_since": "2026-12-29T23:27Z",
-   "fails": 1,
    "seen": [
     "4021247",
     "4019056",
@@ -5936,9 +5951,6 @@
    "since": 1796554793
   },
   "poe2/scrape/5bd61696a0": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2211",
-   "failing_since": "2026-12-29T23:27Z",
-   "fails": 1,
    "seen": [
     "4022314",
     "4022238",
@@ -5957,9 +5969,6 @@
    "since": 1796554793
   },
   "poe2/scrape/aaa5de6a40": {
-   "error": "HTTP 403 for https://www.pathofexile.com/forum/view-forum/2212",
-   "failing_since": "2026-12-29T23:27Z",
-   "fails": 1,
    "seen": [
     "4016665",
     "4013657",
@@ -6589,7 +6598,9 @@
     "234913738898015912",
     "t1797922801",
     "234913738898016234",
-    "t1798002008"
+    "t1798002008",
+    "234913738898017581",
+    "t1798596244"
    ],
    "since": 1796554793
   },
