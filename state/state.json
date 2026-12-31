@@ -145,11 +145,11 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "f7382e37a45a7201",
+    "hash": "d815aa1666e6f9d2",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "588da51001a6ad4b",
+    "hash": "18237504de37dd36",
     "message": "1579142999479288060"
    },
    "sports": {
@@ -161,7 +161,7 @@
     "message": "1579143002285285513"
    },
    "survival": {
-    "hash": "ca02511da741bc0b",
+    "hash": "6e0009da2f457fba",
     "message": "1579143003765866628"
    }
   }
@@ -592,9 +592,9 @@
   "ark-sa": {
    "latest": {
     "kind": "patch",
-    "title": "Season's Greetings and Happy Holidays 2026!",
-    "ts": 1798146976,
-    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1585820243920683095"
+    "title": "ARK 2026 Content Year-In-Review",
+    "ts": 1798736464,
+    "url": "https://discord.com/channels/1575478324128383087/1579128715604926534/1588318024866472122"
    },
    "titles": [
     [
@@ -612,6 +612,10 @@
     [
      "season s greetings and happy holidays 2026",
      1798159409
+    ],
+    [
+     "ark 2026 content year in review",
+     1798754926
     ]
    ]
   },
@@ -674,9 +678,9 @@
   "black-desert": {
    "latest": {
     "kind": "patch",
-    "title": "[December 24] Soar High this Winter with Gifts, Rewards, and Duskwing!",
-    "ts": 1798144525,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585757987006578749"
+    "title": "[December 31] New Events for the New Year: 2027!",
+    "ts": 1798739759,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1588318028360196337"
    },
    "titles": [
     [
@@ -690,6 +694,10 @@
     [
      "december 24 soar high this winter with gifts rewards and duskwing",
      1798144561
+    ],
+    [
+     "december 31 new events for the new year 2027",
+     1798754926
     ]
    ]
   },
@@ -4526,7 +4534,9 @@
     "398169224348959381",
     "t1797648029",
     "398169224348961167",
-    "t1798146976"
+    "t1798146976",
+    "398169224348962355",
+    "t1798736464"
    ],
    "since": 1796554793
   },
@@ -4598,7 +4608,9 @@
     "661629802033184769",
     "t1797535744",
     "661629802033186958",
-    "t1798144525"
+    "t1798144525",
+    "661629802033188442",
+    "t1798739759"
    ],
    "since": 1796554793
   },
@@ -6559,9 +6571,6 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
-   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
-   "failing_since": "2026-12-31T16:18Z",
-   "fails": 1,
    "seen": [
     "21429",
     "21351",
