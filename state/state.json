@@ -145,15 +145,15 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "bc2043f312e36e4b",
+    "hash": "f7382e37a45a7201",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "8b251fbe75d7ef3e",
+    "hash": "588da51001a6ad4b",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "2fda6fb6c79737a7",
+    "hash": "870a4b33e16f1da0",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -565,10 +565,10 @@
   },
   "arena-breakout": {
    "latest": {
-    "kind": "event",
-    "title": "Christmas gift for all! Season 8: Undercurrent Launches January 5!",
-    "ts": 1798202827,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1586038672485126195"
+    "kind": "major",
+    "title": "Season 8: Undercurrent — Our Biggest Update Yet!",
+    "ts": 1798707596,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588229913159270615"
    },
    "titles": [
     [
@@ -582,6 +582,10 @@
     [
      "christmas gift for all season 8 undercurrent launches january 5",
      1798211481
+    ],
+    [
+     "season 8 undercurrent our biggest update yet",
+     1798733919
     ]
    ]
   },
@@ -1229,10 +1233,10 @@
   },
   "enlisted": {
    "latest": {
-    "kind": "patch",
-    "title": "Update 0.7.7.77",
-    "ts": 1798549999,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529226469245011"
+    "kind": "news",
+    "title": "2026 in numbers!",
+    "ts": 1798708868,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588229920239263819"
    },
    "titles": [
     [
@@ -1274,6 +1278,10 @@
     [
      "update 0 7 7 77",
      1798566854
+    ],
+    [
+     "2026 in numbers",
+     1798733919
     ]
    ]
   },
@@ -1376,9 +1384,9 @@
   "eve": {
    "latest": {
     "kind": "news",
-    "title": "Your New Year Gift: 20 Free PLEX",
-    "ts": 1798282800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1586389688560652360"
+    "title": "New Eden Wrapped: YC128 in Numbers",
+    "ts": 1798729200,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1588229963700510846"
    },
    "titles": [
     [
@@ -1424,6 +1432,10 @@
     [
      "your new year gift 20 free plex",
      1798295175
+    ],
+    [
+     "new eden wrapped yc128 in numbers",
+     1798733919
     ]
    ]
   },
@@ -1716,9 +1728,9 @@
   "forza-horizon-6": {
    "latest": {
     "kind": "event",
-    "title": "Your Final Guest for this Season: the Porsche Desert Flyer!",
-    "ts": 1798126238,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1585757973438013501"
+    "title": "Kick-off the New Year with the Subaru Outback Wilderness!",
+    "ts": 1798731008,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1588229966901027048"
    },
    "titles": [
     [
@@ -1752,6 +1764,10 @@
     [
      "your final guest for this season the porsche desert flyer",
      1798144561
+    ],
+    [
+     "kick off the new year with the subaru outback wilderness",
+     1798733919
     ]
    ]
   },
@@ -1937,10 +1953,10 @@
   },
   "hell-let-loose": {
    "latest": {
-    "kind": "news",
-    "title": "Update 22 | Armor Changes Info",
-    "ts": 1797434569,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582812604349550693"
+    "kind": "patch",
+    "title": "Server Provider Update",
+    "ts": 1798729036,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588229959611326768"
    },
    "titles": [
     [
@@ -1950,6 +1966,10 @@
     [
      "update 22 armor changes info",
      1797442313
+    ],
+    [
+     "server provider update",
+     1798733919
     ]
    ]
   },
@@ -1989,10 +2009,10 @@
   },
   "hll-vietnam": {
    "latest": {
-    "kind": "hotfix",
-    "title": "Hotfix 2.0.2 | Changelog | Live Now",
-    "ts": 1797332442,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1582381600312664259"
+    "kind": "patch",
+    "title": "Server Provider Update",
+    "ts": 1798729028,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588229950727655600"
    },
    "titles": [
     [
@@ -2010,6 +2030,10 @@
     [
      "hotfix 2 0 2 changelog live now",
      1797339554
+    ],
+    [
+     "server provider update",
+     1798733919
     ]
    ]
   },
@@ -3576,9 +3600,9 @@
   "the-finals": {
    "latest": {
     "kind": "patch",
-    "title": "Update 12.9.0",
-    "ts": 1798106421,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1585674671167115429"
+    "title": "Update 12.10.0",
+    "ts": 1798711252,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588229927432360208"
    },
    "titles": [
     [
@@ -3596,6 +3620,10 @@
     [
      "update 12 9 0",
      1798124698
+    ],
+    [
+     "update 12 10 0",
+     1798733919
     ]
    ]
   },
@@ -3822,9 +3850,9 @@
   "war-thunder": {
    "latest": {
     "kind": "patch",
-    "title": "Update 2.63.0.50",
-    "ts": 1798559549,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529240486613045"
+    "title": "Update 2.63.0.54",
+    "ts": 1798721277,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588229935527628841"
    },
    "titles": [
     [
@@ -3870,6 +3898,10 @@
     [
      "update 2 63 0 50",
      1798566854
+    ],
+    [
+     "update 2 63 0 54",
+     1798733919
     ]
    ]
   },
@@ -4030,9 +4062,9 @@
   "world-of-warships": {
    "latest": {
     "kind": "news",
-    "title": "Developer Diaries: Veinticinco de Mayo",
-    "ts": 1798542029,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1587529203283271702"
+    "title": "Happy New Year 2027, Captains!",
+    "ts": 1798726661,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588229943161262205"
    },
    "titles": [
     [
@@ -4082,6 +4114,10 @@
     [
      "developer diaries veinticinco de mayo",
      1798566854
+    ],
+    [
+     "happy new year 2027 captains",
+     1798733919
     ]
    ]
   },
@@ -4331,7 +4367,9 @@
     "478108116433505799",
     "t1798613325",
     "478108116433505729",
-    "t1798617160"
+    "t1798617160",
+    "478108116433506186",
+    "t1798713070"
    ],
    "since": 1796554793
   },
@@ -4473,7 +4511,9 @@
     "618845604788832461",
     "t1798010798",
     "618845604788833187",
-    "t1798202827"
+    "t1798202827",
+    "705539259131496632",
+    "t1798707596"
    ],
    "since": 1796554793
   },
@@ -5020,7 +5060,9 @@
     "381280725229374487",
     "t1798467985",
     "381280725229374665",
-    "t1798549999"
+    "t1798549999",
+    "381280725229375028",
+    "t1798708868"
    ],
    "since": 1796554793
   },
@@ -5106,7 +5148,8 @@
     "7e80LFBJuRixB81V19ek4Z",
     "2LpzWhmuU1r0t7qYgHTlJv",
     "2z0bao640Nj9AI1XdYvAUH",
-    "1ddsDUNiOhXrlrQMH0LYkw"
+    "1ddsDUNiOhXrlrQMH0LYkw",
+    "36tftq0B0AYPgV6fHuVFYS"
    ],
    "since": 1796554793
   },
@@ -5300,7 +5343,9 @@
     "364392227660628294",
     "t1797962434",
     "702160837624726119",
-    "t1798126238"
+    "t1798126238",
+    "364392227660628535",
+    "t1798731008"
    ],
    "since": 1796554793
   },
@@ -5477,7 +5522,9 @@
     "686398872497423584",
     "t1797246055",
     "670636908128240140",
-    "t1797434569"
+    "t1797434569",
+    "268690734545112761",
+    "t1798729036"
    ],
    "since": 1796554793
   },
@@ -5511,7 +5558,9 @@
     "675139873430045420",
     "t1796997670",
     "675139873430046731",
-    "t1797332442"
+    "t1797332442",
+    "485989418668133913",
+    "t1798729028"
    ],
    "since": 1796554793
   },
@@ -6510,6 +6559,9 @@
    "since": 1796554793
   },
   "star-citizen/scrape/e95aa3b015": {
+   "error": "HTTP 403 for https://robertsspaceindustries.com/patch-notes",
+   "failing_since": "2026-12-31T16:18Z",
+   "fails": 1,
    "seen": [
     "21429",
     "21351",
@@ -6688,7 +6740,9 @@
     "204514440888975476",
     "t1797501673",
     "204514440888976914",
-    "t1798106421"
+    "t1798106421",
+    "204514440888976920",
+    "t1798711252"
    ],
    "since": 1796554793
   },
@@ -6956,7 +7010,9 @@
     "767464395378789467",
     "t1798559549",
     "767464395378789522",
-    "t1798629881"
+    "t1798629881",
+    "767464395378789872",
+    "t1798721277"
    ],
    "since": 1796554793
   },
@@ -7104,7 +7160,9 @@
     "295712334915045238",
     "t1798380751",
     "295712334915045245",
-    "t1798542029"
+    "t1798542029",
+    "295712334915046997",
+    "t1798726661"
    ],
    "since": 1796554793
   },
