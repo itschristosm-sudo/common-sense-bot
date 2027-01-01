@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "4be134888982bc25",
+    "hash": "e1741b4151a0a723",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -711,10 +711,10 @@
   },
   "blue-protocol": {
    "latest": {
-    "kind": "maintenance",
-    "title": "Update | Maintenance Notice",
-    "ts": 1797998568,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585192283089674241"
+    "kind": "event",
+    "title": "Community Event | Community Sign-In Event",
+    "ts": 1798822828,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1588644155100500131"
    },
    "titles": [
     [
@@ -728,6 +728,10 @@
     [
      "update maintenance notice",
      1798009686
+    ],
+    [
+     "community event community sign in event",
+     1798832682
     ]
    ]
   },
@@ -4652,7 +4656,9 @@
     "732561499267008454",
     "t1797998568",
     "732561499267009758",
-    "t1798650001"
+    "t1798650001",
+    "732561499267009760",
+    "t1798822828"
    ],
    "since": 1796554793
   },
