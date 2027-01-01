@@ -145,15 +145,15 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "e73ae7a8493a9773",
+    "hash": "4be134888982bc25",
     "message": "1579143000829989037"
    },
    "shooter": {
-    "hash": "18237504de37dd36",
+    "hash": "9af3308108dd15fa",
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "6fd2002d2f3c5971",
+    "hash": "50651306516c12ef",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -1570,9 +1570,9 @@
   "ffxiv": {
    "latest": {
     "kind": "news",
-    "title": "New Optional Items Available!",
-    "ts": 1798444800,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1587182027784986699"
+    "title": "New Year's Greetings!",
+    "ts": 1798790400,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1588523793477931141"
    },
    "titles": [
     [
@@ -1686,6 +1686,10 @@
     [
      "new optional items available",
      1798484083
+    ],
+    [
+     "new year s greetings",
+     1798803985
     ]
    ]
   },
@@ -1811,10 +1815,10 @@
   },
   "gray-zone-warfare": {
    "latest": {
-    "kind": "event",
-    "title": "What is Gray Zone Warfare in 2027? | Gameplay Trailer",
-    "ts": 1797611333,
-    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1583549772235804843"
+    "kind": "patch",
+    "title": "Database Fix Now Live - Changelog",
+    "ts": 1798795027,
+    "url": "https://discord.com/channels/1575478324128383087/1579128512496009226/1588523795021299866"
    },
    "titles": [
     [
@@ -1840,6 +1844,10 @@
     [
      "what is gray zone warfare in 2027 gameplay trailer",
      1797618078
+    ],
+    [
+     "database fix now live changelog",
+     1798803985
     ]
    ]
   },
@@ -5280,7 +5288,8 @@
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/ee0cb14d661f45ee70f9ef511246a7a8323189b1",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/2e19a89f95756a700ce0de0b714f5fb48f5df7d2",
     "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/cb2c0f8483fb2935ae3e13e2504e74c2e4bfd778",
-    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/f234a8ac2092cf174499c631a6adbf645ec07b6b"
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/f234a8ac2092cf174499c631a6adbf645ec07b6b",
+    "tag:na.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/1caca454ba93d08790b768fddfdd6e84c4ff6ec4"
    ],
    "since": 1796554793
   },
@@ -5417,7 +5426,9 @@
     "385784326414926235",
     "t1797530531",
     "385784326414926393",
-    "t1797611333"
+    "t1797611333",
+    "385784326414929658",
+    "t1798795027"
    ],
    "since": 1796554793
   },
