@@ -145,7 +145,7 @@
     "message": "1579143006848688211"
    },
    "rpg": {
-    "hash": "d815aa1666e6f9d2",
+    "hash": "e73ae7a8493a9773",
     "message": "1579143000829989037"
    },
    "shooter": {
@@ -153,7 +153,7 @@
     "message": "1579142999479288060"
    },
    "sports": {
-    "hash": "870a4b33e16f1da0",
+    "hash": "6fd2002d2f3c5971",
     "message": "1579143005221163131"
    },
    "strategy": {
@@ -2272,9 +2272,9 @@
   "lost-ark": {
    "latest": {
     "kind": "news",
-    "title": "Lost Ark Part 2: Changes to Time-Limited Services and Shop Products",
-    "ts": 1797988769,
-    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1585192269428826274"
+    "title": "Happy Holidays and Happy New Year!",
+    "ts": 1798761602,
+    "url": "https://discord.com/channels/1575478324128383087/1579128567223156886/1588393981576876124"
    },
    "titles": [
     [
@@ -2292,6 +2292,10 @@
     [
      "lost ark part 2 changes to time limited services and shop products",
      1798009686
+    ],
+    [
+     "happy holidays and happy new year",
+     1798773035
     ]
    ]
   },
@@ -3271,10 +3275,10 @@
   },
   "sf6": {
    "latest": {
-    "kind": "patch",
-    "title": "Battle Balance Update! Plus, new outfits available now!",
-    "ts": 1797494432,
-    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1583068493220286545"
+    "kind": "news",
+    "title": "Happy New Year!",
+    "ts": 1798765219,
+    "url": "https://discord.com/channels/1575478324128383087/1579128783800369282/1588393983841800316"
    },
    "titles": [
     [
@@ -3292,6 +3296,10 @@
     [
      "battle balance update plus new outfits available now",
      1797503335
+    ],
+    [
+     "happy new year",
+     1798773035
     ]
    ]
   },
@@ -4433,7 +4441,11 @@
     "392539724814747380",
     "t1798625727",
     "392539724814748800",
-    "t1798646457"
+    "t1798646457",
+    "392539724814747461",
+    "t1798761694",
+    "392539724814747463",
+    "t1798761634"
    ],
    "since": 1796554793
   },
@@ -5745,7 +5757,9 @@
     "670637001287927670",
     "t1797880966",
     "670637001287928153",
-    "t1797988769"
+    "t1797988769",
+    "670637001287930254",
+    "t1798761602"
    ],
    "since": 1796554793
   },
@@ -6469,7 +6483,9 @@
     "692028372031636404",
     "t1796958026",
     "394791526213877775",
-    "t1797494432"
+    "t1797494432",
+    "394791526213879095",
+    "t1798765219"
    ],
    "since": 1796554793
   },
